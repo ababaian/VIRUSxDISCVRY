@@ -121,14 +121,6 @@ the full sequence cluster.
 
 ![Phylogenetic tree of candidate and reference papillomavirus E1 proteins](img/Taurus_lacteus/E1_phylogeny.png)
 
-**Figure 3. Phylogenetic analysis of papillomavirus E1 proteins.** The
-candidate E1 sequence from contig SRR23881956_63032 was aligned with
-BPV1, BPV2, BPV8, BPV25, and BPV43 reference E1 proteins using MAFFT
-(L-INS-i). The tree was generated using the JTT amino-acid substitution
-model and visualized with Phylo.io. The candidate E1 clustered most
-closely with BPV43 among the reference sequences included in the
-analysis.
-
 ### Additional exploratory analyses
 
 To explore compositional similarities among the 18 contigs, normalized
