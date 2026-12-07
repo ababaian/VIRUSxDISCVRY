@@ -9,7 +9,7 @@ g02_sf4.*\
 matches, while *lacteus* refers to the predominance of milk-associated
 detections.
 
-[Optional: Tutorial 2 Generative AI Cover-art](img/Taurus_lacteus/cover_Taurus lacteus.png)
+![Tutorial 2 Generative AI Cover-art](img/Taurus_lacteus/cover_Taurus_lacteus.png)
 
 ## Abstract
 
