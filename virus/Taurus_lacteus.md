@@ -120,6 +120,7 @@ and single-protein analysis do not establish the taxonomic position of
 the full sequence cluster.
 
 ![Phylogenetic tree of candidate and reference papillomavirus E1 proteins](img/Taurus_lacteus/E1_phylogeny.png)
+![Phylogenetic tree of candidate and reference papillomavirus E1 proteins](img/Taurus_lacteus/L2_phylogeny.png)
 
 ### Additional exploratory analyses
 
