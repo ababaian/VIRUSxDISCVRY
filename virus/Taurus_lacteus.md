@@ -108,7 +108,7 @@ establish that the contig represents a complete papillomavirus genome.
 
 ### Evolutionary relationship of the candidate E1 protein
 
-The predicted E1 amino-acid sequence from SRR23881956_63032 was aligned
+The predicted E1/L2 amino-acid sequence from SRR23881956_63032 was aligned
 with reference E1 proteins from BPV1, BPV2, BPV8, BPV25, and BPV43 using
 MAFFT with the L-INS-i method [Katoh et al. 2013]. A phylogenetic tree was generated
 using the Jones-Taylor-Thornton (JTT) amino-acid substitution model
@@ -190,9 +190,13 @@ with additional ORFs resembling E2, E6, E7, L1, and L2, suggests that
 the cluster shares several genomic features with known papillomaviruses.
 However, the representative contig is incomplete relative to typical
 papillomavirus genomes, and neither the metagenomic distribution nor the
-sequence similarities establish active bovine infection; read-level
-validation and improved genome reconstruction will be needed to clarify
-its biological identity and potential host association.
+sequence similarities establish active bovine infection. Furthermore, the 
+identity of E7 from contig SRR23881956_63032 needs to be further examined 
+since alphafold and blastp predictions were not definitive; it could be a 
+potential candidate for novel oncogene or having novel E7 function which 
+requires further investigation.Read-level validation and improved genome 
+reconstruction will be needed to clarify its biological identity and potential 
+host association.
 
 
 ## References
