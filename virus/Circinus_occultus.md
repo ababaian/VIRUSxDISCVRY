@@ -1,7 +1,7 @@
 
 # The Curious Case of *Circinus occultus*: When a Shorter Genome Encodes a Longer Predicted Protein
 
-Written by [Basma Oulidiba](https://github.com/oulidiba)
+Written by [Basma Oulidi](https://github.com/oulidiba)
 
 ## Name and Etymology
 
@@ -256,6 +256,7 @@ These findings suggest that an insertion or deletion may have altered the upstre
 All 59 predicted proteins contained the exact GYRDKG motif. This resembles the GYKDHG motif found in published Obelisk-α Oblin-1 [1,16].
 
 Both motifs share the GYxDxG pattern and occur at similar relative positions within the proteins.
+The biological function of this motif remains unknown. Its conservation provides a reason for further investigation but does not establish Oblin identity or evolutionary homology.
 
 Global protein sequence alignments were performed using EMBOSS Needle with the EBLOSUM62 substitution matrix, a gap opening penalty of 10 and a gap extension penalty of 0.5 [8,9].
 
@@ -323,7 +324,7 @@ The representative sequence was rotated by 200, 400 and 600 nucleotides in R. Ea
 
 All four sequences produced identical minimum free energies and centroid structure energies. Minor differences in ensemble free energy and ensemble diversity were observed following the 200-nucleotide rotation.
 
-These results support the robustness of predicted RNA folding energy to changes in the sequence starting position. However, they do not establish that all predicted base-pairing arrangements are identical or experimentally confirm physical circularity.
+These results support the robustness of predicted RNA folding energy to changes in the sequence starting position. However, rotation invariance is an expected property of circular RNA folding and does not independently establish physical circularity or demonstrate that all predicted base-pairing arrangements are identical.
 
 ## 4. Exploratory Phylogenetic Analysis
 
@@ -435,6 +436,23 @@ Supporting sequences and analysis outputs:
 
 The original sequence cluster assignments and sequencing metadata were provided through MGY441 at the University of Toronto [24]. Additional sequencing metadata are available through the NCBI Sequence Read Archive [10].
 
+### Representative sequence information
+
+- Contig: SRR6885499_328439
+- Cluster: 25541
+- Genome length: 802 nt
+- Predicted protein length: 219 aa
+
+Representative nucleotide sequence:
+[Download FASTA](img/Circinus_occultus/data/representative.fasta)
+
+### Predicted representative protein
+
+```fasta
+>SRR6885499_328439_ORF2_219aa
+MIDSRLYKNEILASYIRACGIVHRDVLRELESRRSQVSKAPLGFLGIFPRKFRSRNHFLRVKMFLDYERINPTSDEELRTYILLLNDEYQKQNKTVKFKEPYNFIVQVPVTQWIRYKSQFFPKRRILPQILEDASHGKIWIAPKNPQARVPKKSRVRGYRDKGSALSEDTKARREANRQAANEEAERFLLRTALALAHRMRVLPTEDDYREAVRLVLQR
+```
+
 # References
 
 [1] Zheludev, I. N., et al. (2024). Viroid-like colonists of human microbiomes. Cell, 187(23), 6521–6536.e18. https://doi.org/10.1016/j.cell.2024.09.033
@@ -489,9 +507,8 @@ The original sequence cluster assignments and sequencing metadata were provided 
 
 # AI Disclosure
 
-ChatGPT was used to help generate and troubleshoot portions of the R code when I encountered difficulties during my analyses. I developed the research questions, selected the analyses and evaluated the results, with AI assistance where needed.
-
-The dating profile cover image was generated using AI based on my scientific findings and original figures. AI also assisted with organizing and refining the written report.
+ChatGPT was used to help troubleshoot portions of the R code when I encountered difficulties during my analyses. 
+The dating profile cover image was generated using AI based on my scientific findings and original figures.
 
 # Viral Short Story
 
