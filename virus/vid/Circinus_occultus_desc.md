@@ -8,7 +8,7 @@
 
 Presented by: [Basma Oulidi](https://github.com/oulidiba)
 
-Project link: [The Curious Case of Circinus occultus](https://github.com/ababaian/VIRUSxDISCVRY/blob/main/virus/Circinus_occultus.md)
+Project link: [The Curious Case of Circinus occultus](../Circinus_occultus.md)
 
 **How can a genome that is one nucleotide shorter encode a protein that is 31 amino acids longer? A scientific mystery where less unexpectedly becomes more.**
 
