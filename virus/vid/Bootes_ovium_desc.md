@@ -10,7 +10,7 @@
 
 presented by: Jihyuk Yoon
 
-project link: [project link](https://github.com/ababaian/VIRUSxDISCVRY/blob/main/virus/Bootes_ovium.md)
+project link: [project link](../Bootes_ovium.md)
 
 video link: [video](https://youtu.be/tEB941aXaG4)
 
