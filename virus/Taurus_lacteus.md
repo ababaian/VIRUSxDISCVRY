@@ -192,11 +192,12 @@ However, the representative contig is incomplete relative to typical
 papillomavirus genomes, and neither the metagenomic distribution nor the
 sequence similarities establish active bovine infection. Furthermore, the 
 identity of E7 from contig SRR23881956_63032 needs to be further examined 
-since alphafold and blastp predictions were not definitive; it could be a 
+since alphafold and blastp predictions were not definitive; based on previous
+studies on human papillomaviruses, the ORF2 E7 like sequence here could be a 
 potential candidate for novel oncogene or having novel E7 function which 
-requires further investigation.Read-level validation and improved genome 
-reconstruction will be needed to clarify its biological identity and potential 
-host association.
+requires further investigation [McLaughlin-Drubin et al. 2009]. Read-level 
+validation and improved genome reconstruction will be needed to clarify its 
+biological identity and potential host association.
 
 
 ## References
@@ -262,6 +263,9 @@ host association.
 
 14. Enemark, E. J., & Joshua-Tor, L. (2006). Mechanism of DNA translocation in a
     replicative hexameric helicase. Nature, 442(7100), 270-275.
+    
+15. McLaughlin-Drubin ME, Münger K. The human papillomavirus E7 oncoprotein. Virology.
+    2009 Feb;384(2):335-44. doi:10.1016/j.virol.2008.10.006
 
 ## Viral Short Story
 
