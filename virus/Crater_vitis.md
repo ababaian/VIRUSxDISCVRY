@@ -6,8 +6,6 @@ Written by [Demeng Chen](https://github.com/demengc). I used generative AI to cl
 
 I am proposing *Crater vitis* because Crater is the constellation of the cup, and *vitis* means "of the grapevine." The fungal isolate that I am working with came from a Champagne vineyard, and I wanted to reference a cup of wine from the grapes of this vineyard.
 
-![Minecraft archive with illuminated paths marking the Spresiano vineyard](img/Crater_vitis/minecraft_cover.jpg)
-
 ## Abstract
 
 A single fungal isolate from grapevine wood may contain several RNA viruses [Comont et al. 2024]. A 791-nucleotide RNA candidate, which I have dubbed *Crater vitis*, was found in a sequencing library from *Neofusicoccum parvum* isolated from a grapevine in Champagne, France. I searched public sequencing data to see where else this RNA occurred and compared its predicted structure with those of published Obelisks. The four strongest additional matches came from a single Italian vineyard. Three pools of fungal isolates and one pooled sample of wood from asymptomatic vines each matched 78% to 86% of the candidate's overlapping 31-nucleotide segments [Nerva et al. 2019, p. 2899 and 2022, pp. 2683, 2692]. Five libraries from a turkey study matched 52% to 64%. The predicted minimum-energy fold of *Crater vitis* paired 79% of its bases along one unbranched path. Five of ten distinct Obelisk sequences of the same length had unbranched folds. None of 199 shuffles preserving dinucleotide counts did, and all had higher predicted folding energies. The French and Italian samples give me moderate confidence in a vineyard association. A wood-associated fungus could carry this RNA, but I could not identify a host or determine whether *Crater vitis* is related to Obelisks.
