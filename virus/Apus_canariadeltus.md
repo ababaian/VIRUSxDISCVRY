@@ -36,25 +36,28 @@ RNA sequencing represents a powerful tool for identifying both known and previou
 
 ### **Identification of a potential delta antigen (DAg) viral sequence**
 
-1. Sample Origin and Ecological Context
 
+1. Sample Origin and Ecological Context
 My assingned sequence was Contig:SRR18573502_9271 (Cluster30:4748919), originated from a human skin-lesion RNA-seq sample from SRA Study SRP367030, BioProject PRJNA821903.The associated publication, by Saeidian et al., in affiliation with the Thomas Jefferson University, was named "Whole transcriptome sequencing based concomitant detection of viral and human genetic determinants of cutaneous lesions"[3], and included nine human skin samples(BioSamples: SAMN27155763–SAMN27155771), both lesion and normal skin, collected from a pool of participants, ages 8–34. These corresponded  to 9 SRA experiments(SRX14702476–SRX14702484), with corresponding SRA runs(SRR18573502–SRR18573510). The assigned contig was associated with run SRR18573502, experiment SRX14702484, and BioSample SAMN27155771, named AI_JA_Lesion6, a lesion-positive sample. All samples were sequenced using the paired-end Illumina HiSeq 1000 technology, with transcriptomic libraries.
 (see: https://www.ncbi.nlm.nih.gov/Traces/study?acc=SRP367030&o=acc_s%3Aa&s=SRR18573502,SRR18573503,SRR18573504,SRR18573505,SRR18573506,SRR18573507,SRR18573508,SRR18573509,SRR18573510).
 
 
-2. Investigation Across Associated SRA Experiments
 
-To investigate whether the candidate occurred in other samples, I used NCBI SRA BLAST to search the other eight associated experiments. Only one additional partial match was identified, in SRR18573506 (SRX14702480), another lesion-positive sample. This alignment showed 79% identity and 3% query coverage (nucleotides 430–487), insufficient to establish the presence of the complete candidate sequence. Although the search across related SRA experiments provided little evidence that the candidate sequence was independently present in other samples, I next investigated its sequence similarity to known records of nucleotide sequences, in order to explore its origin and potentially its classification as a virus.
+2. Investigation Across Associated SRA Experiments
+To investigate whether the candidate occurred in other samples, I used NCBI SRA BLAST to search the other eight associated experiments. Only one additional partial match was identified, in SRR18573506 (SRX14702480), another lesion-positive sample. This alignment showed 79% identity and 3% query coverage (nucleotides 430–487), insufficient to establish the presence of the complete candidate sequence.
+
+Although the search across related SRA experiments provided little evidence that the candidate sequence was independently present in other samples, I next investigated its sequence similarity to known records of nucleotide sequences, in order to explore its origin and potentially its classification as a virus.
+
+
 
 3. Sequence Alignment and ORF Investigation
-
 I subsequently performed BLASTn against the NCBI nucleotide database (nt). The two highest-scoring matches, PZ133664.1 and BR001664.1, corresponded to Serinus canaria-associated deltavirus delta antigen (DAg) gene records, showing 76.84% identity (65% coverage) and 76.88% identity (45% coverage), respectively(see BLAST results folder).
 
 The similarity to known deltavirus records motivated a further examination of the candidate's open reading frames.Using NCBI ORF Finder, I identified predicted coding regions and compared their positions with the BLASTn alignments of deltavirus gene records.
 
 
-4. Evaluation of Deltavirus-Associated Genomic Features
 
+4. Evaluation of Deltavirus-Associated Genomic Features
 Finally, I performed BLASTp analyses on ORF14 and ORF5, which were selected based on their sufficient lengths and overlap with the previously identified nucleotide alignments.
 
 >lcl|ORF14
@@ -66,9 +69,6 @@ TETRKEIRETEEKLQKLRRRKRKLEAENPWLGNILGIIK
 MDTAVPPKKRKRREKDNYSEEERERYKKYKSLLNKANQLSKKGKRLTPED
 QGTLMALAAILGGQLPEGVVGPEAPGGVNPLLVLGHPPAGENPFGLDLTG
 VPYSLVPQGTIDVRGDHQF
-
-A blastp search on the translated ORF14 revealed a putative delta antigen (DAg) homolog; the highest identity match was a Serinus canaria-associated delta antigen, consistent with the match identified in the initial BLASTn search. 
-(search date: December 6, 2026, accession: FAA01386.1, percent-identity: 75.76%, coverage: 47%, e-value: 4e-21). Second best match was another antigen,Hepatis delta antigen(search date: December 6, 2026, accession: XIT98883.1, percent-identity: 63.83%, coverage: 34%, e-value: 2e-08).
 
 
 A BLASTp search of the translated ORF14 revealed a putative Delta antigen (DAg) homolog. The highest-scoring match corresponded to the Serinus canaria-associated deltavirus delta antigen, consistent with the match identified in the initial BLASTn search (search date: December 6, 2026; accession: FAA01386.1; percent identity: 75.76%; query coverage: 47%; E-value: 4 × 10^(-21)). The second highest-scoring match was another hepatitis delta antigen (accession: XIT98883.1; percent identity: 63.83%; query coverage: 34%; E-value: 2 × 10^(-8)).
@@ -100,7 +100,8 @@ MAAVPEKSSGGKKATGSDSRGTTLEKWAETRREIRELEEKLQKLRRRKRKLEAENPWLGNILGIIKEKPS
 PDAGRSPRKVKEVEVPMEASAPPKKRRRKEKNNYSEEERERYKKYKSLLNKANQLSKRGKRLPPEEQGTL
 MALTAILGERIPEGLVGPEAPGGVNPLLVSGSRPLGENPFGLNLTGVPYTIGPPGVLDIRGDQQI
 
-Moreover, there was another putative conserved domain identified, namely PRTRC_E domain(Pfam accession: pfam195556, aa position 14-44 in the ORF, E-value 7.71 × 10^(⁻3)). This was a more ambiguous result, as the PRTRC system protein E is part of a novel genetic system characterized by several proteins and is often found in plasmids.}
+Moreover, there was another putative conserved domain identified, namely PRTRC_E domain(Pfam accession: pfam195556, aa position 14-44 in the ORF, E-value 7.71 × 10^(⁻3)). This was a more ambiguous result, as the PRTRC system protein E is part of a novel genetic system characterized by several proteins and is often found in plasmids.
+
 
 
 ### Virus Genome {Q3}
@@ -137,7 +138,7 @@ Finally, AlphaFold3 predictions revealed alpha-helical features in both ORF5 and
 Altogether, the findings of this research project suggest my assigned element has a strong chance of coinciding with previously characterized deltaviruses, with a high empahsis on the Serinus canaria-assocaited deltavirus.
 
 
-## References
+## References 
 
 
 1. National Center for Biotechnology Information. (n.d.). BLAST databases. U.S. National Library of Medicine. https://blast.ncbi.nlm.nih.gov/doc/blast-help/blastdatabases.html
