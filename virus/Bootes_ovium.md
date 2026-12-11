@@ -59,6 +59,10 @@ MPTRLGPGPPSRQVWTRGRVGDPVG
 
 **Figure 2B.** Conservation of the predicted 25-aa peptide in the 91 other contigs of cluster 16203. Bars show the number of contigs with identical ORF DNA (47), changed ORF DNA but the identical peptide (18), one amino-acid change with the start and stop codons kept (15), or none of these (11).
 
+### Potential Reason For Circularity
+
+A potential reason for the circular RNA is a lariat. I opened the sheep chromosome 12 BLAT hit in the UCSC Genome Browser (assembly GCF_016772045.2) and zoomed in until I could read the individual bases at both ends of the RERE intron. Using the NCBI RefSeq track, I identified the first intronic base where the upstream exon box ended (44,395,967) and the last intronic base before the next exon box began (44,396,208). Comparing these coordinates with my BLAT hit showed that the contig covered the first 216 nt of the 242-nt intron in the direction of RERE transcription, leaving 26 nt beyond the aligned region. The exact match to the intron start is consistent with a lariat, a loop formed during splicing. However, the reference base at the other end of the proposed loop (44,396,182) was C, whereas the usual branch point is A.
+
 
 ## Discussion
 
