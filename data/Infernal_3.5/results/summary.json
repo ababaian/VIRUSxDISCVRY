@@ -1,0 +1,105 @@
+{
+  "input_sha256": {
+    "serratus_fasta": "292a0eed8ae554a6901118dc58203abcda44284f43186ee63ec1d996ae1e52b2",
+    "serratus_orfs": "8b3d0b25417a0bf6f3b25019039af91f5883bad2e30a607c089f0658857c4edf",
+    "genbank_fasta": "bff771a7ef5cd743633319d451be459bc372dc4ff93a61e4c0c73c53835587ed",
+    "public_fasta": "8a3565d4bf2b199460c1e914b26759fd68ec4a3d4d257c472b707990c18f45b9",
+    "shuffle_fasta": "e08e74c602664ec266569e4995ba2d9aea98eb8f2bc0ea93a95674dc0a5add90",
+    "technical_fasta": "3f1de3f8890d9d8304d3f8e6e1b515d9c397eb68bd501980d5c34428fa3432e0",
+    "anchor_archive": "78c15198e7317e279945843e39a13db4554868299ea7541713ff240797fe5334",
+    "model_scope": "ca0db84aa609583ddb86d1d9d3862d78ab2c1f6178f50911689aa99ffd96daa3",
+    "covariance_models": "be292e9fe0fb40799d337b47d96be02458b05334db714ed52eafc1d2c1404bed",
+    "search_code": "1fae29571da3e6d5ec6bd85706c7378b684fba1b79f062789d8b17d97dd2b726"
+  },
+  "cmsearch_options": [
+    "--max",
+    "--cpu",
+    "0",
+    "--noali",
+    "-E",
+    "10000",
+    "-Z",
+    "47.416758"
+  ],
+  "cmsearch_version": "# INFERNAL 1.1.5 (Sep 2023)",
+  "cmsearch_sha256": "8cc3a5719093ca8cc97a5f359a184c288fbdee3f01d0f383dcf17abf48081a99",
+  "target_batches_by_model": {
+    "RF04191": 12
+  },
+  "reported_hits_sha256": "08112a40557febd0ec4dbc2f3ddecc0e5453e972c409c54c6d8a6a929fe86dac",
+  "panel_counts": {
+    "public_positive": 17,
+    "negative_shuffle": 22,
+    "serratus": 104,
+    "anchor_positive": 1,
+    "technical_positive": 1
+  },
+  "serratus_orf_length_pass": 106,
+  "exact_reference_duplicates": {
+    "SRR5864109_24727_length_655_cov_1.701031": {
+      "length_nt": 582,
+      "reference_id": "OV121031.14",
+      "reference_orientation": "+",
+      "reference_offset_nt": 0
+    },
+    "SRR6201737_171868_length_513_cov_5": {
+      "length_nt": 483,
+      "reference_id": "OV121013.14",
+      "reference_orientation": "+",
+      "reference_offset_nt": 0
+    }
+  },
+  "models": [
+    "RF00008",
+    "RF00094",
+    "RF00163",
+    "RF00173",
+    "RF00622",
+    "RF01787",
+    "RF01788",
+    "RF01865",
+    "RF02275",
+    "RF02276",
+    "RF02277",
+    "RF02678",
+    "RF02679",
+    "RF02681",
+    "RF02682",
+    "RF02684",
+    "RF03152",
+    "RF03154",
+    "RF03160",
+    "RF04188",
+    "RF04190",
+    "RF04191"
+  ],
+  "evalue_cutoffs_exclusive": {
+    "hammerhead": "250",
+    "other": "31"
+  },
+  "calls": {
+    "public_positive": {
+      "both_strands": 17
+    },
+    "negative_shuffle": {
+      "no_qualifying_hit": 22
+    },
+    "serratus": {
+      "both_strands": 84,
+      "single_strand": 19,
+      "no_qualifying_hit": 1
+    },
+    "anchor_positive": {
+      "both_strands": 1
+    },
+    "technical_positive": {
+      "technical_pass": 1
+    },
+    "serratus_reference_duplicate": {
+      "represented_by_reference": 2
+    }
+  },
+  "serratus_paired_calls_including_reference_aliases": 86,
+  "negative_controls_with_any_qualifying_strand": 0,
+  "reported_hit_count": 1500
+}

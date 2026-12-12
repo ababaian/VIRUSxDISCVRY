@@ -1,0 +1,38 @@
+accession	name	type	description
+RF04191	Hairpin-meta2	Gene; ribozyme;	Hairpin ribozyme 2 from viruses-like metatranscriptomes
+RF00173	Hairpin	Gene; ribozyme;	Hairpin ribozyme
+RF04190	Hairpin-meta1	Gene; ribozyme;	Hairpin ribozyme 1 from viruses-like metatranscriptomes
+RF00008	Hammerhead_3	Gene; ribozyme;	Hammerhead ribozyme (type III)
+RF00163	Hammerhead_1	Gene; ribozyme;	Hammerhead ribozyme (type I)
+RF02276	Hammerhead_II	Gene; ribozyme;	Hammerhead ribozyme (type II)
+RF02275	Hammerhead_HH9	Gene; ribozyme;	Hammerhead ribozyme HH9
+RF02277	Hammerhead_HH10	Gene; ribozyme;	Hammerhead ribozyme HH10
+RF00009	RNaseP_nuc	Gene; ribozyme;	Nuclear RNase P
+RF03152	RAGATH-1-hammerhead	Gene; ribozyme;	RAGATH-1 hammerhead ribozyme
+RF00028	Intron_gpI	Intron;	Group I catalytic intron
+RF00029	Intron_gpII	Intron;	Group II catalytic intron
+RF02472	Gl_RNase_MRP	Gene; ribozyme;	Giardia RNase MRP
+RF00030	RNase_MRP	Gene; ribozyme;	RNase MRP
+RF00094	HDV_ribozyme	Gene; ribozyme;	Hepatitis delta virus ribozyme
+RF02682	HDV-F-prausnitzii	Gene; ribozyme;	HDV ribozyme from F. prausnitzii
+RF00621	CoTC_ribozyme	Gene; ribozyme;	Beta-globin co-transcriptional cleavage ribozyme
+RF00622	CPEB3_ribozyme	Gene; ribozyme;	Mammalian CPEB3 ribozyme
+RF01787	drz-agam-1	Gene; ribozyme;	drz-agam-1 ribozyme
+RF01788	drz-agam-2-2	Gene; ribozyme;	drz-agam-2-2 ribozyme
+RF01807	GIR1	Gene; ribozyme;	GIR1 branching ribozyme
+RF01865	Vg1_ribozyme	Gene; ribozyme;	Manganese dependent ribozyme in Vg1 mRNA
+RF02688	RAGATH-13	Gene; ribozyme;	RAGATH-13 RNA
+RF00011	RNaseP_bact_b	Gene; ribozyme;	Bacterial RNase P class B
+RF00373	RNaseP_arch	Gene; ribozyme;	Archaeal RNase P
+RF00010	RNaseP_bact_a	Gene; ribozyme;	Bacterial RNase P class A
+RF01577	RNase_P	Gene; ribozyme;	Plasmodium RNase_P
+RF02357	RNaseP-T	Gene; ribozyme;	RNaseP truncated form
+RF02678	Hatchet	Gene; ribozyme;	Hatchet ribozyme
+RF02679	Pistol	Gene; ribozyme;	Pistol ribozyme
+RF02681	Twister-sister	Gene; ribozyme;	Twister_sister_ribozyme
+RF03154	twister-P3	Gene; ribozyme;	type-P3 twister ribozyme
+RF02684	Twister-P5	Gene; ribozyme;	Type-P5 twister ribozyme
+RF03160	twister-P1	Gene; ribozyme;	type-P1 twister ribozyme
+RF02685	RAGATH-5	Gene; ribozyme;	RAGATH-5 RNA
+RF02686	RAGATH-6	Gene; ribozyme;	RAGATH-6 RNA
+RF04188	Hovlinc	Gene; ribozyme;	Hovlinc ribozyme (hominin vlincRNA-located)

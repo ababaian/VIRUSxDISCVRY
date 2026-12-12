@@ -1,0 +1,189 @@
+---
+title: "Inf_ORF_hailmary"
+output: html_document
+date: "2026-11-25"
+---
+
+```{r}
+
+library(Biostrings)
+library(data.table)
+
+# Paths are relative to the folder containing this Rmd.
+fasta_path <- file.choose()
+metadata_path <- file.choose()
+output_path <- "ROD-1M_div3_RNAseq_circles.csv"
+
+# Read headers and lengths without loading all nucleotide sequences into R.
+rod_index <- fasta.index(fasta_path, seqtype = "DNA")
+headers <- rod_index$desc
+
+# Apply the same length test as in your A2.
+divisible_by_3 <- rod_index$seqlength %% 3L == 0L
+
+# A same-orientation link keeps the direction when it loops back.
+plus_to_plus <- grepl(" L:\\+:[0-9]+:\\+( |$)", headers)
+minus_to_minus <- grepl(" L:-:[0-9]+:-( |$)", headers)
+
+# An opposite-orientation link flips direction.
+opposite_link <- grepl(" L:(\\+:[0-9]+:-|-:[0-9]+:\\+)( |$)", headers)
+circle_links <- plus_to_plus & minus_to_minus & !opposite_link
+
+# Extract the contig ID and its source SRA run accession.
+candidate <- divisible_by_3 & circle_links
+contig_id <- sub("[[:space:]].*$", "", headers[candidate])
+run_accession <- sub("_.*$", "", sub("^ROD\\|", "", contig_id))
+
+run_info <- fread(
+  metadata_path,
+  select = c("acc", "assay_type", "organism", "biosample", "bioproject")
+)
+
+# Match the source run to the metadata and retain RNA-Seq runs.
+meta_row <- match(run_accession, run_info$acc)
+is_rna_seq <- !is.na(meta_row) & run_info$assay_type[meta_row] %in% "RNA-Seq"
+
+circle_table <- data.table(
+  contig_id = contig_id[is_rna_seq],
+  length_nt = rod_index$seqlength[candidate][is_rna_seq],
+  divisible_by_3 = divisible_by_3[candidate][is_rna_seq],
+  sra_run = run_accession[is_rna_seq],
+  assay_type = run_info$assay_type[meta_row[is_rna_seq]],
+  organism = run_info$organism[meta_row[is_rna_seq]],
+  biosample = run_info$biosample[meta_row[is_rna_seq]],
+  bioproject = run_info$bioproject[meta_row[is_rna_seq]],
+  fasta_header = headers[candidate][is_rna_seq]
+)
+
+fwrite(circle_table, output_path)
+
+cat("FASTA records:", nrow(rod_index), "\n")
+cat("Length divisible by 3 with circle links:", sum(candidate), "\n")
+cat("Of those, missing SRA run metadata:", sum(is.na(meta_row)), "\n")
+cat("RNA-Seq circle contigs written:", nrow(circle_table), "\n")
+cat("CSV:", normalizePath(output_path), "\n")
+
+head(circle_table)
+
+
+
+
+
+library(Biostrings)
+library(data.table)
+
+fasta_rows <- match(circle_table$fasta_header, rod_index$desc)
+
+if (anyNA(fasta_rows)) {
+  stop("Some headers in circle_table are missing from rod_index.")
+}
+
+has_stop_free_frame <- function(seqs) {
+  stop_free <- rep(FALSE, length(seqs))
+  if (length(seqs) == 0L) return(stop_free)
+
+  # Append two bases to capture codons that cross the circular junction.
+  circular_seqs <- xscat(seqs, subseq(seqs, start = 1L, end = 2L))
+
+  for (offset in 0:2) {
+    one_lap <- subseq(circular_seqs, start = offset + 1L, width = width(seqs))
+    protein <- translate(
+      one_lap,
+      no.init.codon = TRUE,
+      if.fuzzy.codon = "solve"
+    )
+    stop_free <- stop_free |
+      (vcountPattern("*", protein, fixed = TRUE) == 0L)
+  }
+
+  stop_free
+}
+
+# Read a batch at a time to keep memory use down.
+orf_gt_1 <- rep(FALSE, nrow(circle_table))
+batch_size <- 10000L
+
+if (nrow(circle_table) > 0L) {
+  for (first in seq.int(1L, nrow(circle_table), by = batch_size)) {
+    rows <- first:min(first + batch_size - 1L, nrow(circle_table))
+    seqs <- readDNAStringSet(rod_index[fasta_rows[rows], , drop = FALSE])
+
+    orf_gt_1[rows] <- has_stop_free_frame(seqs) |
+      has_stop_free_frame(reverseComplement(seqs))
+  }
+}
+
+orf_table <- copy(circle_table[orf_gt_1])
+orf_table[, longest_orf_gt_1 := TRUE]
+
+output_path <- file.path(
+  dirname(normalizePath(fasta_path, mustWork = TRUE)),
+  "ROD-1M_div3_RNAseq_circles_ORF_gt1.csv"
+)
+
+fwrite(orf_table, output_path)
+cat("Contigs passing all filters:", nrow(orf_table), "\n")
+cat("Saved to:", output_path, "\n")
+head(orf_table)
+```
+
+```{r}
+library(Biostrings)
+library(data.table)
+
+hits_with_sequences <- copy(orf_table)
+
+# Find each hit in the FASTA index, in the same order as the table.
+fasta_rows <- match(hits_with_sequences$fasta_header, rod_index$desc)
+
+if (anyNA(fasta_rows)) {
+  stop("Some hit headers were not found. Check that rod_index is for the ROD-1M FASTA.")
+}
+
+sequences <- character(nrow(hits_with_sequences))
+
+if (length(fasta_rows) > 0L) {
+  hits <- readDNAStringSet(rod_index[fasta_rows, , drop = FALSE])
+  sequences <- as.character(hits)
+}
+
+hits_with_sequences[, sequence := sequences]
+
+# Save the complete table beside the ROD-1M FASTA.
+output_path <- file.path(
+  dirname(normalizePath(fasta_path, mustWork = TRUE)),
+  "ROD-1M_ORF_gt1_hits_with_sequences.csv"
+)
+
+fwrite(hits_with_sequences, output_path)
+cat("Saved", nrow(hits_with_sequences), "hits to", output_path, "\n")
+
+View(hits_with_sequences)
+
+```
+```{r}
+library(Biostrings)
+
+stopifnot(
+  nrow(hits_with_sequences) > 0L,
+  !anyDuplicated(hits_with_sequences$contig_id)
+)
+
+blast_dir <- dirname(normalizePath(fasta_path, mustWork = TRUE))
+
+queries <- DNAStringSet(hits_with_sequences$sequence)
+names(queries) <- hits_with_sequences$contig_id
+
+writeXStringSet(queries, file.path(blast_dir, "rod_hits.fa"))
+cat("Exported", length(queries), "queries to", blast_dir, "\n")
+```
+```{r}
+query_path <- file.path(blast_dir, "rod_hits.fa")
+file.exists(query_path)
+cat(query_path, "\n")
+
+```
+
+So from the 1M file (to save me compute, I can go back to 11M later if I choose), I enriched for contigs that length divisible by 3, were from RNA-seq, circles (not hairpins), and had largest ORF size at least the length of the contig.
+
+This brought me to around 54000 contigs. I then ran BLASTn nt on this dataset to enrich for non-genomic sequences.  

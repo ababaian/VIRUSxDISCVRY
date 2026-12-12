@@ -1,0 +1,25 @@
+ElasticBLAST version: elastic-blast 1.5.0
+Database: core_nt (NCBI snapshot gs://blast-db/2026-10-22-01-05-01)
+Query FASTA: 3n_endlessorf_rod_hits.fa
+Query count: 54638 (FASTA headers; 54638 unique IDs)
+Search task: dc-megablast (blastn). The optional blastn sensitivity rerun was NOT performed.
+E-value: 1e-5
+Other options: -max_target_seqs 25 -max_hsps 1 -outfmt "6 qseqid saccver pident length qlen slen qcovhsp qstart qend sstart send evalue bitscore staxids sscinames stitle"
+Results prefix: gs://rod-elasticblast-gcp-583558090283/elasticblast/rod-3n-core-nt-gcp2-20261203-161831
+Date: 2026-12-03 (search ran 16:55 to 23:00 UTC)
+Cloud and region: Google Cloud (GCP), us-east4-b. NOT AWS.
+Machines: 3 x n1-highmem-64 (On-Demand), 62 CPUs per job
+Query batch size: batch-len 200000 (88 batches, 88 result files)
+Number of reported hits: 219836 hit rows; 17279 queries with at least one hit
+No-hit queries: 37359 (see no_reported_hit_ids.txt)
+
+Notes
+- The instructions were written for AWS. AWS could not be used: the account CPU limit was 32 (the machine needs 48) and Spot machines were taken back repeatedly. The same query file, database, task and options were run on GCP instead.
+- The header line in the instructions uses printf with '\t' inside single quotes, which writes a literal backslash-t. The with-header table here uses real tab characters.
+- A missing query ID in the table means no alignment passed the thresholds. It does not prove the sequence is novel.
+
+Files in this folder
+- rod-3n-core-nt-gcp2-20261203-161831.tsv                 combined hits, no header
+- rod-3n-core-nt-gcp2-20261203-161831.with-header.tsv     combined hits, with header
+- query_ids.txt, hit_ids.txt, no_reported_hit_ids.txt     ID lists
+- batch_*-blastn-core_nt.out.gz                           the 88 raw result files

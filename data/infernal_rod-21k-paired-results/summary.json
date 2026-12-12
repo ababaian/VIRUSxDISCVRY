@@ -1,0 +1,55 @@
+{
+  "contig_records": 21795,
+  "unique_sequences": 21536,
+  "cutoffs_exclusive": {
+    "DVR5": {
+      "stronger": "0.25",
+      "weaker": "0.48"
+    },
+    "Rfam": {
+      "stronger": "0.01",
+      "weaker": "0.22"
+    }
+  },
+  "record_counts": {
+    "dvr5_only": 265,
+    "rfam_only": 3,
+    "both": 287,
+    "combined": 555,
+    "dvr5_total": 552,
+    "rfam_total": 290,
+    "neither": 21240
+  },
+  "distinct_representatives": {
+    "dvr5_only": 264,
+    "rfam_only": 3,
+    "both": 283,
+    "combined": 550,
+    "dvr5_total": 547,
+    "rfam_total": 286,
+    "neither": 20986
+  },
+  "prior_symmetric_pair_calls": 544,
+  "additional_pair_calls": 11,
+  "best_model_pairs": {
+    "DVR5": {
+      "DVR4 + DVR4": 3,
+      "hhrbz_dv4 + hhrbz_dv4": 549
+    },
+    "Rfam": {
+      "RF00008 + RF00008": 283,
+      "RF00008 + RF00163": 2,
+      "RF00008 + RF02276": 2,
+      "RF02276 + RF02276": 3
+    }
+  },
+  "input_sha256": {
+    "dvr5_archive": "7c39cec23b77b367872c7965a45b92d35d257d295c6fec6bd51b6c68065cea47",
+    "dvr5_hits": "34a4136d277f9f94ecb934fd067799c49d53310931644de40729c3308534ced5",
+    "rfam_hits": "6069a173eb2ec09ba4121b58cdd57ac7d6e3bc5add065e7ee7fc11de2590c6b9",
+    "rfam_model_scope": "ca0db84aa609583ddb86d1d9d3862d78ab2c1f6178f50911689aa99ffd96daa3",
+    "contig_fasta": "adab27043d79d1b37e0cf86c8722e64288cd852f78a18bd315d2e1fce8ee06dd",
+    "representative_map": "02c6b952f9c6d30bdfa277a065651b9ed099e42845442668ecf3251c121a7b40"
+  },
+  "dvr5_archive": "/mnt/c/Users/angel/Downloads/dvr5-contig-results.tar.gz"
+}

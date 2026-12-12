@@ -1,0 +1,4 @@
+qseqid	sseqid	qlen	slen	pident	length	mismatch	gapopen	gaps	qstart	qend	sstart	send	sstrand	evalue	bitscore	qcovs	btop
+SRR18804340_61017_circle_61017	SRR20028847_97326	567	597	100.000	341	0	0	0	1	341	257	597	plus	5.28e-176	616	100	341
+SRR18804340_61017_circle_61017	SRR20028847_97326	567	597	100.000	256	0	0	0	312	567	1	256	plus	7.36e-130	462	100	256
+SRR18804340_61017_circle_61017	SRR20028847_196501	567	110	90.476	42	2	2	2	1	40	27	68	plus	4.37e-06	51.8	7	27GAAG2-C3-T6

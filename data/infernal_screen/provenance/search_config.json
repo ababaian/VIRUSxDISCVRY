@@ -1,0 +1,9 @@
+{
+  "input_sha256": "e2caba1bbbb142ad53bab743a2dd38a96b2e52734569267381f1fa02845c2cb1",
+  "circular": true,
+  "Z_megabases_both_strands": 47.416758,
+  "version": "# INFERNAL 1.1.5 (Sep 2023)",
+  "workers": 16,
+  "rfam_cm_sha256": "1378dd5927b4991d32956920f7b7bb1906bd04428b44ec6b2d8ae7c4895fba6d",
+  "rfam_seed_sha256": "41f014f4ab5628620935f089b1bb77987ebc162fda7c72bff368a32c9cccabac"
+}

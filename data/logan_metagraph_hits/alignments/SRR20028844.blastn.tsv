@@ -1,0 +1,3 @@
+qseqid	sseqid	qlen	slen	pident	length	mismatch	gapopen	gaps	qstart	qend	sstart	send	sstrand	evalue	bitscore	qcovs	btop
+SRR18804340_61017_circle_61017	SRR20028844_28019	567	479	100.000	390	0	0	0	178	567	1	390	plus	0.0	704	84	390
+SRR18804340_61017_circle_61017	SRR20028844_28019	567	479	100.000	89	0	0	0	1	89	391	479	plus	3.22e-39	161	84	89

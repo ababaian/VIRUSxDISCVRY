@@ -1,0 +1,992 @@
+record	source_id	group	dvr5_pair	rfam_pair	combined_pair
+R00002	OV121013.14	known_zeta	1	0	1
+R00003	OV121031.14	known_zeta	1	0	1
+R00004	SRR11011818;NODE_138865_length_412_cov_3.073746	known_zeta	0	1	1
+R00005	SRR11828805;NODE_98882_length_550_cov_4.985325	known_zeta	0	1	1
+R00006	SRR5839026;NODE_39584_length_481_cov_9.259804	known_zeta	1	0	1
+R00007	SRR12264489;NODE_63649_length_541_cov_16.369658	known_zeta	1	0	1
+R00008	SRR6323866;NODE_45724_length_541_cov_3.835470	known_zeta	1	0	1
+R00009	SRR11829260;NODE_28323_length_742_cov_26.500747	known_zeta	1	0	1
+R00010	SRR10482243;NODE_42858_length_739_cov_170.015015	known_zeta	0	0	0
+R00011	SRR7428111;NODE_12952_length_715_cov_3.442943	known_zeta	0	0	0
+R00012	SRR11450578;NODE_31793_length_535_cov_103.549784	known_zeta	1	0	1
+R00013	SRR5864101;NODE_39444_length_535_cov_1.967532_1	known_zeta	1	0	1
+R00014	SRR11614418;NODE_36159_length_751_cov_5.014749	known_zeta	1	0	1
+R00015	SRR8512518;NODE_18610_length_676_cov_17.376396	known_zeta	1	0	1
+R00016	SRR7286070;NODE_52073_length_484_cov_65.367397	known_zeta	1	0	1
+R00017	SRR8857868;NODE_110734_length_484_cov_15.513382	known_zeta	1	0	1
+R00018	SRR11565845;NODE_130856_length_499_cov_8.208920	known_zeta	1	1	1
+R00019	SRR5211381;NODE_2048_length_1501_cov_179.162465	archive_positive	0	0	0
+R00020	SRR5829939;NODE_6261_length_1485_cov_40.684136	archive_positive	0	1	1
+R00021	SRR11541460;NODE_602_length_1425_cov_4.164244	archive_positive	0	0	0
+R00022	SRR11541439;NODE_551_length_1423_cov_91.312227	archive_positive	0	0	0
+R00023	SRR11541437;NODE_722_length_1423_cov_88.466521	archive_positive	0	0	0
+R00024	SRR5212075;NODE_638_length_1422_cov_147.282431	archive_positive	0	0	0
+R00025	SRR5211388;NODE_1427_length_1421_cov_28.390208	archive_positive	0	0	0
+R00026	SRR5211390;NODE_2468_length_1421_cov_7.563056	archive_positive	0	0	0
+R00027	SRR5818314;NODE_2444_length_1421_cov_3.409496	archive_positive	0	0	0
+R00028	SRR11622356;NODE_12174_length_1419_cov_10.453938	archive_positive	0	0	0
+R00029	SRR5212867;NODE_1261_length_1418_cov_360.570260	archive_positive	0	0	0
+R00030	SRR11541450;NODE_555_length_1330_cov_591.996097	archive_positive	0	0	0
+R00031	SRR11541464;NODE_769_length_1330_cov_188.337237	archive_positive	0	0	0
+R00032	SRR8549368;NODE_533_length_1349_cov_9.641850	archive_positive	0	0	0
+R00033	SRR11565844;NODE_19350_length_1339_cov_97.303318	archive_positive	0	1	1
+R00034	SRR11565847;NODE_10463_length_1338_cov_8.755731	archive_positive	0	1	1
+R00035	SRR8526272;NODE_629_length_1337_cov_45.441456	archive_positive	0	0	0
+R00036	SRR11541435;NODE_966_length_1297_cov_12.518429	archive_positive	0	0	0
+R00037	SRR6337268;NODE_65200_length_1278_cov_80.755957	archive_positive	0	1	1
+R00038	SRR8549434;NODE_859_length_1224_cov_7.727194	archive_positive	0	1	1
+R00039	SRR11541439;NODE_918_length_1180_cov_740.998232	archive_positive	0	0	0
+R00040	SRR11541450;NODE_796_length_1180_cov_584.356322	archive_positive	0	0	0
+R00041	SRR11541462;NODE_1108_length_1180_cov_140.873563	archive_positive	0	0	0
+R00042	SRR11541457;NODE_1326_length_1180_cov_91.758621	archive_positive	0	0	0
+R00043	SRR11541432;NODE_1135_length_1180_cov_40.989390	archive_positive	0	0	0
+R00044	SRR11541463;NODE_1136_length_1180_cov_130.248453	archive_positive	0	0	0
+R00045	SRR11541464;NODE_1064_length_1180_cov_98.856764	archive_positive	0	0	0
+R00046	SRR11541462;NODE_1183_length_1150_cov_28.035422	archive_positive	0	0	0
+R00047	SRR7276859;NODE_12302_length_1169_cov_842.930657	archive_positive	0	1	1
+R00048	SRR7080627;NODE_19832_length_878_cov_4.642236	archive_positive	0	0	0
+R00049	SRR5246516;NODE_11257_length_702_cov_77.027027	archive_positive	1	0	1
+R00050	SRR5659283;NODE_11704_length_679_cov_5.405941	archive_positive	1	0	1
+R00051	SRR5247040;NODE_103383_length_673_cov_64.506667_1	archive_positive	0	0	0
+R00052	SRR7006911;NODE_13807_length_670_cov_30.618090	archive_positive	1	0	1
+R00053	SRR7007034;NODE_41331_length_670_cov_49.884422	archive_positive	1	0	1
+R00054	SRR5246523;NODE_14466_length_628_cov_1.877477	archive_positive	1	0	1
+R00055	SRR5466366;NODE_67128_length_607_cov_116.333333	archive_positive	1	0	1
+R00056	SRR8554412;NODE_25026_length_607_cov_4.406367	archive_positive	1	0	1
+R00057	SRR5467091;NODE_61992_length_607_cov_50.138577	archive_positive	1	0	1
+R00058	SRR5215323;NODE_38233_length_586_cov_33.502924	archive_positive	1	0	1
+R00059	SRR7007034;NODE_71572_length_568_cov_3.478788	archive_positive	1	1	1
+R00060	SRR11622354;NODE_146097_length_544_cov_5.946921	archive_positive	1	0	1
+R00061	SRR11565414;NODE_368064_length_465_cov_15.591837_1	archive_positive	1	0	1
+R00062	SRR11541447;NODE_14476_length_378_cov_20.267477	archive_positive	1	0	1
+R00063	SRR8549418;NODE_24050_length_370_cov_7.686869	archive_positive	1	0	1
+R00064	SRR4021378;NODE_23_length_5079_cov_11.004195	archive_positive	1	1	1
+R00065	SRR6337268;NODE_1064_length_4951_cov_32.576074	archive_positive	1	1	1
+R00066	SRR7976660;NODE_109_length_4954_cov_13.265929	archive_positive	1	1	1
+R00067	SRR6973926;NODE_54_length_4953_cov_10.586066	archive_positive	1	1	1
+R00068	SRR6337274;NODE_1207_length_4928_cov_16.849599	archive_positive	1	1	1
+R00069	SRR10968249;NODE_55_length_4990_cov_237.680090	archive_positive	1	1	1
+R00070	SRR6337273;NODE_320_length_4926_cov_23.067009	archive_positive	1	1	1
+R00071	SRR8535382;NODE_69_length_4934_cov_5.416375	archive_positive	1	1	1
+R00072	SRR6337274;NODE_1224_length_4913_cov_24.478772	archive_positive	1	1	1
+R00073	SRR4022183;NODE_21_length_4918_cov_8.153354	archive_positive	1	1	1
+R00074	SRR8640669;NODE_582_length_4893_cov_328.089595	archive_positive	1	1	1
+R00075	SRR7976619;NODE_106_length_4905_cov_13.659147	archive_positive	1	1	1
+R00076	SRR6973924;NODE_48_length_4905_cov_4.388038	archive_positive	1	1	1
+R00077	SRR5215306;NODE_344_length_4903_cov_10.766046	archive_positive	1	1	1
+R00078	SRR7535022;NODE_76_length_4898_cov_9.853057	archive_positive	1	1	1
+R00079	SRR7004591;NODE_5_length_4893_cov_5.839212	archive_positive	1	1	1
+R00080	SRR6765938;NODE_61_length_4871_cov_26.185077	archive_positive	1	1	1
+R00081	SRR7533630;NODE_102_length_4849_cov_29.376466	archive_positive	1	1	1
+R00082	SRR6337267;NODE_1207_length_4834_cov_11.403939	archive_positive	1	1	1
+R00083	SRR7004713;NODE_18_length_4843_cov_2.910692	archive_positive	1	1	1
+R00084	SRR8420479;NODE_14_length_4843_cov_12.603354	archive_positive	1	1	1
+R00085	SRR6337269;NODE_249_length_4830_cov_25.714196	archive_positive	1	0	1
+R00086	SRR6337268;NODE_1183_length_4830_cov_12.908996	archive_positive	1	0	1
+R00087	SRR9030690;NODE_131_length_4842_cov_11.447054	archive_positive	1	1	1
+R00088	SRR6337274;NODE_1303_length_4829_cov_16.616191	archive_positive	1	1	1
+R00089	SRR6943126;NODE_222_length_4822_cov_9.365340	archive_positive	1	1	1
+R00090	SRR7152998;NODE_10_length_4821_cov_43.568450	archive_positive	1	1	1
+R00091	SRR4021379;NODE_12_length_4810_cov_34.636268	archive_positive	1	1	1
+R00092	SRR11678449;NODE_160_length_4803_cov_8.546089	archive_positive	1	1	1
+R00093	SRR8549887;NODE_13_length_4800_cov_6.334039	archive_positive	1	1	1
+R00094	SRR6337267;NODE_1252_length_4788_cov_68.312037	archive_positive	1	1	1
+R00095	SRR6943233;NODE_469_length_4795_cov_32.270436	archive_positive	1	1	1
+R00096	SRR6973844;NODE_90_length_4793_cov_35.470975	archive_positive	1	1	1
+R00097	SRR4021379;NODE_13_length_4792_cov_75.246662	archive_positive	1	1	1
+R00098	SRR9006460;NODE_8_length_4779_cov_7.568848	archive_positive	1	1	1
+R00099	SRR7004596;NODE_21_length_4779_cov_4.206757	archive_positive	1	1	1
+R00100	SRR10849351;NODE_479_length_4778_cov_57.474389	archive_positive	1	1	1
+R00101	SRR8549995;NODE_18_length_4778_cov_6.589586	archive_positive	1	1	1
+R00102	SRR5252572;NODE_120_length_4767_cov_22.579250	archive_positive	1	1	1
+R00103	SRR5258660;NODE_192_length_4767_cov_28.093524	archive_positive	1	1	1
+R00104	SRR6337268;NODE_1278_length_4749_cov_14.749360	archive_positive	1	1	1
+R00105	SRR7976660;NODE_128_length_4760_cov_10.320247	archive_positive	1	1	1
+R00106	SRR6337268;NODE_1290_length_4743_cov_19.821871	archive_positive	1	1	1
+R00107	SRR4022164;NODE_26_length_4755_cov_15.506621	archive_positive	1	1	1
+R00108	SRR6057751;NODE_2194_length_4748_cov_6.417968_1	archive_positive	1	1	1
+R00109	SRR6765938;NODE_67_length_4742_cov_44.558578	archive_positive	1	1	1
+R00110	SRR6337273;NODE_375_length_4729_cov_12.705013	archive_positive	1	1	1
+R00111	SRR6337274;NODE_1456_length_4702_cov_26.148890	archive_positive	1	1	1
+R00112	SRR8549914;NODE_27_length_4700_cov_8.922844	archive_positive	1	1	1
+R00113	SRR8549884;NODE_22_length_4685_cov_9.246531	archive_positive	1	1	1
+R00114	SRR6337267;NODE_1367_length_4669_cov_16.851997	archive_positive	1	1	1
+R00115	SRR6337274;NODE_1498_length_4668_cov_74.177773	archive_positive	1	1	1
+R00116	SRR5829936;NODE_101_length_4676_cov_6.857701	archive_positive	1	1	1
+R00117	SRR7533630;NODE_117_length_4669_cov_12.640339	archive_positive	1	1	1
+R00118	SRR7533630;NODE_119_length_4654_cov_24.871425	archive_positive	1	1	1
+R00119	SRR4022175;NODE_29_length_4654_cov_14.056320	archive_positive	1	1	1
+R00120	SRR8549407;NODE_16_length_4641_cov_7.645797	archive_positive	1	1	1
+R00121	SRR6337274;NODE_1542_length_4627_cov_80.911082	archive_positive	1	1	1
+R00122	SRR6337273;NODE_411_length_4626_cov_11.338007	archive_positive	1	1	1
+R00123	SRR8549887;NODE_17_length_4625_cov_21.013620	archive_positive	1	1	1
+R00124	SRR8549483;NODE_26_length_4625_cov_10.010764	archive_positive	1	1	1
+R00125	SRR8549882;NODE_917_length_4625_cov_10.461336	archive_positive	1	1	1
+R00126	SRR8549461;NODE_25_length_4625_cov_5.471441	archive_positive	1	1	1
+R00127	SRR7534944;NODE_134_length_3332_cov_6.510279	archive_positive	1	1	1
+R00128	SRR8549884;NODE_80_length_3141_cov_6.603651	archive_positive	1	1	1
+R00129	SRR9320184;NODE_282_length_2906_cov_14.975644	archive_positive	1	1	1
+R00130	SRR10849351;NODE_5962_length_2328_cov_3.588470	archive_positive	1	0	1
+R00131	SRR4022180;NODE_242_length_2113_cov_6.153431	archive_positive	1	1	1
+R00132	SRR6337268;NODE_20196_length_2010_cov_179.818881	archive_positive	1	1	1
+R00133	SRR9030809;NODE_2788_length_2022_cov_6.977424	archive_positive	1	1	1
+R00134	SRR6337269;NODE_3854_length_2007_cov_61.005139	archive_positive	1	1	1
+R00135	SRR11622354;NODE_3869_length_1973_cov_6.824737	archive_positive	1	1	1
+R00136	SRR6943136;NODE_2406_length_1902_cov_10.653909	archive_positive	1	1	1
+R00137	SRR6058037;NODE_2482_length_1874_cov_5.583009	archive_positive	1	1	1
+R00138	SRR7540366;NODE_1701_length_1868_cov_15.905292	archive_positive	1	1	1
+R00139	SRR9030682;NODE_950_length_1867_cov_4.847269	archive_positive	1	0	1
+R00140	SRR6057750;NODE_2872_length_1837_cov_7.030612	archive_positive	1	1	1
+R00141	SRR6943128;NODE_3843_length_1837_cov_50.251701	archive_positive	1	1	1
+R00142	SRR7004667;NODE_357_length_1828_cov_4.386895	archive_positive	1	1	1
+R00143	SRR7532745;NODE_781_length_1803_cov_2.338150	archive_positive	1	1	1
+R00144	SRR7004595;NODE_303_length_1790_cov_2.056494	archive_positive	1	1	1
+R00145	SRR11679754;NODE_4973_length_1780_cov_9.520211	archive_positive	0	0	0
+R00146	SRR8405205;NODE_393_length_1758_cov_3.413650	archive_positive	1	1	1
+R00147	SRR7004596;NODE_359_length_1752_cov_2.025610	archive_positive	1	1	1
+R00148	SRR7004605;NODE_296_length_1745_cov_3.170455	archive_positive	1	1	1
+R00149	SRR6943136;NODE_3100_length_1742_cov_14.721989	archive_positive	1	1	1
+R00150	SRR8435702;NODE_5661_length_1718_cov_5.435258	archive_positive	1	1	1
+R00151	SRR8435736;NODE_395_length_1714_cov_6.498477	archive_positive	1	1	1
+R00152	SRR7004593;NODE_228_length_1713_cov_4.385976	archive_positive	1	1	1
+R00153	SRR7004605;NODE_312_length_1713_cov_3.814634	archive_positive	1	1	1
+R00154	SRR7004668;NODE_182_length_1712_cov_4.760220	archive_positive	1	1	1
+R00155	SRR8549456;NODE_333_length_1712_cov_5.046980	archive_positive	1	1	1
+R00156	SRR8435781;NODE_222_length_1711_cov_3.484127	archive_positive	1	1	1
+R00157	SRR8405201;NODE_372_length_1710_cov_2.257178	archive_positive	1	1	1
+R00158	SRR8436111;NODE_447_length_1710_cov_2.382407	archive_positive	1	1	1
+R00159	SRR7004431;NODE_223_length_1709_cov_7.996333	archive_positive	1	1	1
+R00160	SRR7589937;NODE_271_length_1708_cov_3.001835	archive_positive	1	1	1
+R00161	SRR8549899;NODE_278_length_1708_cov_3.343119	archive_positive	1	1	1
+R00162	SRR7004591;NODE_159_length_1708_cov_17.125994	archive_positive	1	1	1
+R00163	SRR8549460;NODE_515_length_1707_cov_6.589351	archive_positive	1	1	1
+R00164	SRR7004602;NODE_339_length_1706_cov_3.901408	archive_positive	1	1	1
+R00165	SRR8435738;NODE_414_length_1705_cov_13.212623	archive_positive	1	1	1
+R00166	SRR9320186;NODE_524_length_1696_cov_32.304991	archive_positive	1	1	1
+R00167	SRR9320185;NODE_891_length_1696_cov_32.860136	archive_positive	1	1	1
+R00168	SRR9320184;NODE_1167_length_1696_cov_29.947012	archive_positive	1	1	1
+R00169	SRR8435702;NODE_5934_length_1677_cov_2.604115	archive_positive	1	1	1
+R00170	SRR6337274;NODE_29744_length_1653_cov_8.909548	archive_positive	1	1	1
+R00171	SRR7004590;NODE_211_length_1646_cov_6.012079	archive_positive	1	1	1
+R00172	SRR7004602;NODE_377_length_1634_cov_4.581038	archive_positive	0	0	0
+R00173	SRR6058037;NODE_3750_length_1620_cov_22.956044	archive_positive	1	1	1
+R00174	SRR6943202;NODE_10929_length_1619_cov_38.639069	archive_positive	1	1	1
+R00175	SRR7004596;NODE_479_length_1576_cov_2.099135	archive_positive	1	1	1
+R00176	SRR8435713;NODE_489_length_1559_cov_4.121803	archive_positive	1	1	1
+R00177	SRR6337268;NODE_40960_length_1545_cov_26.291105	archive_positive	1	1	1
+R00178	ERR3047569;NODE_19961_length_1541_cov_21.939189	archive_positive	1	1	1
+R00179	SRR6943224;NODE_3097_length_1550_cov_29.595802	archive_positive	1	1	1
+R00180	SRR4022188;NODE_878_length_1545_cov_14.398098	archive_positive	1	1	1
+R00181	SRR6943128;NODE_6669_length_1524_cov_66.043418	archive_positive	1	1	1
+R00182	SRR11076227;NODE_29215_length_1518_cov_5.850519_1	archive_positive	1	1	1
+R00183	SRR7536883;NODE_5802_length_1513_cov_26.264583	archive_positive	1	1	1
+R00184	SRR7541460;NODE_2493_length_1494_cov_22.593948	archive_positive	1	1	1
+R00185	SRR8406488;NODE_525_length_1487_cov_5.335926	archive_positive	1	1	1
+R00186	SRR11565846;NODE_3611_length_1487_cov_3.256011	archive_positive	1	1	1
+R00187	SRR7004595;NODE_514_length_1476_cov_5.431932	archive_positive	1	1	1
+R00188	SRR7539306;NODE_1469_length_1474_cov_3.790150	archive_positive	1	0	1
+R00189	SRR7004601;NODE_497_length_1473_cov_10.355714	archive_positive	1	1	1
+R00190	SRR6337269;NODE_8833_length_1438_cov_9.591866	archive_positive	1	1	1
+R00191	SRR7536883;NODE_6584_length_1447_cov_6.310771	archive_positive	1	1	1
+R00192	SRR7004667;NODE_721_length_1413_cov_4.805970	archive_positive	1	1	1
+R00193	SRR7976620;NODE_5819_length_1412_cov_4.812547	archive_positive	0	0	0
+R00194	SRR5829904;NODE_6077_length_1398_cov_5.291321	archive_positive	0	1	1
+R00195	SRR7536883;NODE_7240_length_1398_cov_5.461132	archive_positive	1	1	1
+R00196	SRR6337274;NODE_44074_length_1385_cov_153.330060	archive_positive	1	1	1
+R00197	SRR11268397;NODE_17456_length_1372_cov_3.198035	archive_positive	1	1	1
+R00198	SRR6337273;NODE_14876_length_1383_cov_30.781392	archive_positive	1	1	1
+R00199	SRR7541036;NODE_1822_length_1392_cov_11.322972	archive_positive	1	1	1
+R00200	SRR7535528;NODE_12462_length_1388_cov_12.688213	archive_positive	1	1	1
+R00201	SRR8549886;NODE_901_length_1385_cov_6.487805	archive_positive	1	1	1
+R00202	SRR10854864;NODE_29288_length_1384_cov_4.106789	archive_positive	1	0	1
+R00203	SRR8549459;NODE_663_length_1383_cov_4.370992	archive_positive	1	1	1
+R00204	SRR7540366;NODE_4514_length_1382_cov_40.753247	archive_positive	1	1	1
+R00205	SRR8549461;NODE_1260_length_1381_cov_4.850153	archive_positive	1	1	1
+R00206	SRR7533630;NODE_6006_length_1381_cov_37.530581	archive_positive	0	1	1
+R00207	SRR6057751;NODE_43886_length_1379_cov_13.371363_1	archive_positive	1	1	1
+R00208	SRR7976620;NODE_6313_length_1375_cov_3.916283	archive_positive	1	1	1
+R00209	SRR12756236;NODE_7522_length_1375_cov_44.208141	archive_positive	1	1	1
+R00210	SRR7536883;NODE_7640_length_1370_cov_3.535081	archive_positive	0	0	0
+R00211	SRR7004667;NODE_779_length_1367_cov_31.826121	archive_positive	1	1	1
+R00212	SRR8420457;NODE_937_length_1367_cov_3.161515	archive_positive	1	1	1
+R00213	SRR7004605;NODE_573_length_1366_cov_8.601701	archive_positive	1	1	1
+R00214	SRR7004593;NODE_435_length_1365_cov_9.160217	archive_positive	1	1	1
+R00215	SRR5834168;NODE_12612_length_1357_cov_5.914330	archive_positive	0	0	0
+R00216	SRR6943202;NODE_17104_length_1357_cov_3.457165	archive_positive	1	1	1
+R00217	SRR5833976;NODE_10146_length_1357_cov_2.834891	archive_positive	0	0	0
+R00218	SRR5834025;NODE_7399_length_1357_cov_6.746106	archive_positive	0	0	0
+R00219	SRR5834262;NODE_10275_length_1357_cov_5.026480	archive_positive	0	0	0
+R00220	SRR6337268;NODE_57738_length_1345_cov_9.264019	archive_positive	1	1	1
+R00221	SRR11097768;NODE_8232_length_1357_cov_15.996106	archive_positive	1	1	1
+R00222	SRR5834084;NODE_8566_length_1357_cov_5.605919	archive_positive	0	0	0
+R00223	SRR7976534;NODE_3321_length_1353_cov_9.806250	archive_positive	1	1	1
+R00224	SRR7589937;NODE_520_length_1350_cov_4.477682	archive_positive	1	1	1
+R00225	SRR5829966;NODE_11426_length_1349_cov_29.315831	archive_positive	1	1	1
+R00226	SRR11563379;NODE_5592_length_1345_cov_13.008648	archive_positive	0	1	1
+R00227	SRR8861663;NODE_1037_length_1337_cov_3.685127	archive_positive	1	1	1
+R00228	SRR8549473;NODE_584_length_1337_cov_4.498418	archive_positive	1	1	1
+R00229	SRR6943128;NODE_9800_length_1336_cov_12.295329	archive_positive	1	1	1
+R00230	SRR6943128;NODE_10123_length_1321_cov_20.337340	archive_positive	1	1	1
+R00231	SRR7540365;NODE_3302_length_1320_cov_4.026464	archive_positive	1	1	1
+R00232	SRR11679817;NODE_4358_length_1318_cov_51.387149	archive_positive	0	1	1
+R00233	SRR4021771;NODE_14621_length_1318_cov_9.493173	archive_positive	0	1	1
+R00234	SRR7976667;NODE_5140_length_1309_cov_11.663430	archive_positive	1	1	1
+R00235	SRR9030805;NODE_5661_length_1303_cov_9.615447	archive_positive	1	1	1
+R00236	SRR8549472;NODE_967_length_1303_cov_7.878049	archive_positive	1	1	1
+R00237	SRR8549483;NODE_1032_length_1303_cov_12.912195	archive_positive	1	1	1
+R00238	SRR6337273;NODE_17362_length_1291_cov_94.046341	archive_positive	1	1	1
+R00239	SRR11679699;NODE_7154_length_1303_cov_35.457724	archive_positive	1	1	1
+R00240	SRR8549373;NODE_600_length_1301_cov_8.798860	archive_positive	1	1	1
+R00241	SRR4022188;NODE_1466_length_1298_cov_7.975510	archive_positive	1	1	1
+R00242	SRR7589709;NODE_5237_length_1297_cov_12.231209	archive_positive	1	1	1
+R00243	SRR7004714;NODE_776_length_1297_cov_7.339869	archive_positive	1	1	1
+R00244	SRR4022178;NODE_936_length_1292_cov_9.007383	archive_positive	1	1	1
+R00245	SRR6205456;NODE_9385_length_1287_cov_123.944811	archive_positive	1	1	1
+R00246	SRR5864112;NODE_2039_length_1287_cov_3.921746	archive_positive	1	0	1
+R00247	SRR8549427;NODE_720_length_1286_cov_28.504534	archive_positive	1	1	1
+R00248	SRR8861663;NODE_1172_length_1284_cov_27.118084	archive_positive	1	1	1
+R00249	SRR6943136;NODE_7366_length_1281_cov_22.934603	archive_positive	1	1	1
+R00250	SRR6943128;NODE_11106_length_1277_cov_7.289867	archive_positive	1	1	1
+R00251	SRR6291279;NODE_725_length_1277_cov_9.796512	archive_positive	0	0	0
+R00252	SRR8549884;NODE_1139_length_1275_cov_31.084859	archive_positive	1	1	1
+R00253	SRR5864106;NODE_6526_length_1274_cov_5.367194_1	archive_positive	1	0	1
+R00254	SRR5864112;NODE_2099_length_1274_cov_5.611157	archive_positive	1	0	1
+R00255	SRR5247040;NODE_21030_length_1271_cov_156.579299_1	archive_positive	0	1	1
+R00256	SRR10849374;NODE_11746_length_1268_cov_12.366527_1	archive_positive	1	1	1
+R00257	SRR10849656;NODE_10810_length_1268_cov_7.571548_1	archive_positive	1	1	1
+R00258	SRR6943224;NODE_5462_length_1268_cov_36.755649	archive_positive	1	1	1
+R00259	SRR6943229;NODE_17114_length_1267_cov_10.548576	archive_positive	1	1	1
+R00260	SRR6943136;NODE_7610_length_1266_cov_10.902766	archive_positive	1	1	1
+R00261	SRR7004606;NODE_568_length_1264_cov_6.214106	archive_positive	1	1	1
+R00262	SRR6337268;NODE_68761_length_1250_cov_8.899075	archive_positive	1	1	1
+R00263	SRR7004667;NODE_978_length_1254_cov_8.968671	archive_positive	1	1	1
+R00264	SRR8549407;NODE_1057_length_1251_cov_3.109508	archive_positive	1	1	1
+R00265	SRR8435702;NODE_9390_length_1250_cov_5.250637	archive_positive	1	1	1
+R00266	SRR8549407;NODE_1092_length_1236_cov_14.245916	archive_positive	1	1	1
+R00267	SRR7590081;NODE_383_length_1234_cov_4.503876	archive_positive	1	1	1
+R00268	SRR8436111;NODE_1104_length_1234_cov_12.434109	archive_positive	1	1	1
+R00269	SRR7590083;NODE_331_length_1234_cov_8.926787	archive_positive	1	1	1
+R00270	SRR7004414;NODE_442_length_1234_cov_3.554694	archive_positive	1	1	1
+R00271	SRR8435586;NODE_9484_length_1234_cov_3.213609	archive_positive	1	1	1
+R00272	SRR11565845;NODE_10813_length_1233_cov_57.785345	archive_positive	1	1	1
+R00273	SRR7004596;NODE_948_length_1232_cov_6.720449	archive_positive	1	1	1
+R00274	SRR9320184;NODE_2624_length_1227_cov_25.852686	archive_positive	1	1	1
+R00275	ERR1301804;NODE_561_length_1276_cov_3.393755	archive_positive	1	1	1
+R00276	SRR6337273;NODE_19908_length_1214_cov_14.344319	archive_positive	1	1	1
+R00277	ERR1301889;NODE_558_length_1276_cov_3.043365	archive_positive	1	1	1
+R00278	SRR11565951;NODE_10696_length_1221_cov_13.763937	archive_positive	1	1	1
+R00279	SRR7536883;NODE_10358_length_1221_cov_4.312718	archive_positive	1	1	1
+R00280	SRR9320185;NODE_2073_length_1213_cov_21.379825	archive_positive	0	1	1
+R00281	SRR7535022;NODE_7543_length_1211_cov_16.325132	archive_positive	1	1	1
+R00282	SRR11679700;NODE_16262_length_1211_cov_43.302285	archive_positive	1	1	1
+R00283	SRR5215309;NODE_6089_length_1210_cov_9.473175	archive_positive	1	1	1
+R00284	SRR11679817;NODE_5465_length_1209_cov_172.036972	archive_positive	1	1	1
+R00285	SRR7535528;NODE_18301_length_1209_cov_24.997359	archive_positive	1	1	1
+R00286	SRR11679753;NODE_6537_length_1208_cov_14.404405	archive_positive	1	1	1
+R00287	SRR7004642;NODE_525_length_1202_cov_7.700620	archive_positive	1	1	1
+R00288	SRR8420456;NODE_1060_length_1202_cov_7.695306	archive_positive	1	1	1
+R00289	SRR5818377;NODE_3332_length_1201_cov_3.504433	archive_positive	1	1	1
+R00290	SRR4022162;NODE_1189_length_1200_cov_34.221828	archive_positive	1	1	1
+R00291	SRR8435738;NODE_987_length_1199_cov_2.366785	archive_positive	1	1	1
+R00292	SRR8435736;NODE_963_length_1198_cov_3.979556	archive_positive	1	1	1
+R00293	SRR8549903;NODE_1187_length_1195_cov_6.680036	archive_positive	1	1	1
+R00294	SRR8436108;NODE_1058_length_1194_cov_2.737734	archive_positive	1	1	1
+R00295	ERR1301804;NODE_593_length_1236_cov_1012.096137	archive_positive	1	1	1
+R00296	ERR1301603;NODE_486_length_1236_cov_9.328841	archive_positive	1	1	1
+R00297	ERR1301862;NODE_615_length_1236_cov_24.237197	archive_positive	1	1	1
+R00298	ERR1301841;NODE_306_length_1236_cov_10.481581	archive_positive	1	1	1
+R00299	ERR1301855;NODE_444_length_1236_cov_10.449236	archive_positive	1	1	1
+R00300	ERR1301898;NODE_259_length_1236_cov_6.972147	archive_positive	1	1	1
+R00301	ERR1301820;NODE_565_length_1236_cov_18.135669	archive_positive	1	1	1
+R00302	SRR7590044;NODE_317_length_1177_cov_5.140399	archive_positive	1	1	1
+R00303	SRR2029386;NODE_744_length_1148_cov_4170.633303_1	archive_positive	1	1	1
+R00304	SRR7004653;NODE_446_length_1169_cov_4.654197	archive_positive	1	1	1
+R00305	SRR11648415;NODE_5333_length_1165_cov_10.136447	archive_positive	1	1	1
+R00306	SRR11649134;NODE_7632_length_1165_cov_25.204212	archive_positive	1	1	1
+R00307	SRR12685793;NODE_11236_length_1165_cov_4.130037	archive_positive	1	1	1
+R00308	SRR12685017;NODE_9819_length_1164_cov_107.130156	archive_positive	1	1	1
+R00309	SRR12685024;NODE_14055_length_1164_cov_2.958753	archive_positive	1	1	1
+R00310	SRR5829963;NODE_39021_length_1162_cov_2.996327	archive_positive	1	1	1
+R00311	SRR6943128;NODE_14394_length_1158_cov_14.682949	archive_positive	1	1	1
+R00312	ERR1301862;NODE_639_length_1207_cov_978.437269	archive_positive	1	1	1
+R00313	ERR1301820;NODE_586_length_1207_cov_200.972325	archive_positive	1	1	1
+R00314	ERR1302945;NODE_350_length_1207_cov_24.935424	archive_positive	1	1	1
+R00315	ERR1301898;NODE_264_length_1207_cov_15.433579	archive_positive	1	1	1
+R00316	ERR1301507;NODE_566_length_1207_cov_439.685424	archive_positive	1	1	1
+R00317	ERR1301608;NODE_467_length_1207_cov_647.725092	archive_positive	1	1	1
+R00318	ERR1301491;NODE_603_length_1207_cov_284.211255	archive_positive	1	1	1
+R00319	ERR1301468;NODE_340_length_1207_cov_77.984317	archive_positive	1	1	1
+R00320	ERR1301800;NODE_860_length_1196_cov_14.417521	archive_positive	1	1	1
+R00321	ERR3179745;NODE_2198_length_1196_cov_721.054054	archive_positive	1	1	1
+R00322	ERR1301588;NODE_674_length_1196_cov_14.529357	archive_positive	1	1	1
+R00323	ERR1301491;NODE_617_length_1196_cov_217.395154	archive_positive	1	1	1
+R00324	ERR1301514;NODE_517_length_1196_cov_13.551724	archive_positive	1	1	1
+R00325	ERR1301507;NODE_569_length_1196_cov_1353.363467	archive_positive	1	1	1
+R00326	ERR1301468;NODE_343_length_1196_cov_29.986952	archive_positive	1	1	1
+R00327	ERR1301602;NODE_346_length_1196_cov_9.155638	archive_positive	1	1	1
+R00328	ERR1301580;NODE_625_length_1196_cov_218.935694	archive_positive	1	1	1
+R00329	ERR1301535;NODE_566_length_1196_cov_31.145387	archive_positive	1	1	1
+R00330	SRR6943136;NODE_9986_length_1146_cov_8.013048	archive_positive	1	1	1
+R00331	ERR1301456;NODE_1097_length_1196_cov_4.410065	archive_positive	1	1	1
+R00332	ERR1302935;NODE_471_length_1196_cov_50.378378	archive_positive	1	1	1
+R00333	ERR1302971;NODE_417_length_1196_cov_426.092265	archive_positive	1	1	1
+R00334	ERR1303021;NODE_328_length_1196_cov_1873.233924	archive_positive	1	1	1
+R00335	ERR1303020;NODE_247_length_1196_cov_64.739981	archive_positive	1	1	1
+R00336	ERR1302952;NODE_443_length_1196_cov_100.097856	archive_positive	1	1	1
+R00337	SRR11826708;NODE_2679_length_1144_cov_6.803922	archive_positive	1	1	1
+R00338	SRR10968243;NODE_6547_length_1189_cov_12.190432	archive_positive	1	1	1
+R00339	SRR12232772;NODE_4020_length_1138_cov_11.417840	archive_positive	1	1	1
+R00340	ERR2738002;NODE_2256_length_1187_cov_16.814850	archive_positive	1	1	1
+R00341	ERR1302948;NODE_501_length_1187_cov_340.621241	archive_positive	1	1	1
+R00342	ERR1303024;NODE_479_length_1187_cov_315.802632	archive_positive	1	1	1
+R00343	ERR1301530;NODE_859_length_1187_cov_96.701128	archive_positive	1	1	1
+R00344	ERR1301804;NODE_638_length_1187_cov_595.885338	archive_positive	1	1	1
+R00345	ERR1301883;NODE_581_length_1187_cov_254.553571	archive_positive	1	1	1
+R00346	ERR1301940;NODE_468_length_1187_cov_851.343985	archive_positive	1	1	1
+R00347	SRR3401656;NODE_17058_length_1111_cov_108.471751	archive_positive	1	1	1
+R00348	SRR7532699;NODE_3785_length_1133_cov_36.055660	archive_positive	1	1	1
+R00349	SRR11565954;NODE_13919_length_1131_cov_4.243856	archive_positive	1	1	1
+R00350	ERR1302975;NODE_573_length_1176_cov_81.595442	archive_positive	1	1	1
+R00351	ERR1301935;NODE_470_length_1176_cov_4.063628	archive_positive	1	1	1
+R00352	ERR1302960;NODE_292_length_1176_cov_11.712251	archive_positive	1	1	1
+R00353	ERR1302971;NODE_426_length_1176_cov_48.757835	archive_positive	1	1	1
+R00354	ERR1302960;NODE_291_length_1176_cov_338.184236	archive_positive	1	1	1
+R00355	ERR1301560;NODE_604_length_1176_cov_31.735992	archive_positive	1	1	1
+R00356	ERR1301841;NODE_330_length_1176_cov_130.948718	archive_positive	1	1	1
+R00357	ERR1301545;NODE_1153_length_1176_cov_512.295347	archive_positive	1	1	1
+R00358	ERR1301889;NODE_634_length_1176_cov_252.663818	archive_positive	1	1	1
+R00359	ERR1301884;NODE_592_length_1176_cov_139.867996	archive_positive	1	1	1
+R00360	ERR1301890;NODE_323_length_1176_cov_6.707502	archive_positive	1	1	1
+R00361	ERR1303025;NODE_748_length_1176_cov_100.491928	archive_positive	1	1	1
+R00362	ERR1303011;NODE_508_length_1176_cov_29.048433	archive_positive	1	1	1
+R00363	ERR1301596;NODE_606_length_1176_cov_602.390313	archive_positive	1	1	1
+R00364	ERR1301619;NODE_884_length_1176_cov_91.256410	archive_positive	1	1	1
+R00365	SRR6973925;NODE_12594_length_1126_cov_5.443495	archive_positive	1	1	1
+R00366	ERR1301617;NODE_264_length_1176_cov_5.431149	archive_positive	1	1	1
+R00367	ERR1301530;NODE_879_length_1176_cov_75.496676	archive_positive	1	1	1
+R00368	ERR1301514;NODE_525_length_1176_cov_148.102564	archive_positive	1	1	1
+R00369	ERR1303021;NODE_339_length_1174_cov_85.463368	archive_positive	1	1	1
+R00370	ERR2738002;NODE_2304_length_1174_cov_368.273073	archive_positive	1	1	1
+R00371	ERR1301940;NODE_482_length_1174_cov_18.147479	archive_positive	1	1	1
+R00372	SRR9030886;NODE_4555_length_1124_cov_17.465271	archive_positive	1	1	1
+R00373	ERR1302940;NODE_420_length_1174_cov_78.574691	archive_positive	1	1	1
+R00374	SRR7976667;NODE_8021_length_1123_cov_10.751429	archive_positive	1	1	1
+R00375	SRR7007744;NODE_29443_length_1122_cov_4.890372_1	archive_positive	1	0	1
+R00376	SRR7540211;NODE_10242_length_1120_cov_11.492837	archive_positive	1	1	1
+R00377	SRR4021772;NODE_2809_length_1119_cov_7.779159	archive_positive	1	1	1
+R00378	SRR7976533;NODE_6853_length_1117_cov_16.808429	archive_positive	1	1	1
+R00379	SRR7976619;NODE_9888_length_1117_cov_136.342912	archive_positive	1	1	1
+R00380	SRR6973926;NODE_9322_length_1114_cov_7.373679	archive_positive	1	1	1
+R00381	SRR8435713;NODE_1329_length_1113_cov_3.855769	archive_positive	1	1	1
+R00382	SRR8549407;NODE_1490_length_1112_cov_2.889317	archive_positive	1	1	1
+R00383	ERR1303024;NODE_496_length_1159_cov_4.867761	archive_positive	1	1	1
+R00384	ERR1302944;NODE_230_length_1159_cov_26.530888	archive_positive	1	1	1
+R00385	SRR7534623;NODE_6477_length_1104_cov_3.288070	archive_positive	1	1	1
+R00386	SRR8535382;NODE_11408_length_1099_cov_9.890838	archive_positive	1	1	1
+R00387	SRR7541278;NODE_6614_length_1098_cov_9.734634	archive_positive	1	1	1
+R00388	SRR4022168;NODE_810_length_1098_cov_22.241951	archive_positive	1	1	1
+R00389	SRR5829938;NODE_11249_length_1098_cov_28.825366	archive_positive	1	1	1
+R00390	SRR8549456;NODE_1113_length_1098_cov_3.524878	archive_positive	1	1	1
+R00391	SRR7535528;NODE_23896_length_1097_cov_6.750977	archive_positive	1	1	1
+R00392	SRR7540568;NODE_7849_length_1096_cov_10.399804	archive_positive	1	1	1
+R00393	SRR7537488;NODE_14544_length_1096_cov_5.806452	archive_positive	1	1	1
+R00394	SRR7536883;NODE_13956_length_1096_cov_16.908113	archive_positive	1	1	1
+R00395	SRR7538850;NODE_14222_length_1096_cov_5.261975	archive_positive	1	1	1
+R00396	SRR11563379;NODE_9420_length_1094_cov_6.805093	archive_positive	1	1	1
+R00397	SRR7540947;NODE_10342_length_1094_cov_5.000000	archive_positive	1	1	1
+R00398	SRR7539306;NODE_3682_length_1093_cov_23.792157	archive_positive	1	1	1
+R00399	SRR7536883;NODE_14141_length_1091_cov_4.019646	archive_positive	1	1	1
+R00400	SRR7537488;NODE_14815_length_1089_cov_4.903543	archive_positive	1	1	1
+R00401	SRR7532699;NODE_4291_length_1088_cov_28.006897	archive_positive	1	1	1
+R00402	SRR7004601;NODE_1094_length_1087_cov_7.168639	archive_positive	1	1	1
+R00403	SRR6057751;NODE_73461_length_1086_cov_50.841066_1	archive_positive	1	1	1
+R00404	SRR7976667;NODE_8893_length_1085_cov_27.440711	archive_positive	1	1	1
+R00405	SRR6973851;NODE_17302_length_1075_cov_11.367265	archive_positive	1	1	1
+R00406	SRR6203672;NODE_29546_length_1072_cov_15.831832_1	archive_positive	1	0	1
+R00407	SRR7534944;NODE_5361_length_1065_cov_10.126008	archive_positive	1	1	1
+R00408	SRR5117447;NODE_4042_length_1041_cov_94.840726	archive_positive	1	1	1
+R00409	SRR7540365;NODE_6467_length_1064_cov_6.691221	archive_positive	1	1	1
+R00410	SRR2029386;NODE_959_length_1039_cov_16.989899_1	archive_positive	1	1	1
+R00411	SRR10873887;NODE_1187_length_1113_cov_15.468687_1	archive_positive	1	1	1
+R00412	SRR8549326;NODE_1381_length_1049_cov_4.313525	archive_positive	1	1	1
+R00413	SRR6943136;NODE_12978_length_1047_cov_5.469199	archive_positive	1	1	1
+R00414	SRR6943136;NODE_13004_length_1046_cov_10.573484	archive_positive	1	1	1
+R00415	SRR6943202;NODE_32304_length_1046_cov_7.410072	archive_positive	1	1	1
+R00416	SRR6943128;NODE_18972_length_1043_cov_12.783505	archive_positive	1	1	1
+R00417	SRR6943202;NODE_32824_length_1039_cov_4.684265	archive_positive	1	1	1
+R00418	SRR6943128;NODE_19186_length_1039_cov_4.221532	archive_positive	1	1	1
+R00419	SRR7004643;NODE_968_length_1039_cov_13.169772	archive_positive	1	1	1
+R00420	SRR7004605;NODE_1258_length_1038_cov_4.304663	archive_positive	1	1	1
+R00421	SRR7004667;NODE_1683_length_1036_cov_3.677051	archive_positive	1	1	1
+R00422	SRR6058037;NODE_13584_length_1020_cov_15.553326	archive_positive	1	1	1
+R00423	SRR6057751;NODE_84104_length_1020_cov_23.667371_1	archive_positive	1	1	1
+R00424	SRR8861663;NODE_2198_length_1013_cov_9.450000	archive_positive	1	1	1
+R00425	SRR7590044;NODE_519_length_987_cov_3.416849	archive_positive	1	1	1
+R00426	SRR5829938;NODE_14672_length_977_cov_51.524336	archive_positive	1	1	1
+R00427	SRR6943136;NODE_16204_length_967_cov_24.248322	archive_positive	1	1	1
+R00428	SRR7976619;NODE_15841_length_940_cov_3.553633	archive_positive	1	0	1
+R00429	SRR7541278;NODE_11448_length_922_cov_10.089517	archive_positive	1	1	1
+R00430	SRR7535022;NODE_16752_length_920_cov_4.238489	archive_positive	1	1	1
+R00431	SRR7540947;NODE_17579_length_918_cov_13.738462	archive_positive	1	1	1
+R00432	SRR10771544;NODE_14028_length_910_cov_39.144564	archive_positive	1	1	1
+R00433	SRR10771540;NODE_15063_length_910_cov_105.089606	archive_positive	1	1	1
+R00434	SRR10771535;NODE_15330_length_885_cov_21.811576	archive_positive	1	1	1
+R00435	SRR10771537;NODE_14425_length_853_cov_39.943590	archive_positive	1	1	1
+R00436	SRR10771530;NODE_18200_length_853_cov_41.834615	archive_positive	1	1	1
+R00437	SRR10771542;NODE_14346_length_853_cov_71.788462	archive_positive	1	1	1
+R00438	SRR10771543;NODE_13548_length_850_cov_13.196911	archive_positive	1	1	1
+R00439	SRR10771546;NODE_16249_length_850_cov_120.940798	archive_positive	1	0	1
+R00440	SRR10026219;NODE_37007_length_803_cov_12.519178	archive_positive	1	1	1
+R00441	SRR9016283;NODE_15925_length_783_cov_3.074648	archive_positive	1	1	1
+R00442	SRR12614749;NODE_20339_length_778_cov_46.439716	archive_positive	1	1	1
+R00443	SRR3636734;NODE_8338_length_745_cov_1290.090643	archive_positive	1	1	1
+R00444	SRR8549418;NODE_3428_length_750_cov_1.992614	archive_positive	1	1	1
+R00445	SRR8549459;NODE_3677_length_747_cov_1.191395	archive_positive	1	1	1
+R00446	SRR6337274;NODE_163852_length_725_cov_31.112952	archive_positive	1	1	1
+R00447	SRR12685793;NODE_34060_length_726_cov_4.635528	archive_positive	1	1	1
+R00448	SRR7080627;NODE_33027_length_720_cov_238.978362	archive_positive	1	1	1
+R00449	ERR1301460;NODE_1045_length_766_cov_2.491446	archive_positive	1	1	1
+R00450	SRR6058033;NODE_36570_length_713_cov_10.229688	archive_positive	1	1	1
+R00451	SRR5829966;NODE_69575_length_713_cov_83.032813	archive_positive	1	1	1
+R00452	SRR6943233;NODE_67216_length_713_cov_28.765625	archive_positive	1	1	1
+R00453	SRR12063562;NODE_2652_length_697_cov_3.235849	archive_positive	0	0	0
+R00454	SRR8861597;NODE_8321_length_707_cov_11.616719	archive_positive	1	0	1
+R00455	SRR6943113;NODE_32501_length_705_cov_5.457278	archive_positive	1	0	1
+R00456	SRR6943202;NODE_82702_length_702_cov_4.858506	archive_positive	1	0	1
+R00457	SRR7080225;NODE_30074_length_693_cov_85.933871	archive_positive	1	1	1
+R00458	SRR5247040;NODE_96384_length_693_cov_9.006452_1	archive_positive	1	0	1
+R00459	SRR11476855;NODE_41288_length_693_cov_2.564516	archive_positive	0	0	0
+R00460	SRR5864110;NODE_19828_length_691_cov_22.944984	archive_positive	0	0	0
+R00461	SRR5864113;NODE_15886_length_691_cov_27.016181	archive_positive	0	0	0
+R00462	SRR6057751;NODE_191164_length_688_cov_10.905691_1	archive_positive	1	1	1
+R00463	ERR3047577;NODE_1386_length_680_cov_141.823723_1	archive_positive	1	1	1
+R00464	SRR12676988;NODE_16077_length_705_cov_1.945545	archive_positive	1	1	1
+R00465	SRR12676989;NODE_16922_length_705_cov_2.409241	archive_positive	1	1	1
+R00466	SRR5864109;NODE_22913_length_675_cov_28.382060	archive_positive	1	1	1
+R00467	SRR5215306;NODE_138054_length_671_cov_173.724080	archive_positive	1	1	1
+R00468	SRR7080225;NODE_32401_length_670_cov_15.973199	archive_positive	1	1	1
+R00469	SRR11097768;NODE_41998_length_669_cov_54.209732	archive_positive	1	1	1
+R00470	SRR8447002;NODE_1638_length_656_cov_8.610084_1	archive_positive	0	1	1
+R00471	SRR2089024;NODE_1439_length_641_cov_65.695946	archive_positive	1	1	1
+R00472	SRR2089124;NODE_93_length_641_cov_20.951014_1	archive_positive	1	1	1
+R00473	SRR2063956;NODE_542_length_628_cov_20.509338	archive_positive	1	1	1
+R00474	SRR6057750;NODE_37830_length_655_cov_5.065292	archive_positive	1	0	1
+R00475	SRR6057752;NODE_68790_length_655_cov_112.666667	archive_positive	1	0	1
+R00476	SRR11011818;NODE_48182_length_652_cov_8.374784	archive_positive	1	1	1
+R00477	SRR7080224;NODE_79703_length_650_cov_22.346620	archive_positive	1	0	1
+R00478	SRR6057752;NODE_71566_length_644_cov_177.865149	archive_positive	1	0	1
+R00479	SRR6943202;NODE_101031_length_644_cov_4.450088	archive_positive	1	0	1
+R00480	SRR6943128;NODE_64094_length_644_cov_13.721541	archive_positive	1	0	1
+R00481	SRR8857868;NODE_58911_length_638_cov_19.601770	archive_positive	1	0	1
+R00482	SRR5252710;NODE_16401_length_637_cov_3.629433	archive_positive	1	1	1
+R00483	SRR6058033;NODE_48193_length_635_cov_3.514235	archive_positive	1	1	1
+R00484	SRR12676989;NODE_18826_length_660_cov_1.240642	archive_positive	1	1	1
+R00485	SRR5829936;NODE_36799_length_634_cov_9.695187	archive_positive	1	1	1
+R00486	SRR11097768;NODE_46512_length_634_cov_164.221034	archive_positive	1	1	1
+R00487	SRR7007636;NODE_66425_length_633_cov_5.935714	archive_positive	0	0	0
+R00488	SRR11563379;NODE_35627_length_630_cov_6.256732	archive_positive	1	1	1
+R00489	SRR5247040;NODE_122944_length_628_cov_5.632432_1	archive_positive	1	1	1
+R00490	SRR8549886;NODE_9109_length_626_cov_12.213382	archive_positive	1	1	1
+R00491	SRR5247040;NODE_123926_length_626_cov_4.562387_1	archive_positive	1	0	1
+R00492	SRR6058033;NODE_49929_length_626_cov_3.084991	archive_positive	1	1	1
+R00493	SRR8549460;NODE_10241_length_625_cov_6.106884	archive_positive	1	1	1
+R00494	SRR7080627;NODE_48157_length_623_cov_6.467273	archive_positive	1	1	1
+R00495	SRR12063574;NODE_9265_length_610_cov_5.455373	archive_positive	0	0	0
+R00496	SRR5415521;NODE_4368_length_597_cov_1.664234	archive_positive	1	1	1
+R00497	SRR10080825;NODE_24281_length_592_cov_20.600368	archive_positive	0	0	0
+R00498	SRR5839148;NODE_56029_length_608_cov_48.783178	archive_positive	1	1	1
+R00499	SRR3401656;NODE_48860_length_583_cov_4.312734	archive_positive	1	0	1
+R00500	SRR5829932;NODE_73139_length_605_cov_17.172932	archive_positive	1	1	1
+R00501	SRR5864109;NODE_29938_length_605_cov_4.603383	archive_positive	0	0	0
+R00502	SRR5868319;NODE_42659_length_581_cov_3.274436	archive_positive	1	0	1
+R00503	SRR5211378;NODE_16502_length_602_cov_5.385633	archive_positive	1	1	1
+R00504	ERR3687834;NODE_120761_length_598_cov_9.289524	archive_positive	1	1	1
+R00505	ERR3687832;NODE_144905_length_598_cov_13.605714	archive_positive	1	1	1
+R00506	SRR6337268;NODE_365342_length_584_cov_39.453155	archive_positive	1	1	1
+R00507	SRR8512519;NODE_25788_length_572_cov_31.464627	archive_positive	1	1	1
+R00508	SRR8512518;NODE_25745_length_572_cov_26.726577	archive_positive	1	1	1
+R00509	ERR1301862;NODE_1638_length_645_cov_51.883142	archive_positive	1	1	1
+R00510	ERR1301446;NODE_1417_length_644_cov_4.119002	archive_positive	1	1	1
+R00511	ERR1301934;NODE_1613_length_644_cov_31.973129	archive_positive	1	1	1
+R00512	SRR7535304;NODE_164477_length_594_cov_11.930902	archive_positive	0	0	0
+R00513	ERR1301804;NODE_1570_length_644_cov_100.063340	archive_positive	1	1	1
+R00514	SRR8549480;NODE_9111_length_593_cov_5.813462	archive_positive	1	1	1
+R00515	SRR8549460;NODE_12089_length_593_cov_6.400000	archive_positive	1	1	1
+R00516	SRR8549884;NODE_12332_length_593_cov_1.928846	archive_positive	1	1	1
+R00517	SRR11097768;NODE_54817_length_584_cov_26.416830	archive_positive	1	1	1
+R00518	ERR1301557;NODE_955_length_633_cov_22.405882	archive_positive	1	1	1
+R00519	ERR1301889;NODE_1619_length_633_cov_4.290196	archive_positive	1	1	1
+R00520	ERR1303025;NODE_2005_length_632_cov_202.141454	archive_positive	1	1	1
+R00521	ERR1303039;NODE_1354_length_632_cov_298.662083	archive_positive	1	1	1
+R00522	ERR1302942;NODE_1773_length_632_cov_3.624754	archive_positive	1	1	1
+R00523	ERR1302975;NODE_1659_length_632_cov_1145.734774	archive_positive	1	1	1
+R00524	ERR1301777;NODE_1666_length_632_cov_185.709234	archive_positive	1	1	1
+R00525	ERR1301543;NODE_921_length_632_cov_58.442043	archive_positive	1	1	1
+R00526	ERR1301491;NODE_1582_length_632_cov_112.921415	archive_positive	1	1	1
+R00527	ERR1301564;NODE_2158_length_632_cov_1.058939	archive_positive	1	1	1
+R00528	ERR1301582;NODE_1976_length_632_cov_17.312377	archive_positive	1	1	1
+R00529	SRR12232772;NODE_12392_length_581_cov_1.885827	archive_positive	1	1	1
+R00530	SRR11097768;NODE_56001_length_578_cov_28.057426	archive_positive	1	1	1
+R00531	SRR6943224;NODE_51857_length_577_cov_16.795635	archive_positive	1	1	1
+R00532	SRR10846616;NODE_2677_length_569_cov_20.019841_1	archive_positive	1	1	1
+R00533	SRR7080226;NODE_103962_length_576_cov_12.065606_1	archive_positive	1	0	1
+R00534	SRR6058033;NODE_60874_length_576_cov_3.725646	archive_positive	1	1	1
+R00535	ERR1301580;NODE_1598_length_622_cov_10.256513	archive_positive	1	1	1
+R00536	SRR6058062;NODE_99223_length_572_cov_8.649299	archive_positive	1	1	1
+R00537	SRR6058359;NODE_51303_length_572_cov_13.062124	archive_positive	1	1	1
+R00538	ERR1301557;NODE_985_length_622_cov_3.513026	archive_positive	1	1	1
+R00539	ERR1301849;NODE_1791_length_622_cov_17.655311	archive_positive	1	1	1
+R00540	ERR3179745;NODE_7202_length_621_cov_141.783133	archive_positive	1	1	1
+R00541	ERR1303036;NODE_863_length_621_cov_88.917671	archive_positive	0	1	1
+R00542	ERR1302945;NODE_994_length_620_cov_3.444668	archive_positive	1	1	1
+R00543	ERR1302935;NODE_1450_length_620_cov_20.651911	archive_positive	1	1	1
+R00544	ERR1302930;NODE_1636_length_620_cov_10.869215	archive_positive	1	1	1
+R00545	ERR1301596;NODE_1540_length_620_cov_295.625755	archive_positive	1	1	1
+R00546	ERR1301799;NODE_1618_length_620_cov_32.398390	archive_positive	1	1	1
+R00547	ERR1303039;NODE_1412_length_620_cov_4.802817	archive_positive	1	1	1
+R00548	ERR1301491;NODE_1645_length_620_cov_23.790744	archive_positive	1	1	1
+R00549	ERR1303028;NODE_1315_length_620_cov_10.762575	archive_positive	1	1	1
+R00550	ERR1303016;NODE_1259_length_620_cov_36.102616	archive_positive	1	1	1
+R00551	ERR1303020;NODE_675_length_620_cov_9.631791	archive_positive	1	1	1
+R00552	ERR1302949;NODE_2062_length_620_cov_17.376258	archive_positive	1	1	1
+R00553	ERR1302949;NODE_2065_length_620_cov_2.694165	archive_positive	1	1	1
+R00554	ERR1302975;NODE_1721_length_620_cov_188.541247	archive_positive	1	1	1
+R00555	ERR1303021;NODE_959_length_620_cov_5.191147	archive_positive	1	1	1
+R00556	ERR1302944;NODE_650_length_620_cov_7.746479	archive_positive	1	1	1
+R00557	ERR1301543;NODE_938_length_620_cov_13.913481	archive_positive	1	1	1
+R00558	ERR1301617;NODE_646_length_620_cov_5.020121	archive_positive	1	1	1
+R00559	ERR1301889;NODE_1684_length_620_cov_1.549296	archive_positive	1	1	1
+R00560	SRR11648382;NODE_58197_length_566_cov_578.415822	archive_positive	0	0	0
+R00561	SRR8549995;NODE_17689_length_564_cov_3.859470	archive_positive	1	1	1
+R00562	SRR11647877;NODE_56512_length_564_cov_278.940937	archive_positive	1	1	1
+R00563	SRR6684602;NODE_47020_length_564_cov_7.959267	archive_positive	1	1	1
+R00564	SRR11648413;NODE_93187_length_563_cov_1493.946939	archive_positive	1	1	1
+R00565	SRR5839143;NODE_40849_length_563_cov_5.491837	archive_positive	1	1	1
+R00566	SRR8549887;NODE_12989_length_563_cov_1.640816	archive_positive	1	1	1
+R00567	SRR11648176;NODE_83339_length_563_cov_961.767347	archive_positive	1	1	1
+R00568	SRR12686088;NODE_21719_length_562_cov_281.149284	archive_positive	1	1	1
+R00569	ERR1301804;NODE_1709_length_611_cov_1151.506148	archive_positive	1	1	1
+R00570	ERR1303016;NODE_1300_length_610_cov_83.823409	archive_positive	1	1	1
+R00571	ERR1303011;NODE_1457_length_610_cov_38.913758	archive_positive	1	1	1
+R00572	ERR1303028;NODE_1356_length_610_cov_65.716632	archive_positive	1	1	1
+R00573	ERR1301545;NODE_4098_length_610_cov_229.151951	archive_positive	1	1	1
+R00574	ERR1301934;NODE_1762_length_610_cov_183.636550	archive_positive	1	1	1
+R00575	ERR1301475;NODE_2288_length_610_cov_6.069815	archive_positive	1	1	1
+R00576	ERR2738002;NODE_7623_length_610_cov_753.878850	archive_positive	1	1	1
+R00577	ERR1303043;NODE_1933_length_610_cov_56.055441	archive_positive	1	1	1
+R00578	ERR1301804;NODE_1713_length_610_cov_160.542094	archive_positive	1	1	1
+R00579	ERR1301520;NODE_915_length_610_cov_129.659138	archive_positive	1	1	1
+R00580	SRR2029386;NODE_3627_length_535_cov_148.779835_1	archive_positive	1	1	1
+R00581	ERR3010901;NODE_77077_length_532_cov_749.904762	archive_positive	1	1	1
+R00582	SRR5447156;NODE_2284_length_530_cov_2.889813	archive_positive	1	1	1
+R00583	ERR2815259;NODE_38151_length_553_cov_1.764583	archive_positive	1	1	1
+R00584	SRR5839148;NODE_68003_length_552_cov_55.288100	archive_positive	1	1	1
+R00585	SRR6203186;NODE_97470_length_550_cov_1.601677	archive_positive	0	0	0
+R00586	SRR5419131;NODE_570_length_550_cov_3.914046	archive_positive	1	0	1
+R00587	SRR1593268;NODE_44370_length_526_cov_3.547170_1	archive_positive	1	1	1
+R00588	ERR3179745;NODE_7727_length_598_cov_2074.166316	archive_positive	1	1	1
+R00589	ERR1301608;NODE_1438_length_598_cov_25.006316	archive_positive	1	1	1
+R00590	ERR1301520;NODE_945_length_598_cov_1626.157895	archive_positive	1	1	1
+R00591	ERR2029875;NODE_1095_length_598_cov_3.543158	archive_positive	1	1	1
+R00592	ERR1301549;NODE_1628_length_598_cov_95.105263	archive_positive	1	1	1
+R00593	ERR1301513;NODE_1011_length_598_cov_131.658947	archive_positive	1	1	1
+R00594	ERR1303021;NODE_1029_length_598_cov_201.364211	archive_positive	1	1	1
+R00595	SRR12756235;NODE_54942_length_548_cov_6.130526	archive_positive	1	1	1
+R00596	SRR8549454;NODE_7066_length_545_cov_2.671610	archive_positive	1	1	1
+R00597	SRR8549417;NODE_7241_length_545_cov_4.855932	archive_positive	1	1	1
+R00598	SRR8549478;NODE_77038_length_545_cov_1.658898	archive_positive	1	1	1
+R00599	SRR5839143;NODE_44519_length_541_cov_9.311966	archive_positive	1	1	1
+R00600	ERR3687832;NODE_186512_length_523_cov_9.080000	archive_positive	1	1	1
+R00601	SRR5829904;NODE_62853_length_518_cov_5.150562	archive_positive	1	1	1
+R00602	SRR6960802;NODE_88934_length_507_cov_2.732719	archive_positive	1	0	1
+R00603	ERR1356727;NODE_85250_length_483_cov_2.921659	archive_positive	1	1	1
+R00604	ERR1352930;NODE_50512_length_483_cov_3.124424	archive_positive	1	1	1
+R00605	SRR6337268;NODE_521857_length_494_cov_4.822171	archive_positive	1	1	1
+R00606	SRR8549995;NODE_24173_length_505_cov_5.194444	archive_positive	1	1	1
+R00607	SRR7287610;NODE_15791_length_547_cov_3.544811	archive_positive	1	0	1
+R00608	SRR8549478;NODE_118513_length_472_cov_5.689223	archive_positive	1	1	1
+R00609	SRR6337269;NODE_112003_length_460_cov_13.731830	archive_positive	1	1	1
+R00610	SRR8549473;NODE_13808_length_472_cov_5.055138	archive_positive	1	1	1
+R00611	SRR6960802;NODE_104495_length_463_cov_2.982051	archive_positive	0	0	0
+R00612	SRR8840780;NODE_238624_length_463_cov_6.287179	archive_positive	0	0	0
+R00613	SRR3636736;NODE_16845_length_450_cov_652.789203	archive_positive	0	1	1
+R00614	SRR3636737;NODE_35599_length_449_cov_156.469072	archive_positive	0	1	1
+R00615	SRR3636738;NODE_22193_length_449_cov_812.190722	archive_positive	0	1	1
+R00616	SRR10849157;NODE_159104_length_438_cov_56.931507	archive_positive	1	1	1
+R00617	SRR10376184;NODE_156053_length_434_cov_50.969529	archive_positive	1	1	1
+R00618	SRR10849156;NODE_157179_length_434_cov_13.038781	archive_positive	0	1	1
+R00619	SRR10376306;NODE_153907_length_434_cov_8.443213	archive_positive	1	1	1
+R00620	SRR10376303;NODE_160138_length_434_cov_1025.592798	archive_positive	1	1	1
+R00621	SRR10873876;NODE_1045_length_482_cov_48.334262	archive_positive	1	1	1
+R00622	SRR10873446;NODE_1035_length_482_cov_13.988858	archive_positive	1	1	1
+R00623	SRR10771539;NODE_32012_length_430_cov_87.128852	archive_positive	0	0	0
+R00624	SRR10771543;NODE_21891_length_429_cov_186.202247	archive_positive	1	1	1
+R00625	SRR10771546;NODE_29886_length_429_cov_675.853933	archive_positive	1	1	1
+R00626	SRR10771536;NODE_33027_length_428_cov_60.107042	archive_positive	0	0	0
+R00627	SRR12614749;NODE_74738_length_395_cov_27.872671	archive_positive	1	1	1
+R00628	SRR443367;NODE_6719_length_362_cov_3.683706	archive_positive	1	1	1
+R00629	SRR10849160;NODE_137945_length_374_cov_360.199336	archive_positive	0	1	1
+R00630	SRR10376310;NODE_167360_length_374_cov_3.408638	archive_positive	0	1	1
+R00631	SRR10376184;NODE_203448_length_374_cov_24.089701	archive_positive	0	1	1
+R00632	SRR10849158;NODE_147308_length_374_cov_364.913621	archive_positive	1	1	1
+R00633	SRR11097768;NODE_151926_length_355_cov_5.936170	archive_positive	1	1	1
+R00634	SRR11097768;NODE_152176_length_355_cov_3.524823	archive_positive	1	1	1
+R00635	SRR12063536_12399_length_442_cov_22.517060_curated381nt	serratus_ribozyviria	1	0	1
+R00636	SRR12063536_14255_length_413_cov_3.295455_curated413nt	serratus_ribozyviria	0	0	0
+R00637	SRR12063536_8167_length_542_cov_4.515593_curated501nt	serratus_ribozyviria	1	1	1
+R00638	SRR5864109_10048_length_931_cov_3.078089	serratus_ribozyviria	1		1
+R00639	SRR5864109_10567_length_915_cov_5.630641	serratus_ribozyviria	1		1
+R00640	SRR5864109_12251_length_863_cov_29.025316	serratus_ribozyviria	1		1
+R00641	SRR5864109_12370_length_860_cov_5.435832	serratus_ribozyviria	1		1
+R00642	SRR5864109_12497_length_857_cov_4.608418	serratus_ribozyviria	1		1
+R00643	SRR5864109_13425_length_833_cov_4.403947	serratus_ribozyviria	1		1
+R00644	SRR5864109_14256_length_815_cov_5.761456	serratus_ribozyviria	1		1
+R00645	SRR5864109_14639_length_807_cov_3.118529	serratus_ribozyviria	0	0	0
+R00646	SRR5864109_1511_length_1843_cov_5.732203	serratus_ribozyviria	1		1
+R00647	SRR5864109_15127_length_796_cov_8.336100	serratus_ribozyviria	1		1
+R00648	SRR5864109_16165_length_776_cov_19.790896	serratus_ribozyviria	1		1
+R00649	SRR5864109_16177_length_776_cov_4.500711	serratus_ribozyviria	0	0	0
+R00650	SRR5864109_16179_length_776_cov_4.251778	serratus_ribozyviria	1		1
+R00651	SRR5864109_16469_length_770_cov_50.391679	serratus_ribozyviria	1		1
+R00652	SRR5864109_17160_length_758_cov_2.837956	serratus_ribozyviria	1		1
+R00653	SRR5864109_18675_length_734_cov_7.425113	serratus_ribozyviria	0	0	0
+R00654	SRR5864109_18677_length_734_cov_6.350983	serratus_ribozyviria	1		1
+R00655	SRR5864109_23562_length_667_cov_12.619529	serratus_ribozyviria	1		1
+R00656	SRR5864109_24727_length_655_cov_1.701031	serratus_ribozyviria	1	0	1
+R00657	SRR5864109_2763_length_1439_cov_3.384334	serratus_ribozyviria	0	0	0
+R00658	SRR5864109_27704_length_625_cov_3.226449	serratus_ribozyviria	1		1
+R00659	SRR5864109_28371_length_619_cov_3.476190	serratus_ribozyviria	1		1
+R00660	SRR5864109_29657_length_609_cov_1.548507	serratus_ribozyviria	1		1
+R00661	SRR5864109_29814_length_607_cov_15.269663	serratus_ribozyviria	1		1
+R00662	SRR5864109_30753_length_600_cov_2.768501	serratus_ribozyviria	1		1
+R00663	SRR5864109_30847_length_599_cov_9.986692	serratus_ribozyviria	1		1
+R00664	SRR5864109_31121_length_597_cov_5.118321	serratus_ribozyviria	1		1
+R00665	SRR5864109_32358_length_589_cov_5.558140	serratus_ribozyviria	1		1
+R00666	SRR5864109_32359_length_589_cov_5.482558	serratus_ribozyviria	1	1	1
+R00667	SRR5864109_37085_length_562_cov_2.120654	serratus_ribozyviria	1		1
+R00668	SRR5864109_38747_length_553_cov_1.172917	serratus_ribozyviria	1	0	1
+R00669	SRR5864109_39891_length_547_cov_1.567511	serratus_ribozyviria	1	0	1
+R00670	SRR5864109_44246_length_526_cov_2.713024	serratus_ribozyviria	1		1
+R00671	SRR5864109_45135_length_522_cov_2.955457	serratus_ribozyviria	1		1
+R00672	SRR5864109_6316_length_1079_cov_8.327038	serratus_ribozyviria	1		1
+R00673	SRR6201737_102303_length_634_cov_13	serratus_ribozyviria	1		1
+R00674	SRR6201737_104484_length_629_cov_2	serratus_ribozyviria	1		1
+R00675	SRR6201737_104804_length_628_cov_5	serratus_ribozyviria	1		1
+R00676	SRR6201737_105992_length_625_cov_262	serratus_ribozyviria	1		1
+R00677	SRR6201737_105995_length_625_cov_148	serratus_ribozyviria	1		1
+R00678	SRR6201737_106818_length_623_cov_43	serratus_ribozyviria	1		1
+R00679	SRR6201737_107335_length_622_cov_5	serratus_ribozyviria	1		1
+R00680	SRR6201737_107648_length_621_cov_51	serratus_ribozyviria	1		1
+R00681	SRR6201737_108119_length_620_cov_12	serratus_ribozyviria	1		1
+R00682	SRR6201737_109813_length_616_cov_179	serratus_ribozyviria	1		1
+R00683	SRR6201737_109823_length_616_cov_52	serratus_ribozyviria	1		1
+R00684	SRR6201737_110369_length_615_cov_7	serratus_ribozyviria	1		1
+R00685	SRR6201737_112719_length_610_cov_4	serratus_ribozyviria	1		1
+R00686	SRR6201737_113154_length_609_cov_8	serratus_ribozyviria	1		1
+R00687	SRR6201737_114005_length_607_cov_75	serratus_ribozyviria	1		1
+R00688	SRR6201737_114133_length_607_cov_4	serratus_ribozyviria	1		1
+R00689	SRR6201737_115445_length_604_cov_157	serratus_ribozyviria	1		1
+R00690	SRR6201737_115514_length_604_cov_8	serratus_ribozyviria	1		1
+R00691	SRR6201737_115533_length_604_cov_6	serratus_ribozyviria	1		1
+R00692	SRR6201737_117158_length_601_cov_3	serratus_ribozyviria	1	0	1
+R00693	SRR6201737_118373_length_598_cov_101	serratus_ribozyviria	1		1
+R00694	SRR6201737_118860_length_597_cov_62	serratus_ribozyviria	1		1
+R00695	SRR6201737_118890_length_597_cov_12	serratus_ribozyviria	1		1
+R00696	SRR6201737_121510_length_592_cov_4	serratus_ribozyviria	1	0	1
+R00697	SRR6201737_122926_length_589_cov_50	serratus_ribozyviria	1	0	1
+R00698	SRR6201737_122963_length_589_cov_10	serratus_ribozyviria	1		1
+R00699	SRR6201737_124559_length_586_cov_18	serratus_ribozyviria	1		1
+R00700	SRR6201737_124604_length_586_cov_7	serratus_ribozyviria	1		1
+R00701	SRR6201737_124870_length_586_cov_2	serratus_ribozyviria	1		1
+R00702	SRR6201737_125179_length_585_cov_5	serratus_ribozyviria	1	0	1
+R00703	SRR6201737_126199_length_583_cov_8	serratus_ribozyviria	1		1
+R00704	SRR6201737_126206_length_583_cov_7	serratus_ribozyviria	1		1
+R00705	SRR6201737_126238_length_583_cov_5	serratus_ribozyviria	1		1
+R00706	SRR6201737_127717_length_580_cov_86	serratus_ribozyviria	1		1
+R00707	SRR6201737_127729_length_580_cov_42	serratus_ribozyviria	1		1
+R00708	SRR6201737_128372_length_579_cov_5	serratus_ribozyviria	1	0	1
+R00709	SRR6201737_129459_length_577_cov_5	serratus_ribozyviria	1		1
+R00710	SRR6201737_130467_length_575_cov_103	serratus_ribozyviria	1		1
+R00711	SRR6201737_130483_length_575_cov_36	serratus_ribozyviria	1		1
+R00712	SRR6201737_131622_length_573_cov_30	serratus_ribozyviria	1		1
+R00713	SRR6201737_132728_length_571_cov_52	serratus_ribozyviria	1		1
+R00714	SRR6201737_132735_length_571_cov_33	serratus_ribozyviria	1		1
+R00715	SRR6201737_132839_length_571_cov_5	serratus_ribozyviria	1		1
+R00716	SRR6201737_134498_length_568_cov_82	serratus_ribozyviria	1		1
+R00717	SRR6201737_134580_length_568_cov_7	serratus_ribozyviria	1		1
+R00718	SRR6201737_136244_length_565_cov_69	serratus_ribozyviria	1	0	1
+R00719	SRR6201737_136256_length_565_cov_34	serratus_ribozyviria	1		1
+R00720	SRR6201737_136271_length_565_cov_17	serratus_ribozyviria	1		1
+R00721	SRR6201737_136305_length_565_cov_10	serratus_ribozyviria	1	1	1
+R00722	SRR6201737_138602_length_561_cov_185	serratus_ribozyviria	1	0	1
+R00723	SRR6201737_138627_length_561_cov_31	serratus_ribozyviria	1	0	1
+R00724	SRR6201737_139853_length_559_cov_29	serratus_ribozyviria	1	0	1
+R00725	SRR6201737_140125_length_559_cov_2	serratus_ribozyviria	1	0	1
+R00726	SRR6201737_141729_length_556_cov_6	serratus_ribozyviria	1		1
+R00727	SRR6201737_141737_length_556_cov_6	serratus_ribozyviria	1	0	1
+R00728	SRR6201737_143534_length_553_cov_26	serratus_ribozyviria	1	1	1
+R00729	SRR6201737_143584_length_553_cov_7	serratus_ribozyviria	1	0	1
+R00730	SRR6201737_144052_length_553_cov_1_curated462nt	serratus_ribozyviria	1	1	1
+R00731	SRR6201737_145410_length_550_cov_10	serratus_ribozyviria	1	0	1
+R00732	SRR6201737_147218_length_547_cov_228	serratus_ribozyviria	1	0	1
+R00733	SRR6201737_155287_length_535_cov_88	serratus_ribozyviria	1	0	1
+R00734	SRR6201737_157570_length_532_cov_3	serratus_ribozyviria	1	0	1
+R00735	SRR6201737_158939_length_530_cov_6	serratus_ribozyviria	1	1	1
+R00736	SRR6201737_159588_length_529_cov_8	serratus_ribozyviria	1	0	1
+R00737	SRR6201737_160534_length_528_cov_2	serratus_ribozyviria	1	0	1
+R00738	SRR6201737_161726_length_526_cov_20	serratus_ribozyviria	1	0	1
+R00739	SRR6201737_162495_length_525_cov_9	serratus_ribozyviria	1	0	1
+R00740	SRR6201737_165486_length_521_cov_16	serratus_ribozyviria	1	0	1
+R00741	SRR6201737_166691_length_520_cov_1	serratus_ribozyviria	1	0	1
+R00742	SRR6201737_168535_length_517_cov_106	serratus_ribozyviria	1	0	1
+R00743	SRR6201737_170901_length_514_cov_88	serratus_ribozyviria	1	0	1
+R00744	SRR6201737_171868_length_513_cov_5	serratus_ribozyviria	1	0	1
+R00745	SRR6201737_176091_length_508_cov_2	serratus_ribozyviria	1	0	1
+R00746	SRR6201737_180843_length_502_cov_13	serratus_ribozyviria	1	0	1
+R00747	SRR6201737_180857_length_502_cov_11	serratus_ribozyviria	1	0	1
+R00748	SRR6201737_181671_length_501_cov_42	serratus_ribozyviria	1	0	1
+R00749	SRR6201737_181969_length_501_cov_3	serratus_ribozyviria	1	0	1
+R00750	SRR6201737_183591_length_499_cov_6	serratus_ribozyviria	1	0	1
+R00751	SRR6201737_183638_length_499_cov_4	serratus_ribozyviria	1	1	1
+R00752	SRR6201737_183712_length_499_cov_3	serratus_ribozyviria	1	1	1
+R00753	SRR6201737_186373_length_496_cov_4	serratus_ribozyviria	1	0	1
+R00754	SRR6201737_189044_length_493_cov_6	serratus_ribozyviria	1	0	1
+R00755	SRR6201737_189058_length_493_cov_5	serratus_ribozyviria	1	0	1
+R00756	SRR6201737_189256_length_493_cov_2	serratus_ribozyviria	1	0	1
+R00757	SRR6201737_194712_length_487_cov_4	serratus_ribozyviria	1	0	1
+R00758	SRR6201737_196565_length_485_cov_7	serratus_ribozyviria	1	0	1
+R00759	SRR6201737_197447_length_484_cov_26	serratus_ribozyviria	1	0	1
+R00760	SRR6201737_200837_length_481_cov_2	serratus_ribozyviria	1	0	1
+R00761	SRR6201737_203512_length_478_cov_24	serratus_ribozyviria	1	0	1
+R00762	SRR6201737_203563_length_478_cov_9	serratus_ribozyviria	1	0	1
+R00763	SRR6201737_210086_length_472_cov_6	serratus_ribozyviria	1	0	1
+R00764	SRR6201737_211818_length_471_cov_1	serratus_ribozyviria	1	0	1
+R00765	SRR6201737_213462_length_469_cov_4	serratus_ribozyviria	1	0	1
+R00766	SRR6201737_216940_length_466_cov_3	serratus_ribozyviria	1	0	1
+R00767	SRR6201737_220154_length_463_cov_9	serratus_ribozyviria	1	0	1
+R00768	SRR6201737_221386_length_462_cov_5	serratus_ribozyviria	1	0	1
+R00769	SRR6201737_223723_length_460_cov_7	serratus_ribozyviria	1	0	1
+R00770	SRR6201737_227364_length_457_cov_6	serratus_ribozyviria	1	0	1
+R00771	SRR6201737_22945b_length_1131_cov_12_curated483nt	serratus_ribozyviria	1		1
+R00772	SRR6201737_22945_length_1131_cov_12_curated501nt	serratus_ribozyviria	1		1
+R00773	SRR6201737_232426_length_453_cov_5	serratus_ribozyviria	1	0	1
+R00774	SRR6201737_234844_length_451_cov_16	serratus_ribozyviria	1	0	1
+R00775	SRR6201737_238745_length_448_cov_31_curated375nt	serratus_ribozyviria	1	0	1
+R00776	SRR6201737_239129_length_448_cov_2	serratus_ribozyviria	1	0	1
+R00777	SRR6201737_24623a_length_1103_cov_45_curated396nt	serratus_ribozyviria	1	0	1
+R00778	SRR6201737_24623b_length_1103_cov_45_curated507nt	serratus_ribozyviria	1		1
+R00779	SRR6201737_261527_length_432_cov_4	serratus_ribozyviria	1	0	1
+R00780	SRR6201737_26337a_length_1077_cov_7	serratus_ribozyviria	1	0	1
+R00781	SRR6201737_26337b_length_1077_cov_7	serratus_ribozyviria	1	0	1
+R00782	SRR6201737_268910_length_427_cov_8	serratus_ribozyviria	1	0	1
+R00783	SRR6201737_268912_length_427_cov_8	serratus_ribozyviria	1	0	1
+R00784	SRR6201737_38344_length_936_cov_58	serratus_ribozyviria	1		1
+R00785	SRR6201737_38606_length_934_cov_10	serratus_ribozyviria	1		1
+R00786	SRR6201737_40169_length_920_cov_15	serratus_ribozyviria	1		1
+R00787	SRR6201737_42715_length_898_cov_276	serratus_ribozyviria	1		1
+R00788	SRR6201737_42891_length_897_cov_6	serratus_ribozyviria	1	0	1
+R00789	SRR6201737_456479_476519_length_347_cov_10	serratus_ribozyviria	1		1
+R00790	SRR6201737_48805_length_853_cov_16	serratus_ribozyviria	1		1
+R00791	SRR6201737_52032_length_831_cov_36	serratus_ribozyviria	1		1
+R00792	SRR6201737_54637_length_816_cov_3	serratus_ribozyviria	1		1
+R00793	SRR6201737_64855_length_761_cov_27	serratus_ribozyviria	1		1
+R00794	SRR6201737_65352_length_759_cov_4	serratus_ribozyviria	1		1
+R00795	SRR6201737_65803_length_757_cov_2	serratus_ribozyviria	1		1
+R00796	SRR6201737_74377_length_720_cov_98	serratus_ribozyviria	1		1
+R00797	SRR6201737_74415_length_720_cov_11	serratus_ribozyviria	1		1
+R00798	SRR6201737_78126_length_706_cov_12	serratus_ribozyviria	1	0	1
+R00799	SRR6201737_80694_length_697_cov_48	serratus_ribozyviria	1		1
+R00800	SRR6201737_81554_length_694_cov_14	serratus_ribozyviria	1		1
+R00801	SRR6201737_8391b_length_1597_cov_115_curated510nt	serratus_ribozyviria	1	0	1
+R00802	SRR6201737_8391_length_1597_cov_115_curated1014	serratus_ribozyviria	1	0	1
+R00803	SRR6201737_84257_length_685_cov_6	serratus_ribozyviria	1		1
+R00804	SRR6201737_85200_length_682_cov_9	serratus_ribozyviria	1		1
+R00805	SRR6201737_85840_length_680_cov_8	serratus_ribozyviria	1		1
+R00806	SRR6201737_89047_length_670_cov_65	serratus_ribozyviria	1	0	1
+R00807	SRR6201737_90029_length_667_cov_12	serratus_ribozyviria	1	0	1
+R00808	SRR6201737_94040_length_656_cov_3	serratus_ribozyviria	1		1
+R00809	SRR6201737_94707_length_654_cov_3	serratus_ribozyviria	1		1
+R00810	SRR6201737_96054_length_650_cov_50	serratus_ribozyviria	1		1
+R00811	SRR6201737_96836_length_648_cov_28	serratus_ribozyviria	1		1
+R00812	SRR6201737_97606_length_646_cov_49	serratus_ribozyviria	1		1
+R00813	SRR6201737_99915_length_640_cov_121	serratus_ribozyviria	1	1	1
+R00814	SRR6943136_10280_length_1127_cov_91.401328_curated1054nt	serratus_ribozyviria	1	0	1
+R00815	SRR6943136_10280_length_1127_cov_91_curated1054nt	serratus_ribozyviria	1	0	1
+R00816	SRR6943136_107042_length_484_cov_3.029197_curated411nt	serratus_ribozyviria	1	0	1
+R00817	SRR6943136_108872_length_481_cov_37.867647_curated408nt	serratus_ribozyviria	1	0	1
+R00818	SRR6943136_110329_length_479_cov_29_curated406nt	serratus_ribozyviria	1		1
+R00819	SRR6943136_110401_length_479_cov_4_curated406nt	serratus_ribozyviria	1		1
+R00820	SRR6943136_115304_length_472_cov_3_curated399nt	serratus_ribozyviria	0	0	0
+R00821	SRR6943136_117788_length_469_cov_2.146465_curated396nt	serratus_ribozyviria	1	0	1
+R00822	SRR6943136_12293_length_1060_cov_3_curated987nt	serratus_ribozyviria	1		1
+R00823	SRR6943136_12550_length_1052_cov_6.154239_curated585nt	serratus_ribozyviria	1		1
+R00824	SRR6943136_129458_length_454_cov_7.601050_curated384nt	serratus_ribozyviria	1	0	1
+R00825	SRR6943136_146178_length_436_cov_13_curated363nt	serratus_ribozyviria	1	1	1
+R00826	SRR6943136_148345_length_434_cov_3	serratus_ribozyviria	0	0	0
+R00827	SRR6943136_156014_length_427_cov_2	serratus_ribozyviria	0	0	0
+R00828	SRR6943136_162593_length_421_cov_399.321839_curated348nt	serratus_ribozyviria	1	1	1
+R00829	SRR6943136_177980_length_409_cov_82	serratus_ribozyviria	1		1
+R00830	SRR6943136_186350_length_403_cov_298.127273_curated330nt	serratus_ribozyviria	1	1	1
+R00831	SRR6943136_187883_length_402_cov_7	serratus_ribozyviria	1		1
+R00832	SRR6943136_21830_length_862_cov_953	serratus_ribozyviria	0	0	0
+R00833	SRR6943136_22557_length_852_cov_5.605905_curated558nt	serratus_ribozyviria	1		1
+R00834	SRR6943136_22827_length_848_cov_209	serratus_ribozyviria	0	0	0
+R00835	SRR6943136_2489_length_1865_cov_16.065848_curated1792nt	serratus_ribozyviria	1		1
+R00836	SRR6943136_2651_length_1827_cov_8.594071_curated1754nt	serratus_ribozyviria	1		1
+R00837	SRR6943136_29836_length_767_cov_360.616715_curated694nt	serratus_ribozyviria	1		1
+R00838	SRR6943136_29943_length_766_cov_24.450216_curated693nt	serratus_ribozyviria	1	0	1
+R00839	SRR6943136_3200_length_1709_curated1636nt	serratus_ribozyviria	1		1
+R00840	SRR6943136_32110_length_746_cov_83	serratus_ribozyviria	0	0	0
+R00841	SRR6943136_32480_length_743_cov_37.635821_curated670nt	serratus_ribozyviria	1		1
+R00842	SRR6943136_34008_length_731_cov_23.486322_curated658nt	serratus_ribozyviria	1		1
+R00843	SRR6943136_35654_length_719_cov_3.032508_curated552nt	serratus_ribozyviria	1		1
+R00844	SRR6943136_35719_length_718_cov_11.631008_curated645nt	serratus_ribozyviria	1		1
+R00845	SRR6943136_36302_length_714_cov_9	serratus_ribozyviria	1		1
+R00846	SRR6943136_40502_length_685_cov_117.616013_curated612nt	serratus_ribozyviria	1		1
+R00847	SRR6943136_41484_curated606nt	serratus_ribozyviria	0	0	0
+R00848	SRR6943136_41484_length_679_cov_19	serratus_ribozyviria	0	0	0
+R00849	SRR6943136_41490_606nt	serratus_ribozyviria	1		1
+R00850	SRR6943136_41490_length_679_cov_11	serratus_ribozyviria	1		1
+R00851	SRR6943136_41499_length_679_cov_7.369637_curated606nt	serratus_ribozyviria	1		1
+R00852	SRR6943136_42847_length_671_cov_6.080268_curated528nt	serratus_ribozyviria	1		1
+R00853	SRR6943136_429304_length_310_cov_2_curated251nt	serratus_ribozyviria	0	0	0
+R00854	SRR6943136_42997_length_670_cov_288.015075_curated597nt	serratus_ribozyviria	1		1
+R00855	SRR6943136_43016_length_670_cov_10.149079_curated597nt	serratus_ribozyviria	1		1
+R00856	SRR6943136_43279_length_669_cov_2	serratus_ribozyviria	1		1
+R00857	SRR6943136_43560_length_667_cov_904.132997_curated603nt	serratus_ribozyviria	1		1
+R00858	SRR6943136_44364_length_663_cov_3	serratus_ribozyviria	1		1
+R00859	SRR6943136_44688_length_661_cov_186	serratus_ribozyviria	0	0	0
+R00860	SRR6943136_44697_length_661_cov_21.227891_curated603nt	serratus_ribozyviria	1		1
+R00861	SRR6943136_45845_length_655_cov_64	serratus_ribozyviria	1		1
+R00862	SRR6943136_46450_length_652_cov_32	serratus_ribozyviria	0	0	0
+R00863	SRR6943136_47034_length_649_cov_210.852431_curated585nt	serratus_ribozyviria	1		1
+R00864	SRR6943136_47094_length_649_cov_4	serratus_ribozyviria	1		1
+R00865	SRR6943136_47664_length_646_cov_7.816754_curated573nt	serratus_ribozyviria	1		1
+R00866	SRR6943136_47685_length_646_cov_5.033159_curated567nt	serratus_ribozyviria	1		1
+R00867	SRR6943136_47867_length_645_cov_18_curated536nt	serratus_ribozyviria	1		1
+R00868	SRR6943136_48265_length_643_cov_35	serratus_ribozyviria	1		1
+R00869	SRR6943136_48268_length_643_cov_26	serratus_ribozyviria	0	0	0
+R00870	SRR6943136_48854_length_640_cov_29	serratus_ribozyviria	1		1
+R00871	SRR6943136_48855_length_640_cov_23	serratus_ribozyviria	1		1
+R00872	SRR6943136_48857_length_640_cov_17.710758_curated567nt	serratus_ribozyviria	1		1
+R00873	SRR6943136_49501_length_637_cov_290	serratus_ribozyviria	0	0	0
+R00874	SRR6943136_49502_length_637_cov_130	serratus_ribozyviria	1		1
+R00875	SRR6943136_50171_length_634_cov_4	serratus_ribozyviria	1	0	1
+R00876	SRR6943136_50768_length_631_cov_478.543011_curated558nt	serratus_ribozyviria	1		1
+R00877	SRR6943136_50774_length_631_cov_188	serratus_ribozyviria	1		1
+R00878	SRR6943136_50777_length_631_cov_28	serratus_ribozyviria	1		1
+R00879	SRR6943136_51442_length_628_cov_201	serratus_ribozyviria	1		1
+R00880	SRR6943136_52116_length_625_cov_61.211957_curated552nt	serratus_ribozyviria	1		1
+R00881	SRR6943136_52566_length_623_cov_43	serratus_ribozyviria	1		1
+R00882	SRR6943136_52568_length_623_cov_23	serratus_ribozyviria	1		1
+R00883	SRR6943136_52771_length_622_cov_500.306011_curated549nt	serratus_ribozyviria	1		1
+R00884	SRR6943136_52895_length_622_cov_2	serratus_ribozyviria	1		1
+R00885	SRR6943136_53278_length_620_cov_189	serratus_ribozyviria	1		1
+R00886	SRR6943136_53548_length_619_cov_5.923077_curated546nt	serratus_ribozyviria	1		1
+R00887	SRR6943136_54138_length_617_cov_2_curated516nt	serratus_ribozyviria	1		1
+R00888	SRR6943136_54276_length_616_cov_19.758748_curated543nt	serratus_ribozyviria	1		1
+R00889	SRR6943136_54291_length_616_cov_10	serratus_ribozyviria	1		1
+R00890	SRR6943136_5433_length_1414_cov_64.571961_curated1341nt	serratus_ribozyviria	1		1
+R00891	SRR6943136_54976_length_613_cov_9	serratus_ribozyviria	1		1
+R00892	SRR6943136_54999_length_613_cov_5	serratus_ribozyviria	1		1
+R00893	SRR6943136_57106_length_605_cov_2.964286_curated557nt	serratus_ribozyviria	1		1
+R00894	SRR6943136_58071_length_601_cov_4.778409_curated564nt	serratus_ribozyviria	1		1
+R00895	SRR6943136_58889_length_598_cov_9	serratus_ribozyviria	1		1
+R00896	SRR6943136_59724_length_595_cov_55.323755_curated522nt	serratus_ribozyviria	1	0	1
+R00897	SRR6943136_59737_length_595_cov_10.358238_curated522nt	serratus_ribozyviria	1		1
+R00898	SRR6943136_60584_length_592_cov_494.578035_curated519nt	serratus_ribozyviria	1		1
+R00899	SRR6943136_60594_length_592_cov_19	serratus_ribozyviria	1		1
+R00900	SRR6943136_60873_length_591_cov_683	serratus_ribozyviria	1		1
+R00901	SRR6943136_6101_length_1358_cov_4.301946_curated1285nt	serratus_ribozyviria	1		1
+R00902	SRR6943136_61456_length_589_cov_1423	serratus_ribozyviria	1		1
+R00903	SRR6943136_62389_length_586_cov_245.713450_curated513nt	serratus_ribozyviria	1		1
+R00904	SRR6943136_62391_length_586_cov_141.799220_curated513nt	serratus_ribozyviria	1	0	1
+R00905	SRR6943136_63286_length_583_cov_49.247059_curated510nt	serratus_ribozyviria	1		1
+R00906	SRR6943136_63287_length_583_cov_43	serratus_ribozyviria	1		1
+R00907	SRR6943136_65158_length_577_cov_9	serratus_ribozyviria	1		1
+R00908	SRR6943136_66058_length_574_cov_18	serratus_ribozyviria	1		1
+R00909	SRR6943136_66068_length_574_cov_11.924152_curated501nt	serratus_ribozyviria	1		1
+R00910	SRR6943136_67032_length_571_cov_69.646586_curated498nt	serratus_ribozyviria	1		1
+R00911	SRR6943136_67034_length_571_cov_41.775100_curated498nt	serratus_ribozyviria	1		1
+R00912	SRR6943136_67049_length_571_cov_9.321285_curated498nt	serratus_ribozyviria	1		1
+R00913	SRR6943136_67665_length_570_cov_1	serratus_ribozyviria	1		1
+R00914	SRR6943136_68051_length_568_cov_392.557576_curated495nt	serratus_ribozyviria	1	0	1
+R00915	SRR6943136_68062_length_568_cov_20	serratus_ribozyviria	0	0	0
+R00916	SRR6943136_68068_length_568_cov_11	serratus_ribozyviria	1		1
+R00917	SRR6943136_69082_length_565_cov_96.835366_curated492nt	serratus_ribozyviria	1		1
+R00918	SRR6943136_69112_length_565_cov_6	serratus_ribozyviria	1		1
+R00919	SRR6943136_71139_length_559_cov_16.563786_curated486nt	serratus_ribozyviria	1	1	1
+R00920	SRR6943136_71319_length_559_cov_2	serratus_ribozyviria	0	0	0
+R00921	SRR6943136_72184_length_556_cov_14	serratus_ribozyviria	0	0	0
+R00922	SRR6943136_72191_length_556_cov_10	serratus_ribozyviria	1		1
+R00923	SRR6943136_7418_length_1266_cov_10_curated1193nt	serratus_ribozyviria	1		1
+R00924	SRR6943136_74358_length_550_cov_590	serratus_ribozyviria	1		1
+R00925	SRR6943136_77500_length_542_cov_5.846482_curated498nt	serratus_ribozyviria	1		1
+R00926	SRR6943136_7820_length_1242_cov_3.312233_trunc1242nt	serratus_ribozyviria	1		1
+R00927	SRR6943136_82951_length_529_cov_612.932018_curated456nt	serratus_ribozyviria	1		1
+R00928	SRR6943136_82970_length_529_cov_48.925439_curated456nt	serratus_ribozyviria	1	0	1
+R00929	SRR6943136_84816_length_525_cov_6	serratus_ribozyviria	1		1
+R00930	SRR6943136_88518_length_517_cov_254	serratus_ribozyviria	0	0	0
+R00931	SRR6943136_8974_length_1184_cov_15.409541_curated1111nt	serratus_ribozyviria	1		1
+R00932	SRR6943136_93139_length_508_cov_106.634483_curated435nt	serratus_ribozyviria	1		1
+R00933	SRR6943136_9582_length_1155_cov_49.884473_curated1082nt	serratus_ribozyviria	1	0	1
+R00934	SRR6943136_9582_length_1155_cov_49_curated1082nt	serratus_ribozyviria	1	0	1
+R00935	SRR6943136_r10975_length_1102_curated1029nt	serratus_ribozyviria	0	0	0
+R00936	SRR7170939_15370_length_1544_termite	serratus_ribozyviria	1		1
+R00937	SRR7286070_10367_length_939_cov_3.018476_curated796	serratus_ribozyviria	1		1
+R00938	SRR7286070_13576_length_845_cov_13.327720_curated772nt	serratus_ribozyviria	1		1
+R00939	SRR7286070_14374_length_826_cov_2_curated753nt	serratus_ribozyviria	1		1
+R00940	SRR7286070_20868_length_706_cov_5_curated531nt	serratus_ribozyviria	1		1
+R00941	SRR7286070_2113_length_1692_cov_7.390982_curated1227nt	serratus_ribozyviria	1		1
+R00942	SRR7286070_2258_length_1653_cov_10.503797_curated1200nt	serratus_ribozyviria	1		1
+R00943	SRR7286070_23370_length_673_cov_28.068333_curated600nt	serratus_ribozyviria	1		1
+R00944	SRR7286070_24362_length_661_cov_259_curated588nt	serratus_ribozyviria	1	1	1
+R00945	SRR7286070_2574_length_1575_cov_15.947403_curated1437nt	serratus_ribozyviria	1		1
+R00946	SRR7286070_26651_length_637_cov_8.936170_curated564nt	serratus_ribozyviria	1		1
+R00947	SRR7286070_27296_length_631_cov_6.250896_curated489nt	serratus_ribozyviria	1		1
+R00948	SRR7286070_2920_length_1501_cov_10_curated1428	serratus_ribozyviria	0	0	0
+R00949	SRR7286070_3014_curated1408nt	serratus_ribozyviria	1		1
+R00950	SRR7286070_3196_length_1445_cov_19_curated1215	serratus_ribozyviria	1		1
+R00951	SRR7286070_31998_length_590_cov_8.394584_curated444nt	serratus_ribozyviria	1		1
+R00952	SRR7286070_32593_length_586_cov_2	serratus_ribozyviria	1		1
+R00953	SRR7286070_32806_length_584_cov_9.062622_curated511nt	serratus_ribozyviria	1		1
+R00954	SRR7286070_34254_length_574_cov_27	serratus_ribozyviria	1	0	1
+R00955	SRR7286070_35120_length_568_cov_8.894949_curated495nt	serratus_ribozyviria	1		1
+R00956	SRR7286070_3569_length_1381_cov_20_curated1062	serratus_ribozyviria	1		1
+R00957	SRR7286070_37076_length_556_cov_5	serratus_ribozyviria	1	1	1
+R00958	SRR7286070_37232_length_555_cov_7.327801_curated482nt	serratus_ribozyviria	1		1
+R00959	SRR7286070_39072_length_544_cov_9	serratus_ribozyviria	1	1	1
+R00960	SRR7286070_3928_SedimentDV_1262nt	serratus_ribozyviria	1		1
+R00961	SRR7286070_41530_length_530_cov_7	serratus_ribozyviria	1		1
+R00962	SRR7286070_4265_length_1297_cov_34.767157_curated1224nt	serratus_ribozyviria	1		1
+R00963	SRR7286070_4614_SedimentDV_1187nt	serratus_ribozyviria	1		1
+R00964	SRR7286070_4671_length_1253_cov_10.524576_curated1218nt	serratus_ribozyviria	1		1
+R00965	SRR7286070_49260_length_495_cov_4.130332_curated447nt	serratus_ribozyviria	1	1	1
+R00966	SRR7286070_6289_length_1123_cov_4.740952_curated1050nt	serratus_ribozyviria	1		1
+R00967	SRR7286070_70909_length_432_cov_5	serratus_ribozyviria	1	0	1
+R00968	SRR7286070_91126_length_397_cov_3.265432_curated324nt	serratus_ribozyviria	1	1	1
+R00969	SRR7286070_r3658_curated1223nt	serratus_ribozyviria	1		1
+R00970	SRR8840728_103212_length_737_cov_6.692771_curated664nt	serratus_ribozyviria	1		1
+R00971	SRR8840728_164005_length_577_cov_58	serratus_ribozyviria	1		1
+R00972	SRR8840728_165655_length_574_cov_62	serratus_ribozyviria	1		1
+R00973	SRR8840728_167255_length_571_cov_243.943775_curated498nt	serratus_ribozyviria	1		1
+R00974	SRR8840728_167310_length_571_cov_6	serratus_ribozyviria	1		1
+R00975	SRR8840728_170585_length_565_cov_57	serratus_ribozyviria	1		1
+R00976	SRR8840728_174002_length_560_cov_1	serratus_ribozyviria	0	0	0
+R00977	SRR8840728_213706_length_503_cov_4	serratus_ribozyviria	1	1	1
+R00978	SRR8840728_272523_length_445_cov_3	serratus_ribozyviria	0	0	0
+R00979	SRR8840728_29862_length_1427_cov_75.062038_curated1354nt	serratus_ribozyviria	1		1
+R00980	SRR8840728_42060_length_1191_cov_39	serratus_ribozyviria	0	0	0
+R00981	SRR8840728_46446_length_1130_cov_12	serratus_ribozyviria	1		1
+R00982	SRR8840728_47486_length_1117_cov_17	serratus_ribozyviria	1		1
+R00983	SRR8840728_47663_length_1115_cov_17.247601_curated1042nt	serratus_ribozyviria	1		1
+R00984	SRR8840728_47743_length_1114_cov_25.046110_curated1041nt	serratus_ribozyviria	1		1
+R00985	SRR8840728_47911_length_1112_cov_12.725698_curated1039nt	serratus_ribozyviria	1		1
+R00986	SRR8840728_51261_length_1073_cov_3	serratus_ribozyviria	0	0	0
+R00987	SRR8840728_51416_length_1071_cov_8	serratus_ribozyviria	1		1
+R00988	SRR8840728_95291_length_769_cov_52	serratus_ribozyviria	1	1	1
+R00989	SRR8924823_51281_length_700_cov_125.933948_curated651nt	serratus_ribozyviria	1	0	1
+R00990	SRR8924823_57475_length_655_cov_33.773927_curated606nt	serratus_ribozyviria	1	0	1
+R00991	SRR8924823_65809_length_606_cov_13.867145_curated563nt	serratus_ribozyviria	1		1
+R00992	SRR8924823_68064_length_594_cov_63.278899_curated552nt	serratus_ribozyviria	1		1

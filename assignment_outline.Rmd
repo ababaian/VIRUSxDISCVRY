@@ -1,0 +1,1198 @@
+---
+title: "Final Project: The Hunt for Omega"
+output:
+  html_document:
+    fig_caption: true
+editor_options: 
+  markdown: 
+    wrap: 72
+---
+
+#################===============================================================
+\# FINAL PROJECT
+#===============================================================
+#################===============================================================
+
+Pre-final Bonus Points: 2! (From Dr. Babaian, given on Piazza for
+identifying a false-positive.)
+
+```         
+..==                                                                        ==..
+..==           ██▒   █▓ ██▓ ██▀███   █    ██   ██████   ▓██   ██▒           ==..
+..==          ▓██░   █▒▓██▒▓██   ██▒ ██  ▓██▒▒██    ▒   ▒▒ █ █ ▒░           ==..
+..==           ▓██  █▒░▒██▒▓██  ▄█ ▒▓██  ▒██░░ ▓██▄ ░░  ░░  █   ░           ==..
+..==            ▒██ █░░░██░▒██▀▀█▄  ▓▓█  ░██░  ▒   ██▒  ░  █ █ ▒            ==..
+..==             ▒▀█░  ░██░░██▓ ▒██▒▒▒█████▓ ▒██████▒▒  ▒██▒ ▒██▒           ==..
+..==             ░ ▐░  ░▓  ░ ▒▓ ░▒▓░░▒▓▒ ▒ ▒ ▒ ▒▓▒ ▒ ░  ▒▒  ░ ░▓░           ==..
+..==             ░ ░░   ▒ ░  ░▒ ░ ▒░░░▒░ ░ ░ ░ ░▒  ░ ░  ░   ░▒ ░            ==..
+..==               ░░   ▒ ░  ░░   ░  ░░░ ░ ░ ░  ░  ░ ░░ ░    ░              ==..
+..==          ▓█████▄   ██████  ▄████▄ ██▒ ░ █▓ ██▀███ ▓██  ░██▓            ==..
+..==          ▒██▀ ██▌▒██    ▒ ▒██▀ ▀█ ██░   █▒▓██ ▒ ██▒▒██  ██▒            ==..
+..==          ░██   █▌░ ▓██▄   ▒▓█    ▄ ██  █▒░▓██ ░▄█ ▒ ▒██ ██░            ==..
+..==          ░▓█▄   ▌  ▒   ██▒▒▓▓▄ ▄██▒▒██ █░░▒██▀▀█▄   ░ ▐██▓░            ==..
+..==          ░▒████▓ ▒██████▒▒▒ ▓███▀ ░ ▒▀█░  ░██▓ ▒██▒ ░ ██▒▓░            ==..
+..==           ▒▒▓  ▒ ▒ ▒▓▒ ▒ ░░ ░▒ ▒  ░ ░ ▐░  ░ ▒▓ ░▒▓░  ██▒▒▒             ==,.
+..==           ░ ▒  ▒ ░ ░▒  ░ ░  ░  ▒    ░ ░░    ░▒ ░ ▒░▓██ ░▒░             ==..
+..==           ░ ░  ░ ░  ░  ░  ░       ░   ░░    ░░   ░ ▒ ▒ ░░              ==..
+..==             ░          ░  ░ ░          ░     ░     ░ ░  ░              ==..
+..==           ░               ░            ░            ░ ░                ==..
+..==             ░           THE HUNT FOR OM░GA          ░                  ==..
+
+At the dawn of the Molecular Genetics, Max Delbruck led a loose collection of
+geneticists known as the "Phage Group". They were amongst the first to pick up
+the reciever when the Molecular Revolution was calling. They had two unifying
+philosophies:
+
+(1) Hard Physics-style Scientific Inquiry
+(2) They studied viruses, because that's the simplest model organism to do
+    cool science in.
+    
+Computational Biology is having that kind of moment today. And the way to 
+realize the Computational Revolution of biology is by choosing a strong model;
+Viruses and Virus-like Agents!
+
+Guidance from the Elders:
+
+https://www.science.org/doi/10.1126/science.146.3642.347
+
+..==                                                                        ==..
+..==                                                                        ==..
+..==                                                                        ==..
+```
+
+## Learner Objectives
+
+```         
+By the end of this assignment, you will have taken the plunge into a real
+research problem, there is risk and no certainty of "success", but as the old
+saying goes, "If you can't fatally kill your hypothesis, then it was never alive
+to begin with." Risk begets Reward.
+
+It is up to you to find and guide the direction of the project, these questions
+only give you a generic scaffold. As such, (and with the bonus marks) it will
+be possible to do a technically good job and you'll do fine on the assignment.
+
+A subset of you will rise to the occasion and knock it out of the park, that 
+will reflect the 99% grades. If you earn 99% on this final, consider this a
+formal job offer to join the RNAlab for the summer.
+
+We're going to be publishing our own work on viroid-like elements in the coming
+months. If you do an exceptional on this project and uncover something worth
+publishing, we may ask you to share your results and join us as a co-author.
+```
+
+## Assignment Objectives
+
+```         
+
+You are a scientist.
+
+For this project you're going to compile all the components for a short
+"Genome Announcement" style scientific paper, describing and naming a VLE
+species which you have been randomized. This assignment serves as the paper
+template.
+
+The goal here is *Data Exploration*, you are not expected to have every analysis
+work and be super insightful, instead you will be graded on rationale, creativity
+technical execution, and presentation of your analysis.
+
+Scientific outcomes do not affect your grade.
+
+Most analyses will be difficult or impossible to interpret, the fun part of
+science  is we can't know the difference. If you are able to justify (hypothesis)
+the reason you performed a given analysis, and it's inconclusive, you will 
+recieve full marks for trying. You will be deducted (few) marks if you include 
+an analysis and it's not justified, or if you misinterpret the analysis results.
+The _most common_ error is not justifying your conclusions with reported data,
+or over-claiming conclusions. Be precise, be specific, and  back up your statements
+with data! This is the feedback/learning mechanism of peer review, it will guide you
+in the future.
+
+Please include in the work when you judge you can make a *low*, *moderate* or
+*high*  confidence conclusion. Also state if your results are inconclusive.
+```
+
+## Logistics
+
+```         
+Inclusive in this document should be all supporting code, scripts, and/or 
+software settings used to answer any questions in the assignment. If you use or
+generate a data-object, such as .fasta, .pdb, .sto, .csv, etc..., include this
+in your submission repository `data/` folder.
+
+If you use any AI systems, please include all date-stamped prompts in the
+`prompts.log` file.
+
+For Written portions please use block text like this and you can include 
+references simply as square brackets [Babaian. 1989], with a references section
+at the end.
+```
+
+## Sequence cluster assignments and data
+
+```         
+Before you begin, read the Paper: Viroid-like colonists of human microbiomes!
+
+You are randomly assigned a sequence cluster of potential VLE.
+Nobody knows what this cluster is, your mission is to characterize it.
+
+## `px/data/26seq_assignments.csv` 
+  Gives the assignment of your element. Each element has a unique identifier
+  as well as some summary statistics about where this element was "found" in the
+  SRA. You're also given a link to the assembly file from the "index run" which
+  contains your sequence and everything else that is in that dataset.
+
+## `px/data/26seq_clusters.csv`
+  This file contains all complete-circular elements, their sequences, and their
+  "clustering" (uclust algorithm) into groups of related entities. Clustering
+  was performed at 80% nucleotide identity between each member and the "centroid"
+  representative sequence. You are assigned the "centroid" sequence, and all
+  members of that cluster.
+
+## `px/data/26seq_sraRunInfo.csv`
+  This file  contains a list of all SRA "runs" in which the elements were 
+  reliably detected. You can use the "run" identifier from your obelisk tables
+  to retrieve additional meta-data for your datasets. This meta-data is NOT
+  comprehensive. You will get much richer data from BioSamples and the publication
+  associated with the BioProjects.
+```
+
+## Example "Virus Announcement" references
+
+(Emulate these! Read for inspiration.)
+
+- [Obelisks](https://www.sciencedirect.com/science/article/abs/pii/S0092867424010912)
+- [Odysseus](https://academic.oup.com/ve/article/10/1/veae040/7668577)
+- [Inocles](https://www.biorxiv.org/content/10.1101/2024.09.30.615745v1)
+- [Borg](https://www.nature.com/articles/s41586-022-05256-1)
+- [Zeta Elements](https://www.nature.com/articles/s41586-021-04332-2)
+- [Ambivirus
+  elements](https://www.nature.com/articles/s41467-023-38301-2)
+- [Bornaviruses](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8321990/)
+- [Pepino Mosiac
+  Virus](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6952647/)
+- [Lancehead
+  filovirus](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8498845/)
+- [Perch filovirus](https://journals.asm.org/doi/10.1128/mra.00028-23)
+- [Locarnaviruses](https://link.springer.com/article/10.1007/s00705-023-05908-1)
+
+# ==============================================================================
+
+## Question 1 : Framing the story `(10 points)` --------------------------------
+
+(do second last) **Q.** `(1 point)` Write a title for your paper which
+describes your one key finding.
+
+**A.** Zetas go Full-Circle: Mining Public Sequencing Archives for
+Zetavirus-like RNAs
+
+**Q.** `(bonus point)` Include a pun in your title which relates to a
+theme or motif used throughout your paper.
+
+**A.** FULL-circle, get it? Basic, I know :/
+
+**Q.** `(1 point)` Give your element a latin binominal name.
+
+The genus name must be a constellation name, and the species name should
+thematically relate to your element and the genus name.
+
+Genus names cannot be duplicated with other students, select an
+unregistred name from the ["Name Registration"
+sheet](https://docs.google.com/spreadsheets/d/1eLPPxqW-kVVBMKjVmkU10gJVS4Alay8iz319XcNEL5M)
+
+When you've selected a name, change "Registered" field to "TRUE" and
+complete the form.
+
+**A.** *Horologium oryzae!!!!!!!!!!!!!!*
+
+**Q.** `(8 points)` For any given paper, 90% of the readership will only
+read your abstract. How many people go on to read the rest of your paper
+will depend on your ability to capture peoples interest in the abstract.
+(hint: write the abstract last)
+
+Read *How to Construct a Nature summary paragraph* and follow the
+advised structure for the abstract closely.
+
+Link: <https://www.nature.com/documents/nature-summary-paragraph.pdf>
+
+**A.** Viroid-like elements (VLEs) challenge conventional minimum
+genomic requirements for biological replication. Among these elements,
+zeta viruses are VLEs with particularly unusual circular RNAs, with
+rod-like secondary structure, self-cleaving ribozymes on both polarity
+strands, genome lengths divisible by three, and open reading frames with
+the potential for indefinite translation [Edgar et al. 2022] [Serale et
+al. 2026]. The diversity and characteristics of zeta viruses remain
+poorly understood. Here, I identify a putative zetavirus, provisionally
+named *Circinus oryzae*, from Malaysian rice-paddy metatranscriptomes
+and use its genomic architecture to guide a large-scale search for
+related elements. To improve computational detection of these elements,
+I developed a paired-strand ribozyme screening approach combining DVR5
+and Rfam Infernal covariance models. Application of this approach to
+21,795 candidate contigs from the Assiniboine ROD catalogue identified
+555 putative zetavirus-like contigs, representing 550 distinct
+sequences. Although environmental metatransciptome samples dominated
+this collection, two candidates were unexpectedly identified in
+human-derived transcriptomes originating from a melanoma biopsy and a
+nasopharyngeal swab. These findings suggest that zetavirus-like RNAs may
+occupy a broader range of biological environments than previously
+appreciated and highlight human disease-associated datasets as an
+intriguing direction for investigating these enigmatic RNA elements.
+
+## Question 2 : Digital Ecology `(20 points)` --------------------------------
+
+In brief, ecology is the relationship of an organism to biotic and
+abiotic factors. Consider the sample source for this element and
+describe the specifics (e.g. run accessions, study authors, associated
+species, ...) and generics (e.g. type of ecosystem, country/continent,
+common associated host class like Mammals).
+
+All viruses occur in more than one dataset (SRA run), compare and
+contrast the ecology of your index case, and the broader ecology of all
+virus-containing datasets. What commonalities, if any, emerge?
+
+Organize your answer in notes and ideas into at two or three topic
+sub-sections, with a heading for each. This will form the "body" of your
+story. For each sub-heading, develop a logical progression of notes or
+short sentences.
+
+This should be methodology oriented, explain the details of what and how
+you performed the analysis, linking logical ideas together. If you ran
+any program with a non-standard parameter, be sure to include that
+information.
+
+Guiding questions: - Is there an associated publication with your index
+case? - How many different "bioProjects" does your virus land in? Are
+there more publications describing those? - Which dataset(s) is the
+virus found in? - How does this observation compare to the "expected"
+niche of related viruses? - What is the origin(s) of these dataset(s),
+technology and biology. - Can you observe a common factor which links
+these datasets together and may explain the presence of the virus? - How
+can you measure and quantify your observations. More importantly, how do
+you translate this into a hypothesis? - What is exciting or unique about
+the biology of these samples?
+
+```         
+# Example Answer
+**Identification of a T. gondii-associated viral sequence**
+
+Using SerratusSQL to screen for novel human neuroinflammatory RNA viruses, 
+we searched the BioSample database [Barrett et al. 2012] for SRA libraries
+annotated with metadata describing the sample as 
+  (1) human and 
+  (2) central nervous system.
+  
+SQL query:
+`SELECT * FROM tismap_summary 
+  WHERE biosample_tags LIKE ‘%neuron%’ 
+  AND scientific_name ‘Homo sapiens’ 
+  AND percent_identity 90 
+  ORDER BY coverage desc;`
+
+From the 7,675,502 sequencing runs, 483,173 (6.29 percent) runs were annotated
+as `central nervous system` samples, of which 82,454 (17.07 per cent) were
+annotated as human. 
+
+We further filtered to ‘neuron’ annotated datasets containing an unknown virus
+(<90 per cent RdRp amino acid identity, detected by palmscan, 
+[Babaian and Edgar 2022]). This yielded a ten matching libraries.
+
+By contig coverage, three of the highest-expression libraries (SRR1205923,
+SRR1204654, and SRR1205190) originated from one BioProject (PRJNA241125), which
+we manually inspected to identify a divergent RdRp fragment (palmprint:
+u150420_halalDiploma).
+
+We term this BioProject’s associated paper ‘the Ngô study’, wherein the authors
+infected three human cell types (neuronal stem cells, neuronal differentiated
+cells, and monocytes) in vitro, with nine different strains of the
+apicomplexan parasite T. gondii or a mock control [Ngô et al. 2017].
+
+We assembled all 117 available Ngô mRNAseq runs de novo and with palmscan
+identified a 3,202 nucleotide (nt) putative viral contig with a coding-complete
+989 amino acid RdRp (see below).
+
+A blastp search on the translated protein revealed highly divergent RdRp
+homologs; the highest identity match was an unclassified Riboviria RdRp
+(search date: 18 June 2023, accession: QIM73983.1, percent-identity: 54.13 per
+cent, query-coverage: 40 per cent, e-value: 9e-133).
+
+
+>OZ005311.1 Apocryptovirus odysseus RUB 1 Segment 1. RNA-dependent RNA polymerase, complete CDS
+CTTTTTTTACCGGTAATCGGTAAGCGCGCCTCAGGGTCCGCTTTGGTGTAAAACCAGCGATACCGGATCG
+GTAGAATGTCTCTACCCGATATTGTTCCCGTGCATGACTGCAGAACAAGCGCGCAAGAAGTTCGCGATGG
+CACTATTAAAGTTGACCATCGTTGGTACCTAGATTTCCTAGATACCAATCCCGGATCCATTTTACATGGA
+TGGGACGAAATCCCGTCGTATGCAAGAAAGAGAAGAGTTATACGCTCTTTCCCTTTCGAGCTAAAGACGG
+ACGTGATAGATAAACTATCACGTGCAGATTCCGAATTCGTTAAACGAATCGTGAATCTGGTTCTGGCGTT
+TGAAGATAATTTACTTTTCTCAGACCCAGAACATTTCCCCAGAATATTTCGTTCTAGGGAATACAACCGA
+TTGTTCAAATGGGTTGTATCCAGTGAGGTATACTCTCCTGGTTCTCCTGTAGATGAATGGAAATCATTCA
+TCCAGGTCGTCCGATGGCATGCATTTCGCAGTCAGACGGAAAAGCCAGACGGGCCGCGGAATTTCCCCGG
+ATTCCGTCGTCAGAAGGGGTTGGATGAACTTCACCACTTCTGGGCTGTTCTGGTACCCTGGTTAATCCCG
+GTTTGGAGGGAAGGGTTAACCTCTAAACTCCAATGTACCAGATTAATGCATTTCCTAAGTTCTAGGAATA
+TGCCTGCGGCACCCAAGAAGAAGCGTAACGCTTCCTTGGAAGAACACTTCCGGGTTTTAACCTCGGAAGG
+GCCGGACCTGGCCAGTCGTAACGAGTGGCTCAGAGGAGCCGCCTTCCATTACGGAAGGCGACTGCGCTCA
+GAGAGCGGAGAGACCATATCAGGTGCTCATCTCTCAGTGACCAATTCTGCGTCCTTCCTATCCTCTGTTA
+AAGAGGGTGGTCGTGGCGTAGAAACGGCCAGCTTTTTCCGATCCTGGATCATGAAGAAACCAGAAACTAC
+CGAACAAAGGTTAACTTGGTTCGGAAAGCCGTACTGGCTGGAAAAAGGAACTCCGCAATGGGAGACTATG
+TGCCGTGAGGTTAAACCTCAATCGGGAGAACCTGGCGACTCTTCGTATTTAACGGAAGTCGACTTCACAC
+CGGGTGCATTTCGGTATGAAGATCCCATATATTGTTTAGATCAGTATACGGGATACCAGATCTTCCAGTG
+GTCTCTGGAAGAAGGGATTTCCCGCGGGTATATCCGGGGAAAACCCTATCGCGATCCTGATGGTTTATCC
+ATTACAGGAAAGGCCCCATTAATTAGGGCTTCCGCGATTGGCGAACCTGGGAATAAATCCCGGGTCGTCA
+CGGTTGGGGAGGGTTGGTTAACAATCTTCCTCCAGCCGTATGCCCACGCGCTTATAGGTATACTCAAGCG
+CGATTCGGATGCCAAAGCCGGACTCTCAAGAGCCTGGCAAGGATTCGAATACGTTAAACGTTGGGCAGGT
+AGGGGTAAACCTCCACCAGAGGAACAGAGGTTTATCCTCTCTTCCGATCTCAAAACCGCTACGGACTACT
+GCCCGCATGGTTACTCTCGATCCTTGTTAAAAGGATTCATAGATGGGTTAGGACTGGAAACAGACCTAAC
+CAATCTATGGGTTGATCTCCTCACCTGCGGTAGAACATATGTTTCACCGTTCGGTAAAAAGATCACCACC
+CGAGGTATACTCATGGGTGACCCGGGAGCGAAGCTCGTGCTATCATTGTTTAACAAGGTAGCCGAGATGG
+AGGCTCAAGTACGATTTAATATCGGTACTCACCTCCGAATGTCTGGGAAGTTCCTTCTCAGACATCTAGA
+GACTGACGGCCTTCACGGTCCTCAGTCTCGATTATTTGCCTTTGCAGGAGATGACCATGTGGCTCTAGGC
+CCAGTCAACTACCTTCGGCAAATCACAGCTTCACACATCCGGAACGGAATGTGTGTGTCGACTACCACGA
+ATTATATTTCGTGTGTAGCAGCTGTGTACTGCGAGGAGATGGTTTTCATCCGCTCGACAGATGTGTGGAA
+GTATTGGGGAAGTAACATTCCCCTATACAAATCTCCGTATCAGGAGAATCCACATGTAGACGCTCTTAAA
+TTGCGACTACTTTCCCTGTGTCGTAAAGAACACGAAGGGAAAAACGATGCCAACCCTGCAATCGGTATGT
+CTTCCTCGTTACGGGGAATGATACACTGGTTTGCAGAAGGGTGGGAAACCACCCGTGGCATCGTCAGCAA
+GAGATTCCGGCAAAAAATGCGGGGGTTAATCCCTGAAAATCTCTTCCTTGCGGCACTCCCCAAGGAACTT
+GGTGGAATAGAGTGCCCAGTCTTTGACGTTCCTGATACGGAGCTTCAAAGACACTTCCTCGAATTGCCAG
+AGCTACACAAACGTGTAATAGCCCTGGTCCTGAGGAAGGATGAGAAAACAAACCCGTCGTTCCGACGGAT
+GTTATCTCAGATACCTTCGATGAGCGCTCTACGCGGGGTTGACCCAGACTCAATCGAAGAATCCGTTCGG
+GAGGTTTTATCCTCCGAACTGTGTCAGTCTTTACGACTGTCAGAAATCCGGGTTAAACTCGGATTTTCTG
+AAGTTGCCTGGGAGCAGTTACGCTTCGCAGACAAACTCGCATTAATAAACCAACGTACAGAGTATATCTC
+AGTTGGTTCAGCCGTACAGGCTGTAATGCGTCCATACATCTTCAGGGATATTTTATTCCCGGAGATGTCA
+GCTAAGCATGGCATTTGTCCGTTCCGGACAAAAGCCTATGCGAACCTGCACTGGAAACGACGGTTCGAAC
+GTTTCTATAGTGCGGTTGAGGGATTCCTGAGTAAATCTGAGGAAGCTCGAGAACAGATTAATTCTGTCTC
+AGAGTCCGAGATGGATTCTCTCCATGAACGGATTTTATCCATCATGGAAGACCCGTCCCGTCCCGATATC
+CACCGCGAGGTAGTTTTCCTTCCTCGCAAAGTGGTTTTTACAGAGACTTTATGTACTCTGCAATTACCCG
+GGATCTATTAAAGACCCTTTACATGATCATTTACTGATCATCCGCTTTACGCGGCGGGTATATCTCTCGT
+GAGGATGGATTAAATCCTGCGCGCACCTTACGACCAGGCGTACCCGGTACGGGGGTTGCTATACGCTCCT
+CCGACATCTGATTAACAGATGTTTGCTGTTTTAAACAGCAAAAAAAAAAAAA
+
+>CAK8177718.1 RNA-dependent RNA polymerase [Narnavirus sp.]
+MSLPDIVPVHDCRTSAQEVRDGTIKVDHRWYLDFLDTNPGSILHGWDEIPSYARKRRVIRSFPFELKTDV
+IDKLSRADSEFVKRIVNLVLAFEDNLLFSDPEHFPRIFRSREYNRLFKWVVSSEVYSPGSPVDEWKSFIQ
+VVRWHAFRSQTEKPDGPRNFPGFRRQKGLDELHHFWAVLVPWLIPVWREGLTSKLQCTRLMHFLSSRNMP
+AAPKKKRNASLEEHFRVLTSEGPDLASRNEWLRGAAFHYGRRLRSESGETISGAHLSVTNSASFLSSVKE
+GGRGVETASFFRSWIMKKPETTEQRLTWFGKPYWLEKGTPQWETMCREVKPQSGEPGDSSYLTEVDFTPG
+AFRYEDPIYCLDQYTGYQIFQWSLEEGISRGYIRGKPYRDPDGLSITGKAPLIRASAIGEPGNKSRVVTV
+GEGWLTIFLQPYAHALIGILKRDSDAKAGLSRAWQGFEYVKRWAGRGKPPPEEQRFILSSDLKTATDYCP
+HGYSRSLLKGFIDGLGLETDLTNLWVDLLTCGRTYVSPFGKKITTRGILMGDPGAKLVLSLFNKVAEMEA
+QVRFNIGTHLRMSGKFLLRHLETDGLHGPQSRLFAFAGDDHVALGPVNYLRQITASHIRNGMCVSTTTNY
+ISCVAAVYCEEMVFIRSTDVWKYWGSNIPLYKSPYQENPHVDALKLRLLSLCRKEHEGKNDANPAIGMSS
+SLRGMIHWFAEGWETTRGIVSKRFRQKMRGLIPENLFLAALPKELGGIECPVFDVPDTELQRHFLELPEL
+HKRVIALVLRKDEKTNPSFRRMLSQIPSMSALRGVDPDSIEESVREVLSSELCQSLRLSEIRVKLGFSEV
+AWEQLRFADKLALINQRTEYISVGSAVQAVMRPYIFRDILFPEMSAKHGICPFRTKAYANLHWKRRFERF
+YSAVEGFLSKSEEAREQINSVSESEMDSLHERILSIMEDPSRPDIHREVVFLPRKVVFTETLCTLQLPGI
+Y
+```
+
+**A.** TODO (250 words max, figures unrestricted, data unrestricted)
+
+**Discovery of a putative zetavirus in rice-paddy metatranscriptomes**
+
+I searched for zetaviruses among the circular RNA candidates in the
+Assiniboine ROD catalogue [Babaian. 2026]. Published zetaviruses can
+carry self-cleaving ribozymes on both strands and a predicted stop-free
+open reading frame (ORF) in each polarity. When the genome length is
+divisible by three, the reading frame is preserved, giving predicted
+“infinite” ORF [Edgar et al. 2022] [Serale et al. 2026]. Of 1,000,000
+ROD contigs, 601,408 (60.1408%) had lengths divisible by three, 515,580
+also had predicted circular assemblies, and 63,408 also originated from
+RNA-seq libraries. Using Biostrings [Pagès et al. n.d.], 54,638 of these
+contigs also had at least one stop-free frame. A discontiguous megablast
+search with ElasticBLAST [Camacho et al. 2023] returned no reported
+alignment to NCBI core_nt for 37,359 contigs. A subset of 21,795 contigs
+returned no alignment via NCBI megablast to core_nt and also had at
+least one infinite ORF in each polarity. Screening the 37,359 contigs
+from ElasticBLAST against 37 Rfam models with Infernal [Nawrocki and
+Eddy. 2013] identified 49 loci across 33 contigs using built-in GA
+values. The sole type II hammerhead ribozyme match was found on the plus
+strand of the 567-nt contig SRR18804340_61017 at nucleotides 317-376
+(38.3 bits, E = 2.9 \* 10\^-5), making it, literally, one in a million.
+
+```         
+>SRR18804340_61017_circle_61017
+
+CATCAGCCCCGGAGTGCTCACCTCCGGGATACTCCGGTGGTGGGGTGGAAGATCGAGACCCTCTACCGCCCATCATCCTTCGAATTCGTTCAAAGTGGTCCATCTCCTTCAAGAAGGGGCCATCGGGTTCTCCGGGACGCGTGCGCAGATCGCCCGCGCCGGTGGTTACAGAGATCTCTCTCTGAGGTTTCTTAAACCCTACCGTCGATCGAGCATCTTGCCGGCGCTCCTCGGGGTTATCCCTGACAGCCACCACCTGGTTGGTATGGACCACTTGACCGAATTCGAGTGGATGATGGACAGAGAGGATCTCGTCCTCCACCCTCACCGTCGGGTCTTCCGGGGGTGGCTCCCCGGGACTGACGAGCAGCCAGGCTGCGAAACCCGACTCCGGCCGGACCCCACAGAGGCCCTGAACCGCCCCTGCCACTTCGCCCAACCTCCGATTCATTTTCCTCCTCAGGAGAATGATCTGGATGGTTTGGTGCGTAAGCTGGACAGAGAGCGATTCAGAGATCTCTTGTGGGATCAGGACCAGGAGACGGAGTTTCGGCTGCCGAGCTGCCT
+```
+
+The index contig originated from run SRR18804340 (BioSample
+SAMN27625446). Searching the Logan contig index with MetaGraph
+[Karasikov et al. 2025] recovered the original run and nine additional
+BioSamples from the same Malaysian rice-paddy BioProject (PRJNA770166).
+Four runs, including the original, contained all 537 query k-mers.
+Matches spanned three growing seasons in Perak, Malaysia, where
+researchers studied the rice-paddy soil microbiome in relation to crop
+productivity [Sivaprakasam et al. 2025].
+
+![**Figure 1.** MetaGraph matches to putative zetavirus contig
+SRR18804340_61017_circle_61017 in Malaysian rice-paddy
+metatranscriptomes.](images/Metagraph.png)
+
+## Question 3 : Interrogate the Element `(20 points)` --------------------------
+
+**Q.** `(10 points)` Research and identify what are at least 10
+*features* and 10 *observations* regarding the sequence you are
+assigned.
+
+Ideally this section should capture 50+ one line observations, almost
+like a "scratch pad" to document your thinking. If you rule something
+out, keep it and mark the line with [X]
+
+For some features, can you compare/contextualize this to the set of all
+obelisks?
+
+List or write short sentences describing those features here. Examples
+are:
+
+```         
+# Example Answer
+- [X] Narnaviruses have a DNA genome
+- Narnaviruses have an RNA genome
+- Narnaviruses have a single-stranded genome
+- The typical Narnavirus genome length is between 2,200 - 3,200 nucleotides long
+- Narnaviruses typically encode for a single protein, RdRp
+- Narnavirus RdRp are typically 800-1000 amino acids long
+- ...
+```
+
+**A. Features of a rice-paddy contig**
+
+- SRR18804340_61017_circle_61017 has no wgs hits with PebbleScout
+
+- SRR18804340_61017_circle_61017 has no highly similar BLASTn nt hits,
+  except this one, overlapping the type II hammerhead ribozyme hit on
+  the plus strand at nt position 317-376
+
+![**Figure 2.** A short BLASTn match overlaps the predicted type II
+hammerhead ribozyme in the rice-paddy
+contig.](images/ricepaddy_BLASTn.png){width="500"}
+
+- SRR18804340_61017_circle_61017 is 567 nt long
+
+- SRR18804340_61017_circle_61017 has 60.32% GC content.
+
+```{r}
+seq <- "CATCAGCCCCGGAGTGCTCACCTCCGGGATACTCCGGTGGTGGGGTGGAAGATCGAGACCCTCTACCGCCCATCATCCTTCGAATTCGTTCAAAGTGGTCCATCTCCTTCAAGAAGGGGCCATCGGGTTCTCCGGGACGCGTGCGCAGATCGCCCGCGCCGGTGGTTACAGAGATCTCTCTCTGAGGTTTCTTAAACCCTACCGTCGATCGAGCATCTTGCCGGCGCTCCTCGGGGTTATCCCTGACAGCCACCACCTGGTTGGTATGGACCACTTGACCGAATTCGAGTGGATGATGGACAGAGAGGATCTCGTCCTCCACCCTCACCGTCGGGTCTTCCGGGGGTGGCTCCCCGGGACTGACGAGCAGCCAGGCTGCGAAACCCGACTCCGGCCGGACCCCACAGAGGCCCTGAACCGCCCCTGCCACTTCGCCCAACCTCCGATTCATTTTCCTCCTCAGGAGAATGATCTGGATGGTTTGGTGCGTAAGCTGGACAGAGAGCGATTCAGAGATCTCTTGTGGGATCAGGACCAGGAGACGGAGTTTCGGCTGCCGAGCTGCCT"
+100 * (nchar(seq) - nchar(gsub("[GC]", "", seq))) / nchar(seq)
+```
+
+- RNAfold predicted a minimum-free-energy secondary structure of −304.40
+  kcal/mol for the 567-nt contig `SRR18804340_61017_circle_61017`. The
+  predicted structure contained 217 base pairs, with 434 of 567
+  nucleotides (76.5%) participating in base pairing.
+
+![**Figure 3**. RNAfold-predicted secondary structure of the 567-nt
+rice-paddy contig SRR18804340_61017_circle_61017 [Lorenz et al.
+2011].](images/rice_paddy_rnafold.png){width="350"}
+
+- SRR18804340_61017_circle_61017 contains three predicted open reading
+  frames. ORF1 (forward frame +2) and ORF2 (reverse frame −3) lack
+  in-frame stop codons, yielding a potential "infinite" ORF of 189 amino
+  acids per lap. ORF3 (forward frame +3) terminates at an in-frame TGA
+  stop codon, spans 285 nt and encodes a predicted 94-amino-acid
+  product. To view all three ORFs, the contig must be rearranged using
+  NCBI ORFfinder, as shown below [NCBI n.d.]. Predicted structures of
+  all 3 ORFs, with multimer folding of possible "infinite" ORF1 and ORF2
+  form low-confidence bundles of alpha-helices, as shown in Bonus below
+  [Abramson et al. 2024]. I unfortunately did not bother to retrive
+  average pTM scores, because the predicted folds were just depressing.
+
+```         
+>ORF1_plus2
+ATGGACCACTTGACCGAATTCGAGTGGATGATGGACAGAGAGGATCTCGTCCTCCACCCT CACCGTCGGGTCTTCCGGGGGTGGCTCCCCGGGACTGACGAGCAGCCAGGCTGCGAAACC CGACTCCGGCCGGACCCCACAGAGGCCCTGAACCGCCCCTGCCACTTCGCCCAACCTCCG ATTCATTTTCCTCCTCAGGAGAATGATCTGGATGGTTTGGTGCGTAAGCTGGACAGAGAG CGATTCAGAGATCTCTTGTGGGATCAGGACCAGGAGACGGAGTTTCGGCTGCCGAGCTGC CTCATCAGCCCCGGAGTGCTCACCTCCGGGATACTCCGGTGGTGGGGTGGAAGATCGAGA CCCTCTACCGCCCATCATCCTTCGAATTCGTTCAAAGTGGTCCATCTCCTTCAAGAAGGG GCCATCGGGTTCTCCGGGACGCGTGCGCAGATCGCCCGCGCCGGTGGTTACAGAGATCTC TCTCTGAGGTTTCTTAAACCCTACCGTCGATCGAGCATCTTGCCGGCGCTCCTCGGGGTT ATCCCTGACAGCCACCACCTGGTTGGT
+
+>ORF3_minus3
+ATGAATCGGAGGTTGGGCGAAGTGGCAGGGGCGGTTCAGGGCCTCTGTGGGGTCCGGCCG
+GAGTCGGGTTTCGCAGCCTGGCTGCTCGTCAGTCCCGGGGAGCCACCCCCGGAAGACCCG
+ACGGTGAGGGTGGAGGACGAGATCCTCTCTGTCCATCATCCACTCGAATTCGGTCAAGTG
+GTCCATACCAACCAGGTGGTGGCTGTCAGGGATAACCCCGAGGAGCGCCGGCAAGATGCT
+CGATCGACGGTAGGGTTTAAGAAACCTCAGAGAGAGATCTCTGTAACCACCGGCGCGGGC
+GATCTGCGCACGCGTCCCGGAGAACCCGATGGCCCCTTCTTGAAGGAGATGGACCACTTT
+GAACGAATTCGAAGGATGATGGGCGGTAGAGGGTCTCGATCTTCCACCCCACCACCGGAG
+TATCCCGGAGGTGAGCACTCCGGGGCTGATGAGGCAGCTCGGCAGCCGAAACTCCGTCTC
+CTGGTCCTGATCCCACAAGAGATCTCTGAATCGCTCTCTGTCCAGCTTACGCACCAAACC
+ATCCAGATCATTCTCCTGAGGAGGAAA
+```
+
+```{r genome-map, fig.width=7.1, fig.height=7.5, dpi=300, fig.retina=1, out.width="100%", fig.align="center", echo=FALSE, message=FALSE}
+
+library(circlize)
+knitr::opts_chunk$set(echo=FALSE, dpi=300,
+                      fig.retina=1, out.width="100%", dev="png")
+ink <- "#24383B"
+ct <- read.table("data/rice_paddy_mfold.ct.txt", skip=1)
+mate <- ct[[5]]
+N <- nrow(ct)
+pnum <- read.table("data/pnum.ann.txt")[[2]]
+stopifnot(length(pnum) == N)
+
+layout(matrix(1:2,2),heights=c(8.5,1))
+par(mar=c(.4,.4,.4,.4),family="sans",col=ink)
+circos.clear()
+circos.par(start.degree=90,gap.degree=0,clock.wise=TRUE,
+           cell.padding=c(0,0,0,0),track.margin=c(.003,.003),points.overflow.warning=FALSE,
+           canvas.xlim=c(-1.20,1.20),canvas.ylim=c(-1.20,1.20))
+circos.initialize("RNA",xlim=c(.5,N+.5))
+ 
+arrow_part <- function(a,b,color,reverse=FALSE,head=TRUE) {
+  if (head) {
+    circos.arrow(a,b,y=.5,width=.77,arrow.head.length=7,
+                 arrow.head.width=.92,arrow.position=if(reverse) "start" else "end",
+                 border=NA,col=color)
+  } else circos.rect(a,.115,b,.885,col=color,border=NA)
+}
+track <- function(draw) circos.trackPlotRegion(ylim=c(0,1),
+                                               track.height=.092,bg.border=NA,panel.fun=function(x,y) draw())
+arc_label <- function(pos,label,col=ink,y=.5,size=.83) {
+  circos.text(pos,y,label,facing="bending.inside",niceFacing=TRUE,
+              adj=c(.5,.5),cex=size,col=col,font=2)
+}
+plus <- "#B34832"
+minus <- "#CE9120"
+orf3 <- "#426E72"
+track(function() {
+  arc_label(346,"Hammerhead II (+)",y=1.22,size=.84)
+  arc_label(5,"Hammerhead III candidate (-)",y=1.22,size=.84)
+  arrow_part(316.5,376.5,plus)
+  arrow_part(.5,37.5,minus,TRUE,FALSE)
+  arrow_part(541.5,N+.5,minus,TRUE)
+})
+track(function() {
+  arrow_part(476.5,N+.5,orf3,head=FALSE)
+  arrow_part(.5,182.5,orf3)
+  arc_label(84,"ORF3 (+3)","white")
+})
+ 
+track(function() {
+  arrow_part(.5,451.5,minus,TRUE,FALSE)
+  arrow_part(451.5,N+.5,minus,TRUE)
+  arc_label(498,"ORF2 (-3)","#302411")
+})
+ 
+track(function() {
+  arrow_part(265.5,N+.5,plus,head=FALSE)
+  arrow_part(.5,265.5,plus)
+  arc_label(214,"ORF1 (+2)","white")
+})
+circos.trackPlotRegion(ylim=c(0,1),track.height=.014,bg.border=NA,
+                       panel.fun=function(x,y) circos.lines(c(.5,N+.5),c(.5,.5),col=ink,lwd=.8))
+radius <- get.cell.meta.data("cell.bottom.radius")
+pair_starts <- which(mate>seq_along(mate))
+pair_score <- (pnum[pair_starts]+pnum[mate[pair_starts]])/2
+palette <- grDevices::colorRampPalette(c("#D82724","#FFAC27","#F2DC40",
+                                         "#68C657","#00B9C1"))(256)
+upper <- ceiling(max(pair_score)/5)*5
+for(k in seq_along(pair_starts)) {
+  i <- pair_starts[k]
+  circos.link("RNA",i,"RNA",mate[i],rou=radius,
+              col=palette[1+round(255*pair_score[k]/upper)],lwd=1.4)
+}
+for (pos in c(1,100,200,300,400,500)) {
+  a <- pi/2-2*pi*(pos-.5)/N
+  segments(cos(a),sin(a),1.025*cos(a),1.025*sin(a),col=ink)
+  r <- if (pos == 1) 1.13 else 1.084
+  text(r*cos(a),r*sin(a),pos,cex=.72)
+}
+circos.clear()
+plot.new()
+plot.window(c(0,1),c(0,1),xaxs="i",yaxs="i")
+text(.5,.83,"Mean p-num of paired bases",cex=.9,font=2)
+edges <- seq(.24,.76,length.out=257)
+rect(head(edges,-1),.40,tail(edges,-1),.61,col=palette,border=NA)
+text(c(.24,.50,.76),.19,c(0,upper/2,upper),cex=.8)
+layout(1)
+```
+
+**Figure 4.** mfold secondary structure and predicted features of the
+rice-paddy contig. Chord colour represents mean of nucleotide pair mfold
+p-num values, which count alternative pairing partners within the
+folding energy window [Zuker 2003].
+
+## Down the rabbit-hole: the search for zeta viruses
+
+Now, after interrogation of my little rice-paddy contig, I start getting
+a little distracted!
+
+**Recovery of paired ribozyme hits in viroid-like elements.**
+
+After identifying a type II hammerhead ribozyme on the plus strand of
+the rice-paddy contig, I wanted to see how well different Infernal
+covariance models could recognize ribozymes in published zeta viruses
+and other viroid-like elements (VLEs). I used DVR5 and Rfam model
+libraries to search both strands of bioRxiv-published zeta virus
+references, VLE sequences from Forgia et al., and Serratus Ribozyviria
+records, then evaluated recovery under a paired-strand ribozyme rule
+(see Methods) [Nawrocki and Eddy. 2013] [Forgia et al. 2023]
+[Ontiveros-Palacios et al. 2025] [Serale et al. 2026] [Edgar et al.
+2022]. The rule recovered a qualifying hit on each strand in 15 of 17
+(88.24%) bioRxiv-published zeta virus references and 330 of 358 (92.18%)
+Serratus Ribozyviria sequences. In sequences from Forgia et al.,
+reported ribozyme class and loci were annotated, so hits were required
+to agree with the published computational predictions for ribozyme
+class, strand, and location. The combined rule recovered 20 of 45
+(44.44%) hammerhead-hammerhead pairs and 546 of 571 (95.62%)
+hairpin-hammerhead pairs, for a total of 566 of 616 (91.88%) contigs.
+Across all three panels, DVR5 alone recovered 887 of 991 records. Rfam
+recovered 22 additional pairs from Forgia et al. and two additional Zeta
+pairs, bringing combined recovery to 911 of 991 records (91.9%), while
+making zero false positive calls on shuffled controls. It should be
+noted that adding Rfam only increased recovery across the three
+benchmark panels from 89.51% to 91.93% (\~2.42% increase). Additionally,
+in sequences from Forgia et al., hammerhead-hammerhead pairs represented
+only 7.3% of contigs but accounted for 25 of the 50 missed pairs (50%).
+
+**Identification of novel zeta virus-like RNAs in publicly available
+datasets**
+
+I applied this tuned paired-strand Infernal rule-set to 21,795 ROD
+contigs with length divisible by three, no megablast hits against NCBI
+core_nt, and at least one infinite ORF in each polarity. The screen
+flagged 555 hits (2.55%), representing 550 distinct sequences and an
+increase of 11 records over the previous rule. DVR5 alone flagged 265
+records, Rfam alone flagged three, and both libraries flagged 287. My
+rice-paddy contig (SRR18804340_61017_circle_61017) passed independently
+in both libraries.
+
+Across 656 putative zeta contigs, the median length was 450 nt and the
+median GC content was 54.7%. Hammerhead-hammerhead pairs dominated
+(650/656, 99.1%), though three contigs had delta ribozyme-like pairs,
+and three had no qualifying pair (derived from the Serratus record
+riboviria) [Edgar et al. 2022]. 631 came from libraries labeled
+metatranscriptomic. The largest groups were soil and related samples
+(277), wastewater, sludge, or bioreactors (77), wetlands or peat (69),
+sediment of unspecified water type (62), coastal or marine samples (53),
+and freshwater or groundwater (21). The USA and China together accounted
+for 315 BioSamples (66.6%). Another 21 came from transcriptomic
+libraries. Notably, these included two human-labelled biosamples: a
+pretreatment human melanoma biopsy (SRR12964732) [Markovits et al. 2023]
+and a human nasopharyngeal swab from a COVID-19 study (SRR21973864)
+[Devi et al. 2023]. The remaining four records had a library source of
+metagenomic but had sequencing strategy of RNA-Seq, and were thus
+retained for downstream analysis.
+
+```{r}
+
+library(ggplot2)
+library(patchwork)
+
+dat <- read.csv("data/putative_zeta_contig_metadata.csv")
+contigs <- subset(dat, record_role == "candidate")
+samples <- unique(contigs[c("sample_accession", "habitat_group", "collection_country")])
+
+pink <- "#F8766D"
+teal <- "#00BFC4"
+
+figure_theme <- theme_minimal() +
+  theme(
+    panel.grid.minor = element_blank(),
+    plot.title = element_text(face = "bold", size = 13),
+    plot.margin = margin(8, 12, 8, 8)
+  )
+
+ 
+histogram <- function(x, bin_width, fill, title, x_label, median_label) {
+  med <- median(x)
+  ggplot(data.frame(x), aes(x)) +
+    geom_histogram(binwidth = bin_width, boundary = 0, closed = "left",
+                   fill = fill, colour = "white", linewidth = 0.3) +
+    geom_vline(xintercept = med, linetype = "dashed") +
+    labs(title = title, subtitle = sprintf(median_label, med),
+         x = x_label, y = "Candidate contigs") +
+    figure_theme
+}
+
+p_length <- histogram(contigs$length_nt, 30, pink, "A   Contig length", "Length (nt)", "Median %.0f nt")
+p_gc <- histogram(contigs$gc_percent, 1, teal, "B   GC composition", "GC content (%)", "Median %.1f%% GC")
+
+ 
+pair_types <- c("hammerhead + hammerhead", "delta-like + delta-like", "No qualifying pair")
+pairs <- as.data.frame(table(factor(contigs$ribozyme_pair_type, levels = pair_types)))
+names(pairs) <- c("pair", "n")
+
+p_pairs <- ggplot(pairs, aes(1, n, fill = pair)) +
+  geom_col(width = 1) +
+  coord_polar("y") +
+  scale_fill_manual(
+    values = c(pink, teal, "grey75"),
+    labels = sprintf("%s  %d (%.2f%%)", tools::toTitleCase(as.character(pairs$pair)),
+                     pairs$n, 100 * pairs$n / nrow(contigs))
+  ) +
+  guides(fill = guide_legend(ncol = 1)) +
+  labs(title = "C   Ribozyme pairs", fill = NULL) +
+  theme_void() +
+  theme(plot.title = element_text(face = "bold", size = 13),
+        legend.position = "bottom", legend.text = element_text(size = 9))
+
+ 
+origin_plot <- function(counts, title, fill) {
+  d <- as.data.frame(counts)
+  names(d) <- c("group", "n")
+  d$group <- factor(d$group, levels = rev(names(counts)))
+  
+  ggplot(d, aes(n, group)) +
+    geom_col(fill = fill, width = 0.65) +
+    geom_text(aes(label = n), hjust = -0.2, size = 3.3) +
+    scale_x_continuous(expand = expansion(mult = c(0, 0.15))) +
+    scale_y_discrete(labels = scales::label_wrap(32)) +
+    labs(title = title, x = "Distinct BioSamples", y = NULL) +
+    figure_theme +
+    theme(panel.grid.major.y = element_blank())
+}
+
+habitat <- sort(table(samples$habitat_group), decreasing = TRUE)
+p_habitat <- origin_plot(habitat, "D   Sample habitat", pink)
+
+country <- trimws(samples$collection_country)
+reported <- !is.na(country) & nzchar(country)
+top_six <- names(head(sort(table(country[reported]), decreasing = TRUE), 6))
+
+country[!reported] <- "Unreported"
+country[reported & !(country %in% top_six)] <- "Other reported locations"
+locations <- table(factor(country, levels = c(top_six, "Other reported locations", "Unreported")))
+p_location <- origin_plot(locations, "Collection location", teal)
+
+```
+
+```{r zeta-final-panel, echo=FALSE, message=FALSE, warning=FALSE, fig.width=15, fig.height=9, dpi=300, out.width="100%", fig.align="center"}
+top_row <- wrap_plots(p_length, p_gc, p_pairs, nrow = 1)
+bottom_row <- wrap_plots(p_habitat, p_location, nrow = 1)
+
+panel <- wrap_plots(
+  wrap_elements(full = top_row),
+  wrap_elements(full = bottom_row),
+  ncol = 1, heights = c(1, 1.2)
+  )
+
+print(panel)
+```
+
+**Figure 5. Sequence characteristics and sample origins of 656 putative
+zeta contigs.** (A) Distribution of contig length (B) Distribution of GC
+content, with dashed lines marking the medians. (C) Proportion of
+contigs in each predicted ribozyme-pair category. (D) Habitat and
+collection location for the 473 distinct BioSamples, with each BioSample
+counted once per chart.
+
+## Methods
+
+Note: Because much of this analysis was done in my terminal (I was just
+playing around!), the methodology is a bit all of over the place. So, I
+decided to consolidate in a very brief Methods section (not inclusive of
+everything that I did, only the parts that I thought needed
+clarification) to help clarify what I did:
+
+**Context from Assignment 2.** I initially analyzed 1,000 contigs from
+the approximately 11-million-contig ROD catalogue generated by the
+Assiniboine pipeline [Babaian. 2026]. Of these, 636 (63.6%) had
+nucleotide lengths divisible by three. Repetitive regions in
+protein-coding mRNAs offer one explanation for this pattern because
+tandem repeats can introduce assembly errors [Tørresen et al. 2019]. If
+an assembler collapses an in-frame coding repeat into an apparent
+circle, each predicted circuit reads the same codons. A repeat lacking a
+stop codon can therefore also produce an apparent infinite ORF. This
+possibility motivated the search for an additional zetavirus feature,
+self-cleaving ribozymes on both polarities [Edgar et al. 2022] [Serale
+et al. 2026]. Also, zetaviruses are awesome!
+
+**megaBLAST.** I used ElasticBLAST 1.5.0 [Camacho et al. 2023] to search
+the 54,638 retained contigs against the 22 October 2026 snapshot of NCBI
+core_nt. I used discontiguous megablast with an E-value threshold of
+10⁻⁵, a maximum of 25 reference sequences per query, and one alignment
+per query–reference pair (-task dc-megablast -evalue 1e-5
+-max_target_seqs 25 -max_hsps 1). Of the 54,638 queries, 17,279 had at
+least one reported alignment. I carried the remaining 37,359 into the
+ribozyme screen.
+
+**Initial Infernal ribozyme screening.** I initially searched both
+strands of all 37,359 contigs with Infernal 1.1.5 cmsearch [Nawrocki and
+Eddy. 2013] against 37 ribozyme and catalytic-intron covariance models
+from Rfam 15.1. These models score both nucleotide sequence and
+conserved RNA secondary structure. I extended each contig across its
+predicted circular junction so that the search could detect motifs
+spanning the ends of the linear FASTA. I applied each family’s curated
+gathering threshold (--cut_ga), required covariance-model scoring
+(--nohmmonly), and search space 47.416758 Mb. The single 1-in-a-million
+type II hammerhead match in the rice-paddy contig refers to this initial
+screen.
+
+**Ecological metadata.** I queried MetaGraph with the full 567-nt index
+contig and compared the matching runs by BioSample, BioProject, growing
+season, plot, and sample description [Karasikov et al. 2025]. The
+associated publication describes how the researchers compared
+RNA-extraction methods for soil from a drained paddy field in Kampung
+Gajah, Perak, and used an optimized method to sequence 32 bulk-soil
+samples collected across three growing seasons [Sivaprakasam et al.
+2025].
+
+**Combined DVR5 and Rfam Infernal ribozyme screen.** I searched both
+strands of each contig with Infernal 1.1.5 cmsearch using two libraries
+of covariance models, DVR5 and Rfam [Nawrocki and Eddy. 2013]. DVR5
+contains six models (DVR4, hairpin-meta, hhrbz_dv4, twister-P1, VS, and
+S299), covering deltavirus, hairpin, hammerhead, twister, and Varkud
+satellite motifs [Forgia et al. 2023]. For Rfam, I used 22 self-cleaving
+ribozyme models from Rfam 15.1 [Ontiveros-Palacios et al. 2025]. I
+decided to use both libraries to account for sequence and structural
+variation in putative zeta virus ribozymes [Serale et al. 2026].
+
+For the initial screen, I used --max --cpu 0 --noali -E 10000 -Z
+47.416758 for both searches. I extended each sequence across its
+predicted circular junction, and mapped hits back to the original
+1-based coordinates. I then rescored the saved hits. A sequence passed
+if either library independently found a qualifying hit on each strand.
+For DVR5, I required E \< 0.25 for the better-scoring hit and E \< 0.48
+for the hit on the opposite strand. For Rfam, I required E \< 0.01 for
+the better-scoring hit and E \< 0.22 for the hit on the opposite strand.
+Either strand could supply the better-scoring hit, and two different
+models within the same library could supply the pair. With the
+better-hit cutoffs fixed, allowing the opposite-strand hit to have E \<
+0.5 recovered the same 911 records. I evaluated the rule on 616 records
+from Forgia et al. with published computational predictions (45
+hammerhead-hammerhead and 571 hairpin-hammerhead pairs), 17 known
+bioRxiv-published zeta references, and 358 Serratus Ribozyviria records
+[Forgia et al. 2023] [Serale et al. 2026] [Edgar et al. 2022]. For the
+records from Forgia et al., each hit had to match the published ribozyme
+class and strand, with overlap covering at least half of both the
+predicted hit and the published interval. The other two panels lacked
+ribozyme class and locus records, so I simply required a qualifying hit
+on each strand at any position. I used 1,091 DVR5 shuffles (one per
+benchmark record, seed 351210) and 638 separate Rfam shuffles (616
+shuffles from sequences from Forgia et al. , seed 351209, and 22 total
+bioRxiv-published zeta virus and Assiniboine-derived zeta virus sequence
+shuffles, seed 441). It should be noted the difference in controls used
+between Rfam and DVR5 tuning, which is due to time constraints of this
+project.
+
+**Q.** `(10 points)` Create a figure(s) visualizing your element
+"genome" (see papers for examples/inspiration). The figure should
+capture the *key genomic* *features* of your element which includes (but
+is not limited to): - Open reading frames, and note if they are not CDS
+complete - Annotation of every ORF - A scale legend in nucleotides and
+amino acids for ORFs
+
+In addition consider virus-family specific features, such as - RNA
+secondary structures - Conserved sequence motifs - Frameshifting sites -
+Evidence of poly-A or splicing - Additional known (or unknown) protein
+domains
+
+In addition consider additional measurements, such as - TPM / RPKM for
+the virus within your dataset - Additional viral segments/viral
+contigs - Coverage profile of reads mapped to your contig - Single
+Nucleotide Variants present in the mapping data
+
+- `(4 points)` Figure (technical)
+- `(3 points)` Figure (aesthetic)
+- `(3 points)` Figure legend
+
+# Example Answer: See "A Parasite Odyssey" Figure 1 and Figure 6
+
+**Q.** - `(bonus 2 points)` - Run any open reading frames or RNA through
+[AlphaFold3](https://alphafoldserver.com/) - Add a figure of any
+protein(s) or RNA highlighting conserved structural domains
+
+**A.** TODO
+
+```{r five-panel, echo=FALSE, results='asis'}
+files <- c("images/SRR18804340_61017_infORF1_monomer.png", "images/SRR18804340_61017_infORF1_tetramer.png", "images/SRR18804340_61017_infORF2_monomer.png",
+           "images/SRR18804340_61017_infORF2_tetramer.png", "images/SRR18804340_61017_ORF3.png")
+
+images <- sprintf(
+  '<img src="%s" alt="Panel %s" style="width:100%%; height:100%%; object-fit:contain;">',
+  files, LETTERS[1:5]
+)
+
+labels <- c("A", "B", "C", "D", "E")
+
+boxes <- sprintf(
+  paste0(
+    '<div style="width:48%%; display:flex; align-items:flex-start; gap:8px;">',
+    '<strong>%s</strong>',
+    '<div style="flex:1; min-width:0; aspect-ratio:4/3;">%s</div>',
+    '</div>'
+  ),
+  labels, images
+)
+
+cat('<figure>\n',
+    '<div style="display:flex; flex-wrap:wrap; justify-content:center; gap:12px;">\n',
+    paste(boxes, collapse = "\n"),
+    '\n</div>\n',
+    '<figcaption>Figure 5. AlphaFold 3 predictions of putative proteins encoded by three open reading frames in the rice-paddy contig SRR18804340_61017_circle_61017 [Abramson et al. 2024]. (A) ORF 1 monomer. (B) ORF 1 tetramer. (C) ORF 2 monomer. (D) ORF 2 tetramer. (E) ORF 3 putative protein.</figcaption>\n',
+    '</figure>\n', sep = "")
+```
+
+## Question 4 : `(20 bonus points)` ----------------------------------------
+
+**Q.** `(bonus up to 20 points)` Do something cool.
+
+**A.** I don't know if this counts but I made an extended (from the
+earlier version I made in Assignment 2) Manim animation of the
+Assiniboine ROD pipeline! It is included in my video :)\
+\
+**ALSO:** I'm not sure if this is allowed, but I am a HUGE fan of
+science YouTube (and YouTube in general!), so I decided to take this
+opportunity to make a long-form science-communication style YouTube
+video about this! I know that this is quite a bit longer than the 5
+minute constraint that was put on the video-presentation part of this
+project, but I hope an exception can be made because I really had so
+much fun putting this together!
+
+- In case you don't believe me here is a pick of me in my HUGE if True
+  hat by Cleo Abrams (one of my favorite YouTubers!)
+
+![**Figure (?).** My HUGE if True Cleo Abrams
+merch!](images/HUGE.jpg){width="465"}
+
+**Q.** `(bonus 5 points)` Generate a multiple sequence alignment of your
+sequence, either nt or amino acid in relation to all other Logan Circle
+sequences.
+
+Generate a phylogenetic tree (e.g. IQTree) of the multiple sequence
+alignment above, visualize it (e.g. Dendroscope) and include a figure
+with legend. Describe what you see.
+
+# Example Answer: See "A Parasite Odyssey" Figure 4
+
+**A.** I did create an MSA on my largest cluster of contigs (if you can
+call it that), but it looks really bad so I won't include it here! Too
+last minute :(
+
+## Question 5 : Discussion `(10 points)` --------------------------------------
+
+Highlight for your reader what you have learned from this element, or
+what novel biological insights does characterizing this genome offers to
+the reader. What facts did you find the most fascinating about your
+element, and did your element share traits found with previously
+characterized versions of it? Even more interesting is if it *doesn't*
+have a trait known to that element. It's always fun to push against the
+textbook definitions.
+
+**A.** The identification of 555 putative zetavirus-like contigs
+following the characterization of a single rice-paddy RNA supports the
+potential of exploiting conserved genome architecture, rather than
+conventional sequence homology alone, to uncover divergent RNA elements.
+Particularly intriguing was the identification of candidates in a human
+melanoma biopsy (SRR12964732) and a nasopharyngeal swab (SRR21973864),
+raising the question of whether zetavirus-like elements inhabit human
+disease-associated microbial communities or human cells themselves.
+Future investigations should prioritize these two candidates through
+searches across additional human-associated transcriptomes and more
+rigorous analysis of ribozyme activity and circularity, in the hopes of
+better understanding zeta viruses and their functional significance.
+
+## Question 6 : References `(5 points)` ---------------------------------------
+
+Add at least **10 relevant references** throughout your report. Be sure
+to reference both software papers, biology papers, and the paper from
+which the data was generated (if available).
+
+[Abramson et al. 2024] Abramson J et al. 2024. Accurate structure
+prediction of biomolecular interactions with AlphaFold 3. *Nature* 630,
+493–500.
+[doi:10.1038/s41586-024-07487-w](https://doi.org/10.1038/s41586-024-07487-w)
+
+[Babaian 2026] Babaian A. 2026. Assiniboine pipeline and ROD catalogue,
+version 1.1. [GitHub
+repository](https://github.com/ababaian/assiniboine)
+
+[Camacho et al. 2023] Camacho C et al. 2023. ElasticBLAST: accelerating
+sequence search via cloud computing. *BMC Bioinformatics* 24, 117.
+[doi:10.1186/s12859-023-05245-9](https://doi.org/10.1186/s12859-023-05245-9)
+[pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/36967390/?utm_source=chatgpt.com)
+
+[Devi et al. 2023] Devi P et al. 2023. Transcriptionally active
+nasopharyngeal commensals and opportunistic microbial dynamics define
+mild symptoms in the COVID 19 vaccination breakthroughs. *PLOS
+Pathogens* 19(2), e1011160.
+[doi:10.1371/journal.ppat.1011160](https://doi.org/10.1371/journal.ppat.1011160)
+[journals.plos.org](https://journals.plos.org/plospathogens/article?id=10.1371%2Fjournal.ppat.1011160&utm_source=chatgpt.com)
+
+[Edgar et al. 2022] Edgar RC et al. 2022. Petabase-scale sequence
+alignment catalyses viral discovery. *Nature* 602, 142–147.
+[doi:10.1038/s41586-021-04332-2](https://doi.org/10.1038/s41586-021-04332-2)
+[nature.com](https://www.nature.com/articles/s41586-021-04332-2?utm_source=chatgpt.com)
+
+[Forgia et al. 2023] Forgia M et al. 2023. Hybrids of RNA viruses and
+viroid-like elements replicate in fungi. *Nature Communications* 14,
+2591.
+[doi:10.1038/s41467-023-38301-2](https://doi.org/10.1038/s41467-023-38301-2)
+[pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/37147358/?utm_source=chatgpt.com)
+
+[Karasikov et al. 2025] Karasikov M et al. 2025. Efficient and accurate
+search in petabase-scale sequence repositories. *Nature* 647, 1036–1044.
+[doi:10.1038/s41586-025-09603-w](https://doi.org/10.1038/s41586-025-09603-w)
+[pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/41062695/?utm_source=chatgpt.com)
+
+[Lorenz et al. 2011] Lorenz R et al. 2011. ViennaRNA Package 2.0.
+*Algorithms for Molecular Biology* 6, 26.
+[doi:10.1186/1748-7188-6-26](https://doi.org/10.1186/1748-7188-6-26)
+
+[Markovits et al. 2023] Markovits E et al. 2023. MYC induces
+immunotherapy and IFNγ resistance through downregulation of JAK2.
+*Cancer Immunology Research* 11(7), 909–924.
+[doi:10.1158/2326-6066.CIR-22-0184](https://doi.org/10.1158/2326-6066.CIR-22-0184)
+
+[Nawrocki and Eddy 2013] Nawrocki EP, Eddy SR. 2013. Infernal 1.1:
+100-fold faster RNA homology searches. *Bioinformatics* 29(22),
+2933–2935.
+[doi:10.1093/bioinformatics/btt509](https://doi.org/10.1093/bioinformatics/btt509)
+
+[NCBI n.d.] National Center for Biotechnology Information (NCBI). n.d.
+ORFfinder (Open Reading Frame Finder). [NCBI
+ORFfinder](https://www.ncbi.nlm.nih.gov/orffinder/?utm_source=chatgpt.com)
+[NCBI](https://www.ncbi.nlm.nih.gov/orffinder?utm_source=chatgpt.com)
+
+[Ontiveros-Palacios et al. 2025] Ontiveros-Palacios N et al. 2025. Rfam
+15: RNA families database in 2025. *Nucleic Acids Research* 53(D1),
+D258–D267.
+[doi:10.1093/nar/gkae1023](https://doi.org/10.1093/nar/gkae1023)
+[pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/39526405/?utm_source=chatgpt.com)
+
+[Pagès et al. n.d.] Pagès H et al. n.d. Biostrings: efficient
+manipulation of biological strings. Bioconductor R package.
+[doi:10.18129/B9.bioc.Biostrings](https://doi.org/10.18129/B9.bioc.Biostrings)
+[Biostrings](https://bioconductor.org/packages/release/bioc/html/Biostrings.html?utm_source=chatgpt.com)
+
+[Serale et al. 2026] Serale N et al. 2026. Experimental characterization
+of zeta viruses and discovery of betaviroid-like RNAs expand the
+diversity of coding circular RNA replicons. *bioRxiv* preprint,
+version 1.
+[doi:10.64898/2026.09.16.752053](https://doi.org/10.64898/2026.09.16.752053)
+[biorxiv.org](https://www.biorxiv.org/content/10.64898/2026.09.16.752053v1.full.pdf?utm_source=chatgpt.com#page=1)
+
+[Sivaprakasam et al. 2025] Sivaprakasam S et al. 2025. Optimising RNA
+extraction for paddy bulk soil samples for metatranscriptome sequencing.
+*BMC Research Notes* 18, 274.
+[doi:10.1186/s13104-025-07342-9](https://doi.org/10.1186/s13104-025-07342-9)
+[pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/40618172/?utm_source=chatgpt.com)
+
+[Tørresen et al. 2019] Tørresen OK et al. 2019. Tandem repeats lead to
+sequence assembly errors and impose multi-level challenges for genome
+and protein databases. *Nucleic Acids Research* 47(21), 10994–11006.
+[doi:10.1093/nar/gkz841](https://doi.org/10.1093/nar/gkz841)
+[pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/31584084/?utm_source=chatgpt.com)
+
+[Zuker 2003] Zuker M. 2003. Mfold web server for nucleic acid folding
+and hybridization prediction. *Nucleic Acids Research* 31(13),
+3406–3415. [doi:10.1093/nar/gkg595](https://doi.org/10.1093/nar/gkg595)
+
+## Question 7 : `(5 bonus points max)` -----------------------------------------
+
+```         
+Twitter-like platforms are powerful means to communicate key messages of a 
+scientific work. Compose a Tweet-torial of 1-3 tweets (280 character limit + 
+option for image) to highlight the story of your scientific report.
+
+Example: https://x.com/RayanChikhi/status/1963157152958210378
+Example: https://x.com/CalebLareau/status/2119893095672140067
+```
+
+**A.**
+
+1/3 One in a million, literally. Screening 1 million RNA contigs led me
+to a tiny, 567-nt putative zetavirus from Malaysian rice paddies, with
+ribozymes on both strands and ORFs with the potential for infinite
+translation. But can I find more??? Stay tuned...
+
+2/3 Using genome architecture and RNA covariance models, I recovered
+91.9% of benchmark ribozyme pairs and identified 555 putative
+zetavirus-like contigs. From soil to wastewater, these enigmatic RNAs
+appear across remarkably diverse environments. But wait till you hear
+what ELSE I found...
+
+3/3 The biggest surprise? Two candidates came from human-derived
+samples: a melanoma biopsy and a nasopharyngeal swab. Their hosts remain
+unknown. Could human disease-associated microbiomes be home to novel
+zeta virus-like RNAs? And the mystery continues. Dun dun dun......
+
+## Question 8 : `(30 points)` --------------------------------------------------
+
+The rate of scientific progress is accelerating. We are saturated in
+research results, making it difficult to resolve your work from everyone
+else. In this landscape, your science communication must evolve to stand
+out.
+
+AI components are allowed with citation, but the video must be
+human-presented.
+
+**Q.** - `(30 points + 10 Bonus for creative use of the medium)` Create
+a video (upto 5 minutes) to tell the story of your virus in the most
+compelling way possible.
+
+As I mentioned above, I decided to make a long-form science
+communication YouTube video for this portion of the project!! I hope you
+enjoy :D
+
+Also, because Dr. Babaian said that there were storage constraints on
+video files, here is the Unlisted YouTube Link:
+<https://youtu.be/I357Fxpea44>
+
+-- OR --
+
+**Q.** - `(30 points)` Congratulations, your scientific abstract has
+been selected for a short 'Oral Presentation' for the
+`4th RNA VIRUSxDISCVRY Symposium`! Please prepare a **5 minute
+scientific talk** for the symposium. For your convenience we have
+provided a *suggested* outline for the presentations.
+
+You probably will not have the time to present *all* of your findings,
+you can and should prioritize the most compelling
+
+- `(1 points)`: Title Slide Don't under-estimate the importance of a
+  good first impression. Include a professional title slide which
+  includes
+
+  - Your name (prominently)
+  - The date
+  - Venue you are presenting
+  - A research title. Make it engaging, or your main scientific
+    conclusion
+  - A visually compelling image related to your work
+
+- `(4 points)` : Background (\~2 slides) The primary purpose of
+  scientific talks is to educate. You have been learning and exploring
+  the subject matter, and along the way you have uncovered a new
+  perspective on your subject. What background information did you find
+  the most fascinating? Share that! Others will be fascinated too.
+
+  (1) Introduce the host/environment in which your virus was found in,
+      and describe the societal relevance of this system. Why was it
+      being studied? What are the big questions in the field?
+
+  (2) Introduce the kind of virus which you will be describing, what are
+      the expected properties of these viruses, and which species of
+      this type are the most prominent / well known?
+
+- `(3 point)` : Hypothesis / Research Question Using the information in
+  the background, what do you expect to find? If you write a hypothesis
+  it must be falsifiable (measurable).
+
+  A great hypothesis is something which is a clear logical extension of
+  the background information.
+
+- `(5 points)`: Methods (\~2 slides) Describe what you did to address
+  the Research Question in the appropriate amount of detail. For a talk
+  you do not have to provide every detail of your method, but you must
+  provide the logical formulation of what you did. Parameters / method
+  details can be written on the slide as part of the visuals while your
+  oral discussion focuses on the concepts and rationale for this
+  approach.
+
+- `(5 points)`: Results (\~2 slides)
+
+  (1) See: Question 2 -- Digital Ecology
+
+  (2) See: Question 3/4 -- Interrogating your Element
+
+- `(5 points)` : Discussion (1 slide) See: Question 5
+
+- `(2 points)` : Conclusion (1 slide) What are the 2-3 most important
+  conclusions which you can drive home. Bring home the key take-aways
+  here.
+
+- `(5 points)` : Effective use of slide visuals (clarity, colors,
+  emphasis), logical organization of ideas, and clarity of the
+  narrative.
+
+**How to prepare a scientific talk** - [NSF Guide for Scientific
+Talks](https://www.cgd.ucar.edu/research/scientific-talk) - [How to tell
+a compelling story in scientific
+presentations](https://www.nature.com/articles/d41586-021-03603-2) -
+[Effective slide
+design](https://pedsresearch.org/uploads/blog/doc/Designing_Effective_Scientific_Presentations_from_SfN.pdf)

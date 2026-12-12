@@ -1,0 +1,26 @@
+{
+  "source_count": 37359,
+  "selected_count": 21795,
+  "excluded_count": 15564,
+  "unique_sequence_count": 21536,
+  "total_nt": 6411381,
+  "unique_total_nt": 6340665,
+  "length_min": 201,
+  "length_median": 264,
+  "length_max": 3351,
+  "source_sha256": "e2caba1bbbb142ad53bab743a2dd38a96b2e52734569267381f1fa02845c2cb1",
+  "source_ids_sha256": "42c4fae4480754a1b7442dc88eb55749227cf1284f24902643e53c230adb4b9d",
+  "source_manifest_sha256": "33b6216ab002882bb0923695e23c9117cd3e403a4bb450a102805bdcbdc813a8",
+  "definition": "At least one circular stop-free frame on EACH strand; frames need not share offsets; standard genetic code TAA/TAG/TGA; no start codon required; length divisible by 3.",
+  "original_topology": "circular",
+  "original_topology_source": "Angel confirmed all contigs circular on 2026-12-04",
+  "BLAST_scope": "No reported dc-megablast/core_nt hit at E<=1e-5 in the recorded 2026-12-03 run; not a new BLASTn search and not proof of novelty.",
+  "outputs": {
+    "both_strands_contigs.fa.gz": "adab27043d79d1b37e0cf86c8722e64288cd852f78a18bd315d2e1fce8ee06dd",
+    "filter_audit.tsv": "26cb8746b1d69a7c39c1433d9968e99c83cbc38b9e9a961d4168ba33b538c820",
+    "representative_map.tsv": "02c6b952f9c6d30bdfa277a065651b9ed099e42845442668ecf3251c121a7b40",
+    "selected_contigs.tsv": "f76f48b8595d4746ad61c455c9aa39a7b27a3c050a2dbaf41854eabb581a7180",
+    "selected_ids.txt": "08559b51ddf0f6686fd30ba727dd8d4bb74f759738c320b20597e936d8b687ea",
+    "unique_sequences.fa.gz": "ed307aba5d138c7188bb2977632a21847551d1a3db83825f48c3c64e53e771be"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "smoke_test": false,
+  "timing_test": false,
+  "cmsearch_version": "# INFERNAL 1.1.5 (Sep 2023)",
+  "cmsearch_sha256": "8cc3a5719093ca8cc97a5f359a184c288fbdee3f01d0f383dcf17abf48081a99",
+  "cmsearch_options": [
+    "--max",
+    "--cpu",
+    "0",
+    "--noali",
+    "-E",
+    "10000",
+    "-Z",
+    "47.416758"
+  ],
+  "workers": 64,
+  "shuffle_seed": 351210,
+  "cpu_seconds_by_model": {
+    "S299": 179734.33999999994,
+    "VS": 24411.540000000008,
+    "hairpin-meta": 16509.949999999997,
+    "DVR4": 5843.68,
+    "hhrbz_dv4": 7981.290000000002,
+    "twister-P1": 3857.2
+  },
+  "cutoffs": {
+    "evalue_exclusive": "0.001"
+  },
+  "model_classes": {
+    "DVR4": "delta-like",
+    "hairpin-meta": "hairpin",
+    "hhrbz_dv4": "hammerhead",
+    "twister-P1": "twister",
+    "VS": "Varkud Satellite",
+    "S299": "unassigned"
+  },
+  "input_sha256": {
+    "proposed_zeta.fa": "c1800f39c61bd540cf21e485e41198d2f7f8034a1c6e1a8f92a572c1c655438f",
+    "forgia_positive.fa": "80a02043dd80aacae8497e826491a80dd763f117cb3dd77e33d56f7361b114ce",
+    "forgia_expected_sites.tsv": "86fdb014aaa64674d5b1d733b2b8372deff38bbfae63330e9221ec58afa4c215",
+    "ribozyviria.fa": "292a0eed8ae554a6901118dc58203abcda44284f43186ee63ec1d996ae1e52b2",
+    "dvr5.cm": "202a1baed4148f9ccbea998f453f2a38f1c921ff3acfb87867c49875062c90e3",
+    "known_zeta": "8a3565d4bf2b199460c1e914b26759fd68ec4a3d4d257c472b707990c18f45b9"
+  },
+  "output_sha256": {
+    "hits.tsv.gz": "bb0dd20a079101e9cb9fbdc249f973f45a9c79f16378714962ddd0375f08d64e",
+    "negative_controls.fa": "23b0154f9920c6da0316ac031b36b490a41c438efac0e79ebdb396dd332f1bf5",
+    "known_used.fa": "8a3565d4bf2b199460c1e914b26759fd68ec4a3d4d257c472b707990c18f45b9",
+    "calls.tsv": "dda00f0b6ab8a859708b964d286b373118521870eac3a4a1c9b633106b5fb4f8"
+  },
+  "groups": {
+    "proposed_zeta": {
+      "records": 1,
+      "any_hit": 1,
+      "paired_any_model": 1,
+      "paired_same_model": 1
+    },
+    "known_zeta": {
+      "records": 17,
+      "any_hit": 8,
+      "paired_any_model": 3,
+      "paired_same_model": 2
+    },
+    "archive_positive": {
+      "records": 616,
+      "any_hit": 567,
+      "paired_any_model": 340,
+      "paired_same_model": 0,
+      "expected_sites": 907,
+      "expected_pairs": 340,
+      "hammerhead_pair_records": 45,
+      "hammerhead_pair_expected_pairs": 0,
+      "hairpin_hammerhead_records": 571,
+      "hairpin_hammerhead_expected_pairs": 340
+    },
+    "serratus_ribozyviria": {
+      "records": 358,
+      "any_hit": 349,
+      "paired_any_model": 313,
+      "paired_same_model": 312
+    },
+    "proposed_zeta_shuffle": {
+      "records": 100,
+      "any_hit": 0,
+      "paired_any_model": 0,
+      "paired_same_model": 0
+    },
+    "known_zeta_shuffle": {
+      "records": 17,
+      "any_hit": 0,
+      "paired_any_model": 0,
+      "paired_same_model": 0
+    },
+    "archive_positive_shuffle": {
+      "records": 616,
+      "any_hit": 0,
+      "paired_any_model": 0,
+      "paired_same_model": 0
+    },
+    "serratus_ribozyviria_shuffle": {
+      "records": 358,
+      "any_hit": 0,
+      "paired_any_model": 0,
+      "paired_same_model": 0
+    }
+  }
+}

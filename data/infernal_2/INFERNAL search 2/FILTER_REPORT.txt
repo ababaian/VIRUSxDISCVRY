@@ -1,0 +1,21 @@
+STEP 1 FILTER REPORT
+
+Original no-reported-hit contigs: 37,359
+Length divisible by 3 and at least one stop-free frame on either strand: 37,359
+Length divisible by 3 and at least one stop-free frame on BOTH strands: 21,795
+Excluded for having an infinite ORF on just one strand: 15,564
+Retained: 58.34%
+Total selected nucleotides: 6,411,381
+Distinct identical-orientation sequences: 21,536
+Lengths: 201..3351 nt; median 264 nt
+
+SRR18804340_61017_circle_61017: retained, 567 nt, plus frame 2, reverse-complement frame 3.
+
+Original broad screen's 49 GA loci/33 positive contigs: 3 loci on 2 contigs are in this selected input set.
+These are OLD search results intersected with the new IDs, not results of the new sensitive search.
+
+All original input sequences are A/C/G/T and satisfy the original div3/either-strand test.
+Infinite ORF means circular stop-free frame under the standard genetic code, without a start-codon requirement.
+See input/filter_audit.tsv for every decision, input/selected_contigs.tsv for passing frames,
+and README.txt for definitions, prior BLAST scope and limitations.
+No new BLAST search, full INFERNAL search or cloud job was run to produce this filter report.
