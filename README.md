@@ -98,6 +98,13 @@ Index of the software tutorials, web tools and analysis.
 - **<99%>** Exceptional Project
 - \<VID\> Video Link
   
+### 2026 Virus Index
+
+An index of the Virus Discovery Reports.
+
+`Kolmioviridae`
+- [Triangulum minimum](virus/Triangulum_minimum.md) (Ribozyvirus)
+
 ### 2025 Virus Index
 
 An index of the Virus Discovery Reports.
