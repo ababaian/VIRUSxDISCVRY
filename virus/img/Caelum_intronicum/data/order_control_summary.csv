@@ -1,0 +1,4 @@
+"k","query_positions","observed_matches","observed_percent","shuffle_min","shuffle_median","shuffle_max","shuffles_at_least_observed","n_shuffles"
+8,977,962,98.5,15,34,67,0,1000
+12,973,950,97.6,0,0,5,0,1000
+21,964,923,95.7,0,0,0,0,1000

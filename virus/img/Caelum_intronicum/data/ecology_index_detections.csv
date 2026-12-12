@@ -1,0 +1,8 @@
+"run_accession","sample_accession","library_name","instrument_model","library_strategy","treatment","detected"
+"SRR13434004","SAMN17311429","HS01","Illumina NovaSeq 6000","ncRNA-Seq","Heat-stressed",TRUE
+"SRR13434003","SAMN17311430","HS02","Illumina NovaSeq 6000","ncRNA-Seq","Heat-stressed",TRUE
+"SRR13434002","SAMN17311431","HS03","Illumina NovaSeq 6000","ncRNA-Seq","Heat-stressed",TRUE
+"SRR13434008","SAMN17311425","NHS01","Illumina NovaSeq 6000","ncRNA-Seq","Non-heat-stressed",TRUE
+"SRR13434007","SAMN17311426","NHS02","Illumina NovaSeq 6000","ncRNA-Seq","Non-heat-stressed",TRUE
+"SRR13434006","SAMN17311427","NHS03","Illumina NovaSeq 6000","ncRNA-Seq","Non-heat-stressed",TRUE
+"SRR13434005","SAMN17311428","NHS04","Illumina NovaSeq 6000","ncRNA-Seq","Non-heat-stressed",TRUE
