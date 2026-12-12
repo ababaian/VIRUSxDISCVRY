@@ -288,7 +288,7 @@ model (MdP_261106_small.cm) database provided by Marcos De La Peña. The predict
 ribozymes were then folded again using RNAfold (into the dot-bracket structure), which
 was then uploaded to the web application RNAcanvas https://rna2drawer.app/ for the
 initial visual manipulation with the structure. The structure was then downloaded into
-.svg format and manually folded in InkScape, using Mikayka et al. (preprint, 2026) and
+.svg format and manually folded in InkScape, using Miyata et al. (2026) and
 De La Peña et al. (2021) as reference for the conserved motifs that are present in all
 HHR type III ribozymes in delta-like viruses in metazoans. It took me half a day just
 to learn how to fold these and another half a day making this figure. I would do the
@@ -317,7 +317,7 @@ Deltavirus, this domain contains two arginine-rich domains (ARM1 and ARM2, accor
 but this pattern is not consistent in every single delta-like virus. For example, in my contigs
 from *Hydra profunda*, there are no arginines in these domains. However, these domains are still well-conserved
 among all delta-like viruses, which is why I show them here as Motif D and Motif H. In their study
-[Yand et al. (2025)], they showed that the Helix-loop-helix domain serves as the principal RNA-binding
+[Yang et al. (2025)], they showed that the Helix-loop-helix domain serves as the principal RNA-binding
 region within the delta antigen. In conclusion, all three domains, which represent the majority of the
 sequence of the protein participate in the formation of the deltaviruse's ribonucleoprotein, which is
 why there are so many conserved regions within the genome. Conserved motifs in the sequence are 
@@ -393,19 +393,11 @@ Motif G: Glu123–Tyr128, Motif H: Asp142–Val148), and the conserved C-termina
 
 ## References
 
-Bonino, F., Heermann, K. H., Rizzetto, M., & Gerlich, W. H. (1986). Hepatitis delta virus: protein composition of delta antigen and its hepatitis B virus-derived envelope. Journal of Virology, 58(3), 945–950. https://doi.org/10.1128/jvi.58.3.945-950.1986
-
 Camacho, C., Coulouris, G., Avagyan, V., Ma, N., Papadopoulos, J., Bealer, K., & Madden, T. L. (2009). BLAST+: architecture and applications. BMC Bioinformatics, 10, 421. https://doi.org/10.1186/1471-2105-10-421
 
 De La Peña, M., Ceprián, R., Casey, J. L., & Cervera, A. (2021). Hepatitis delta virus-like circular RNAs from diverse metazoans encode conserved hammerhead ribozymes. Virus Evolution, 7(1), veab016. https://doi.org/10.1093/ve/veab016
 
-Divilov, K. (2024). Whole-genome assembly of a novel invertebrate herpesvirus from the gastropod Babylonia areolata. Microbial Genomics, 10(4), 001237. https://doi.org/10.1099/mgen.0.001237
-
 Edgar, R. C. (2004). MUSCLE: a multiple sequence alignment method with reduced time and space complexity. BMC Bioinformatics, 5(1), 113. https://doi.org/10.1186/1471-2105-5-113
-
-Griffin, B. L., Chasovskikh, S., Dritschilo, A., & Casey, J. L. (2014). Hepatitis delta antigen requires a flexible quasi-double-stranded RNA structure to bind and condense hepatitis delta virus RNA in a ribonucleoprotein complex. Journal of Virology, 88(13), 7402–7411. https://doi.org/10.1128/JVI.00443-14
-
-Harvey, E., Mifsud, J. C. O., Holmes, E. C., & Mahar, J. E. (2023). Divergent hepaciviruses, delta-like viruses, and a chu-like virus in Australian marsupial carnivores (dasyurids). Virus Evolution, 9(2), vead061. https://doi.org/10.1093/ve/vead061
 
 Itskanov, S., Ary, B., Mehra, U., Lew, I., Novikov, N., Schmitz, U., Holdorf, M. M., Beran, R. K., & Lansdon, E. B. (2026). Structural characterization of the HDV virion and its ribonucleoprotein. Proceedings of the National Academy of Sciences, 123(4), e2519809123. https://doi.org/10.1073/pnas.2519809123
 
@@ -428,10 +420,6 @@ inference and model choice across a large model space. Systematic Biology, 61(3)
 542. https://doi.org/10.1093/sysbio/sys029 
 
 Sun, Y., Wang, M., Zhong, Z., Chen, H., Wang, H., Zhou, L., Cao, L., Fu, L., Zhang, H., Lian, C., Sun, S., & Li, C. (2022). Adaption to hydrogen sulfide-rich environments: Strategies for active detoxification in deep-sea symbiotic mussels, Gigantidas platifrons. Science of The Total Environment, 804, 150054. https://doi.org/10.1016/j.scitotenv.2021.150054
-
-Sun, Y., Wang, M., Chen, H., Wang, H., Zhong, Z., Zhou, L., Fu, L., Li, C., & Sun, S. (2023). Insights into symbiotic interactions from metatranscriptome analysis of deep-sea mussel Gigantidas platifrons under long-term laboratory maintenance. Molecular Ecology, 32(2), 444–459. https://doi.org/10.1111/mec.16765
-
-Szirovicza, L., Hetzel, U., Strandin, T., Kipar, A., & Hepojoki, J. (2026). Snake kolmiovirus encodes a single form of delta antigen and shows no evidence of translation from ORF2. Journal of General Virology, 107(10), 002327. https://doi.org/10.1099/jgv.0.002327
 
 Tame, A., Maruyama, T., Ikuta, T., Chikaraishi, Y., Ogawa, N. O., Tsuchiya, M., Takishita, K., Tsuda, M., Hirai, M., Takaki, Y., Ohkouchi, N., Fujikura, K., & Yoshida, T. (2023). mTORC1 regulates phagosome digestion of symbiotic bacteria for intracellular nutritional symbiosis in a deep-sea mussel. Science Advances, 9(34), eadg8364. https://doi.org/10.1126/sciadv.adg8364
 
