@@ -1,8 +1,6 @@
 Scaling New Heights: Discovery of a Putative E6 Gene in Chinese Pangolin Associated Papillomavirus
 
-
-[Video thumbnail](img/Lacerta Manis/thumbnail.png) 
-
+![Video thumbnail](../img/Lacerta_Manis/thumbnail.png)
 
 ### Video Description
 {Suggestion for image description (max 5000 characters)}
@@ -10,9 +8,7 @@ Papillomaviruses are double stranded DNA viruses that are usually studied to inf
 L1 and L2 genes that form the capsid, and notably accessory genes, E5, E6, and E7, which can be oncogenic in high risk strains of Papillomavirus.
 Here, we discuss a case of a novel Papillomavirus suspected to infect the Chinese Pangolin, a critically endangered species as of 2026.
 
-presented by: Oguzhan Canik
-project link: https://github.com/ababaian/VIRUSxDISCVRY/Lacerta Manis.md
-
+Presented by: Oguzhan
 
 Papillomavirus finds an unusual, scaley host.
 
