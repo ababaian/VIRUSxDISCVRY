@@ -8,7 +8,7 @@
 ### Video Description
 
 presented by: [Nikola Seneklova](https://github.com/nseneklova)
-project link: [project link](https://github.com/ababaian/VIRUSxDISCVRY/Hydra_profunda.md)
+project link: [project link](https://github.com/ababaian/VIRUSxDISCVRY/virus/Hydra_profunda.md)
 
 
 Mussel Memory: Discovering Hydra profunda, the First Deep-Sea Mussel Kolmiovirus
