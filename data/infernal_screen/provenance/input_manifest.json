@@ -1,0 +1,19 @@
+{
+  "query_count": 37359,
+  "total_nt_one_strand": 11872869,
+  "topology": "circular",
+  "topology_source": "Angel confirmed all contigs circular on 2026-12-04",
+  "default_search_mode": "circular",
+  "circular_expansion": "sequence + sequence[:-1]; performed by pipeline, not in prepared FASTA",
+  "both_strand_search_mb_circular": 47.416758,
+  "both_strand_search_mb_linear": 23.745738,
+  "length_min": 201,
+  "length_median": 276,
+  "length_max": 3420,
+  "source_fasta_name": "3n_endlessorf_rod_hits.fa",
+  "source_fasta_records": 54638,
+  "source_fasta_sha256": "133324f1c567d94b5407488ffb61e5bbc0f3e76aa89fe5fef71bea26502dfa06",
+  "prepared_fasta_sha256": "e2caba1bbbb142ad53bab743a2dd38a96b2e52734569267381f1fa02845c2cb1",
+  "no_hit_ids_sha256": "42c4fae4480754a1b7442dc88eb55749227cf1284f24902643e53c230adb4b9d",
+  "normalization": "Uppercase; U converted to T; original first-token IDs retained; no reverse-complement duplication"
+}

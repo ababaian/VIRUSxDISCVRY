@@ -1,0 +1,9 @@
+{
+  "tested_contigs": 37359,
+  "contigs_with_GA_hit": 33,
+  "reported_loci": 49,
+  "coordinate_mode": "circular, deduplicated modulo original length",
+  "note": "All GA-passing model hits retained, including overlapping homologous family calls; no clan resolution performed.",
+  "full_search_wall_seconds_this_invocation": 67.39959049999999,
+  "selected_model_count": 37
+}

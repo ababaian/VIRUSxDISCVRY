@@ -1,0 +1,20 @@
+{
+  "selected_contigs": 21795,
+  "unique_sequences_searched": 21536,
+  "model_count": 37,
+  "contigs_with_reported_hits": 5496,
+  "contigs_with_GA_hits": 2,
+  "unique_sequence_loci": 8767,
+  "reported_loci_after_expanding_duplicate_IDs": 8853,
+  "GA_passing_loci": 2,
+  "reference_Z_Mb": 47.416758,
+  "report_E": 100,
+  "actual_selected_expanded_both_strands_Mb": 25.601934,
+  "interpretation": "E<=100 includes weak exploratory matches; GA-passing is a separate model-specific flag. No functional validation, host inference, clan resolution or formal FDR. Exact matches to the old GA table are coordinate comparisons only; changes in locus boundaries, model bytes and truncation handling can change this comparison.",
+  "status": "COMPLETED",
+  "task_count": 2368,
+  "workers": 64,
+  "tasks_reused": 0,
+  "wall_seconds_this_full_invocation": 48030.678948711,
+  "completed_task_process_seconds": 3072612.683852058
+}

@@ -1,0 +1,9 @@
+# BLASTN 2.16.0+
+# Query: contig
+# Database: /tmp/zetas-blast.k5VB6DdM/all
+# Fields: query id, query length, subject id, subject length, % identity, alignment length, mismatches, gap opens, q. start, q. end, s. start, s. end, subject strand, evalue, bit score, % query coverage per hsp, % query coverage per subject, subject title
+# 3 hits found
+contig	567	AB037947.1	1672	90.909	22	2	0	120	141	578	557	minus	0.45	31.9	4	4	AB037947.1 Hepatitis D virus genomic RNA, complete genome, isolate:VnzD8375
+contig	567	HF679406.1	1673	90.909	22	2	0	120	141	580	559	minus	0.45	31.9	4	4	HF679406.1 Hepatitis D Virus genotype 3, clone BR2-ENB, complete genome
+contig	567	KC590319.1	1673	90.909	22	2	0	120	141	581	560	minus	0.45	31.9	4	4	KC590319.1 Hepatitis delta virus isolate Brazil-1, complete genome
+# BLAST processed 1 queries

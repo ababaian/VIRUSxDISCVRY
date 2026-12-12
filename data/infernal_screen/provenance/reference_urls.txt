@@ -1,0 +1,3 @@
+https://eddylab.org/infernal/infernal-1.1.5.tar.gz
+https://ftp.ebi.ac.uk/pub/databases/Rfam/15.1/Rfam.cm.gz
+https://ftp.ebi.ac.uk/pub/databases/Rfam/15.1/Rfam.seed.gz

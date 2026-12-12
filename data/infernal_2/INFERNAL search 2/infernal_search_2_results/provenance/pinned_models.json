@@ -1,0 +1,298 @@
+[
+  {
+    "accession": "RF00008",
+    "sha256": "f3e7c4d0774d0fecb8eb3719f092c9a5bf3172f9a5cb7bf4394798d350b80603",
+    "NAME": "Hammerhead_3",
+    "CLEN": 54,
+    "W": 218,
+    "GA": 48.5
+  },
+  {
+    "accession": "RF00009",
+    "sha256": "93506c011560ecf60d7e20fdd7dee7388e55adfd39e046931aa764070cbf2951",
+    "NAME": "RNaseP_nuc",
+    "CLEN": 301,
+    "W": 713,
+    "GA": 28.0
+  },
+  {
+    "accession": "RF00010",
+    "sha256": "42baa7dc4a36d76330e9c577a6798c90fcf1e3269f1354a176547b601688ce68",
+    "NAME": "RNaseP_bact_a",
+    "CLEN": 367,
+    "W": 609,
+    "GA": 100.0
+  },
+  {
+    "accession": "RF00011",
+    "sha256": "ca3c293b364d9a13fd20e0c54394c82a88d609ea1d575e261a18fa96d8c65bfb",
+    "NAME": "RNaseP_bact_b",
+    "CLEN": 365,
+    "W": 423,
+    "GA": 97.0
+  },
+  {
+    "accession": "RF00028",
+    "sha256": "56ebbe09d6851e28aa9d963bbb1979ae9cbf2fccf5020404bbd759168b7ffc2d",
+    "NAME": "Intron_gpI",
+    "CLEN": 253,
+    "W": 1343,
+    "GA": 50.0
+  },
+  {
+    "accession": "RF00029",
+    "sha256": "0681e653be471b1993237a404ec704b4d500f4f39c80f6c0124d10961ae1653f",
+    "NAME": "Intron_gpII",
+    "CLEN": 77,
+    "W": 476,
+    "GA": 40.0
+  },
+  {
+    "accession": "RF00030",
+    "sha256": "48bd859c495e3b3ef36e1f3553de49155cf93c8a7eae5feca864cd7fcbdf6ec7",
+    "NAME": "RNase_MRP",
+    "CLEN": 266,
+    "W": 1366,
+    "GA": 50.0
+  },
+  {
+    "accession": "RF00094",
+    "sha256": "b494b3d1560e81401416d43520a04f5e3d12ea86760f647f972c48dc9aedd9b8",
+    "NAME": "HDV_ribozyme",
+    "CLEN": 89,
+    "W": 114,
+    "GA": 50.0
+  },
+  {
+    "accession": "RF00163",
+    "sha256": "2535f7d00e1eea00dd1e5830ee1d8c9581b4bf552368e514188a010e64fc6f75",
+    "NAME": "Hammerhead_1",
+    "CLEN": 45,
+    "W": 538,
+    "GA": 34.0
+  },
+  {
+    "accession": "RF00173",
+    "sha256": "7e9096ecc49ad0552c3876166e759e7b8612c6d68c1541a09b520aa63d9b3342",
+    "NAME": "Hairpin",
+    "CLEN": 52,
+    "W": 67,
+    "GA": 65.0
+  },
+  {
+    "accession": "RF00373",
+    "sha256": "ce0709ec4dfb2d6a00e7431dde0538fb13e5a93941e00323ae0878c23151925b",
+    "NAME": "RNaseP_arch",
+    "CLEN": 288,
+    "W": 445,
+    "GA": 84.0
+  },
+  {
+    "accession": "RF00621",
+    "sha256": "93737de311fd5a7eb365c7a210b0d5e1196794c950f5fd085337c76af0e26560",
+    "NAME": "CoTC_ribozyme",
+    "CLEN": 191,
+    "W": 212,
+    "GA": 58.0
+  },
+  {
+    "accession": "RF00622",
+    "sha256": "0ebb3eca2839d7cce186b7b23728cbf5c47b7262c2c26d9b38842e11a7b1bb67",
+    "NAME": "CPEB3_ribozyme",
+    "CLEN": 78,
+    "W": 95,
+    "GA": 35.0
+  },
+  {
+    "accession": "RF01577",
+    "sha256": "fd436085f475286f0dd7fb97251ecb91915f28b52e69ce9e247a879ad0967352",
+    "NAME": "RNase_P",
+    "CLEN": 626,
+    "W": 649,
+    "GA": 100.0
+  },
+  {
+    "accession": "RF01787",
+    "sha256": "0e332857cf6ba84a15bd9638ac18065c96f9ccd8c5970370cdbae791b6f58831",
+    "NAME": "drz-agam-1",
+    "CLEN": 82,
+    "W": 116,
+    "GA": 37.0
+  },
+  {
+    "accession": "RF01788",
+    "sha256": "a9c5b8fb64694751ce57cef73ef947ac8a894dc17ae27207b73f1efdf601ac3a",
+    "NAME": "drz-agam-2-2",
+    "CLEN": 191,
+    "W": 229,
+    "GA": 38.0
+  },
+  {
+    "accession": "RF01807",
+    "sha256": "b60d4bde03fc45c694dd120afaf34ba23685f71adadfe07cdbf2784d7cf8248d",
+    "NAME": "GIR1",
+    "CLEN": 201,
+    "W": 278,
+    "GA": 100.0
+  },
+  {
+    "accession": "RF01865",
+    "sha256": "ef41fa8fee15220fa661146ca1df4517231911ef21678dd26e9caf22cf404eed",
+    "NAME": "Vg1_ribozyme",
+    "CLEN": 142,
+    "W": 159,
+    "GA": 90.0
+  },
+  {
+    "accession": "RF02275",
+    "sha256": "47927462a1f4a4cd463b156a49aa21c65b31dd4b3f4ac66b54c08ecf3f265b37",
+    "NAME": "Hammerhead_HH9",
+    "CLEN": 77,
+    "W": 100,
+    "GA": 52.0
+  },
+  {
+    "accession": "RF02276",
+    "sha256": "09f3dcccad25e24de34e99708cfb70ec8f682549269d9f6f100f8d7a434ae122",
+    "NAME": "Hammerhead_II",
+    "CLEN": 66,
+    "W": 120,
+    "GA": 37.0
+  },
+  {
+    "accession": "RF02277",
+    "sha256": "4c3e5e0900b0a7f91ef3c9251c37bfc8fdf5e547d839f2cbf2c66f3c06572caf",
+    "NAME": "Hammerhead_HH10",
+    "CLEN": 125,
+    "W": 144,
+    "GA": 75.0
+  },
+  {
+    "accession": "RF02357",
+    "sha256": "25fe93152e376d5006f961ee93681a438dc3fffe2f8a425a30b6b57f5318f487",
+    "NAME": "RNaseP-T",
+    "CLEN": 208,
+    "W": 229,
+    "GA": 60.0
+  },
+  {
+    "accession": "RF02472",
+    "sha256": "ecb816b41644424313beaf017d7870fe2067d2405a350bf2b77e548afc4117ca",
+    "NAME": "Gl_RNase_MRP",
+    "CLEN": 189,
+    "W": 208,
+    "GA": 60.0
+  },
+  {
+    "accession": "RF02678",
+    "sha256": "f687209c3c4dffa9c32a776d185b4a1e3a3d865c36095e2a62f3b392dd7fbb91",
+    "NAME": "Hatchet",
+    "CLEN": 133,
+    "W": 325,
+    "GA": 51.0
+  },
+  {
+    "accession": "RF02679",
+    "sha256": "b2bd14cef36baa98b127236f55a9e79dfa4408c891fd3b7e2102f89b38f50ae7",
+    "NAME": "Pistol",
+    "CLEN": 68,
+    "W": 116,
+    "GA": 34.5
+  },
+  {
+    "accession": "RF02681",
+    "sha256": "f365c422bc15d92025bf37870943b50a3f9445517525c18cd8ffbe5127234729",
+    "NAME": "Twister-sister",
+    "CLEN": 81,
+    "W": 125,
+    "GA": 34.0
+  },
+  {
+    "accession": "RF02682",
+    "sha256": "33767173617fef166dc6afc9ae24fcf8f061835667e353c55b9af0e71fd3c4be",
+    "NAME": "HDV-F-prausnitzii",
+    "CLEN": 74,
+    "W": 126,
+    "GA": 44.0
+  },
+  {
+    "accession": "RF02684",
+    "sha256": "6769943e0383834e4553460c115718215127af05e8aede784e7a656dbbaee5c7",
+    "NAME": "Twister-P5",
+    "CLEN": 58,
+    "W": 148,
+    "GA": 37.6
+  },
+  {
+    "accession": "RF02685",
+    "sha256": "17961702dcff24536d3a25efaff3531b2cc85d403569dc3e19107b4c8dc1514f",
+    "NAME": "RAGATH-5",
+    "CLEN": 53,
+    "W": 79,
+    "GA": 50.0
+  },
+  {
+    "accession": "RF02686",
+    "sha256": "70f5ea3d03199425a4fb0c59a64e464b16e62374c4b4b617ec386955e80f9eec",
+    "NAME": "RAGATH-6",
+    "CLEN": 152,
+    "W": 183,
+    "GA": 170.0
+  },
+  {
+    "accession": "RF02688",
+    "sha256": "19ec2f520427c70113df9e7531777b28b301a21aa94a3e82254ed4439437d11b",
+    "NAME": "RAGATH-13",
+    "CLEN": 95,
+    "W": 112,
+    "GA": 80.0
+  },
+  {
+    "accession": "RF03152",
+    "sha256": "393fd488e0e6e4cdbaa505501bf2daf8e11fa49b17304b69f208cd6f268f7a1c",
+    "NAME": "RAGATH-1-hammerhead",
+    "CLEN": 77,
+    "W": 140,
+    "GA": 56.3
+  },
+  {
+    "accession": "RF03154",
+    "sha256": "25004672d773ba7031e42b3bb94c72ca256339398123dac6a727dfce8aec7070",
+    "NAME": "twister-P3",
+    "CLEN": 73,
+    "W": 105,
+    "GA": 39.9
+  },
+  {
+    "accession": "RF03160",
+    "sha256": "9414f3379ea7c5949d611130e067203d9c8a8a654cf9dfce8a600bbbed1fb34e",
+    "NAME": "twister-P1",
+    "CLEN": 68,
+    "W": 126,
+    "GA": 67.2
+  },
+  {
+    "accession": "RF04188",
+    "sha256": "2ef1a2925e7a54e70029f9641048cf889b0d00f34a391af5b7eebe280d4a291b",
+    "NAME": "Hovlinc",
+    "CLEN": 170,
+    "W": 193,
+    "GA": 42.3
+  },
+  {
+    "accession": "RF04190",
+    "sha256": "1cf42006416c5d1385a53a1c7ba71003fb64ea526e4d2be994587c9a392475bc",
+    "NAME": "Hairpin-meta1",
+    "CLEN": 90,
+    "W": 319,
+    "GA": 40.0
+  },
+  {
+    "accession": "RF04191",
+    "sha256": "b4f67dda050c43d4753cfcd189885fe814dedd595805f1cedfffde24bd237b01",
+    "NAME": "Hairpin-meta2",
+    "CLEN": 258,
+    "W": 337,
+    "GA": 210.0
+  }
+]
