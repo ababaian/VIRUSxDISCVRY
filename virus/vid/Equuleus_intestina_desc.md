@@ -2,7 +2,7 @@
 
 ### Video Thumbnail
 
-![Video Thumbnail](../img/equuleus_intestina/thumbnail.png) 
+![Video Thumbnail](../img/Equuleus_intestina/thumbnail.png) 
 
 
 ### Video Description
