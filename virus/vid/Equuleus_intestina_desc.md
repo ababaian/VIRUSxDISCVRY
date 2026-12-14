@@ -2,12 +2,12 @@
 
 ### Video Thumbnail
 
-![](img/Equuleus_intestina/thumbnail.png) 
+![Video Thumbnail](../img/equuleus_intestina/thumbnail.png) 
 
 
 ### Video Description
 presented by: Rachel Tsai (https://github.com/Rachel-Tsai-72)
-project link: https://github.com/ababaian/VIRUSxDISCVRY/virus/Equuleus_intestina.md
+project link: https://github.com/ababaian/VIRUSxDISCVRY/blob/main/virus/Equuleus_intestina.md
 
 
 You've probably heard that there's bacteria in your gut, but did you know there might be something infecting your bacteria's gut too? Find out in this short video desribing the discovery of a Viroid-like element (VLE) in human gut metagenomes.

@@ -1,7 +1,7 @@
 # A hitchhiker's guide to the gut: Obelisk viroid-like element found in human stool samples associated with disease
 written by: Rachel Tsai (https://github.com/Rachel-Tsai-72)
 
-[YouTube/Video Link to your presentation video](https://videolink.goes.here)
+[YouTube/Video Link](https://github.com/ababaian/VIRUSxDISCVRY/blob/main/virus/vid/equuleus_intestina_vid.mp4)
 
 ### Equuleus intestina
 
