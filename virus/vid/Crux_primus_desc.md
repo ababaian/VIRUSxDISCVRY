@@ -3,7 +3,7 @@
 
 ### Video Thumbnail
 
-[Video thumbnail](img/<virusname>/thumbnail.png) 
+![Video thumbnail](img/Crux_primus/thumbnail.png) 
 
 
 ### Video Description
