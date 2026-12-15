@@ -9,7 +9,7 @@
 ### Video Description
 
 presented by: [Alena Qin](https://github.com/qinalena)
-project link: [Crux primus](https://github.com/ababaian/VIRUSxDISCVRY/Crux_primus.md>)
+project link: [Crux primus](https://github.com/ababaian/VIRUSxDISCVRY/blob/main/virus/Crux_primus.md)
 
 
 A mysterious family of circular RNAs, four cryptic suspects, and a trail of molecular evidence waiting to be uncovered.
