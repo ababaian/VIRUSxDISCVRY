@@ -2,6 +2,10 @@
 
 **Malak Elsayed — MGY441, University of Toronto**
 
+
+[Watch the presentation: The Hunt for Omega — Pegasus circularis](https://drive.google.com/file/d/1vbvTWbRjwZoG8Q5T9VEFMf9pVEznw7YB/view?usp=sharing)
+
+
 ## Abstract
 
 Obelisks are recently described viroid-like RNA elements whose biological functions, replication mechanisms and host associations remain poorly understood [Zheludev et al. 2024]. In this study, I characterized an 874-nucleotide putative circular RNA element, named *Pegasus circularis* for this project, initially identified in a Drosophila melanogaster larval gut RNA-sequencing sample. Digital ecology analysis identified 77 associated sequencing runs across 14 BioProjects, with a strong association with Drosophila samples. Nucleotide similarity searches revealed an exact match to the previously identified Ob001926 Obelisk family. RNA secondary structure prediction produced an elongated rod-like structure with a minimum free energy of −326.70 kcal/mol. Open reading frame prediction and protein profile searches identified a putative Oblin-1-like protein. Comparative sequence analysis further revealed conservation of both conventional and extended translated regions. Together, these findings support the classification of Pegasus circularis as a Drosophila-associated Obelisk, although its cellular host, replication mechanism and protein expression remain unresolved.
