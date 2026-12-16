@@ -2,11 +2,12 @@
 
 **Presenter:** Malak Elsayed, University of Toronto (MGY441)
 
-**Video:** TODO — replace with the accessible URL of the final video before submission.
+**Video:** https://drive.google.com/file/d/1vbvTWbRjwZoG8Q5T9VEFMf9pVEznw7YB/view?usp=sharing
+
 
 ## Abstract
 
-An unknown RNA sequence becomes the subject of a treasure hunt. Through eight envelopes, I trace an 874-nucleotide element from a fruit fly larval gut sample through open reading frame prediction, protein similarity searches, RNA folding and comparative genomics. An exact nucleotide match to the Ob001926 family and significant Oblin-1 profile matches reveal its identity as an Obelisk. The investigation ends with a new mystery: its true host, replication mechanism and protein function remain unknown.
+An unknown RNA sequence becomes the subject of a treasure hunt. Through four envelopes, I trace an 874-nucleotide element from a fruit fly larval gut sample through open reading frame prediction, protein similarity searches, RNA folding and comparative genomics. An exact nucleotide match to the Ob001926 family and significant Oblin-1 profile matches reveal its identity as an Obelisk. The investigation ends with a new mystery: its true host, replication mechanism and protein function remain unknown.
 
 **Project report:** [Pegasus circularis](../Pegasus_circularis.md)
 
@@ -22,9 +23,9 @@ Presented by: [Malak Elsayed](https://github.com/MalakAhmed17)
 
 Project link: [Pegasus circularis](../Pegasus_circularis.md)
 
-Video presentation: [Watch the video](https://drive.google.com/file/d/1glHoouqInPcf5fXljZlzPhXfK0f7TmCB/view?usp=sharing)
+Video presentation: [Watch the video](https://drive.google.com/file/d/1vbvTWbRjwZoG8Q5T9VEFMf9pVEznw7YB/view?usp=sharing)
 
-Eight envelopes, one mysterious RNA element, and a scientific treasure hunt that ends with more questions than answers.
+Four envelopes, one mysterious RNA element, and a scientific treasure hunt that ends with more questions than answers.
 
 ---
 
