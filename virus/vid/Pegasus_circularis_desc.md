@@ -1,4 +1,4 @@
-# The Hunt for Omega: Pegasus circularis
+# Pegasus circularis – The Hunt for Omega
 
 **Presenter:** Malak Elsayed, University of Toronto (MGY441)
 
