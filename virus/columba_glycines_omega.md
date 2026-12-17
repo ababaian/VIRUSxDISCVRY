@@ -4,6 +4,8 @@ written by: [Cheryl Tong](https://github.com/Cheryltyt)
 
 *Coming Full Circle: Soybean Spills the Beans on Columba glycines omega, a 526-Nucleotide Circular RNA with Hammerhead-Ribozyme Motifs on Both Strands.*
 
+[Video: The Case of the Silent Circle](https://youtu.be/IFPDi3HrihI)
+
 ### Columba glycines omega
 
 *Name etymology: "Columba" is the constellation of the Dove (Latin); "glycines" comes from the most prevalent host, Glycine max (soybean); "omega" is the Greek letter for the closed, end-to-end circular topology of the element. It was assigned from cluster 81944 (centroid `SRR14614706_33101`, 525 nt, from index run `SRR14614706`); the 526-nt consensus is built from the 20 members.*
@@ -20,7 +22,7 @@ This element is therefore named as *Columba glycines omega* and can be concluded
 
 ## Results
 
-### Ecology of the 20 datasets (Q2)
+### Ecology of the 20 datasets
 
 Cluster 81944 holds 20 complete-circular contigs, one from each of the 20 SRA runs. The index run `SRR14614706` is a *Glycine max* cDNA library (sample `31-S31`, Iowa; BioProject `PRJNA730918`; Iowa State University; HiSeq 3000, paired-end).
 
@@ -46,7 +48,7 @@ The contig depth is 5.7-154.6x, with the median as 24.2x and the three highest f
 
 The element is carried by something common to leaves of soybean, switchgrass and *S. viarum* (a broad-host plant agent or a generalist leaf-associated microbe) instead of a single plant species. It would be falsified if its abundance across libraries tracked one plant's reads but no shared microbial taxon. That test (read counts per million against host-genome reads and a Kraken2 PlusPFP profile) was not run because the raw reads and database did not fit the available storage and runtime, and six switchgrass libraries would only give an exploratory result. Thus, a close relative, CtaHVd-LR1, was proposed to be associated with a fungus and not with its citrus tree (Navarro et al. 2022), which raises the prior for a microbial host here; cross-library contamination is the main alternative.
 
-### Virus Genome (Q3)
+### Virus Genome
 
 ![Figure 1. Genome map of Columba glycines omega](img/columba_glycines_omega/fig1_omega.png)
 
@@ -113,7 +115,7 @@ A list of observations hides the real question about this element: who is it, an
 **Figure 3. The Case Board.** Suspects (hosts or associates; left) and clues (right) pinned around *Columba glycines omega*, each with the confidence stamp used in this report. Numbers are extracted from this report, and the detective framing is fictional.
 
 | Suspect | What the data say | Verdict (confidence) |
-|-------------------|------------------------------|-----------------------|
+|------------------------|------------------------|------------------------|
 | Soybean (*Glycine max*) | Present in 13 of 20 runs (Iowa, Indiana, Alabama), but 7 runs come from other plants | Present, not the only one (moderate) |
 | Switchgrass (*Panicum virgatum*) | 6 Michigan leaf-surface metatranscriptomes, where plant cells are scarce | At the scene (moderate) |
 | *Solanum viarum* | 1 run, South Africa | At the scene (low; n = 1) |
@@ -137,7 +139,7 @@ The 20 members fall into five haplotypes. The element was reverse-complemented a
 
 2.  Both strands carry a `CUGAUGAG` hammerhead-ribozyme core, and the circular fold is 7.8 SD more stable than shuffles. 98.9-100% identical across continents. A tiny non-coding self-cutting circle? Soybean spills the beans.
 
-## Discussion (Q5)
+## Discussion
 
 *Columba glycines omega* is a tiny (526 nt) circular RNA that was flagged as a candidate papillomavirus accessory gene but looks non-coding: its longest ORF is no longer than in shuffled sequence, and both strands carry hammerhead-ribozyme-like cores, a signature of viroid-like agents. Its near-identity (98.9-100%) across soybean, Michigan phyllosphere and South African plant data shows a stable, widely distributed element, though its host stays unresolved.
 

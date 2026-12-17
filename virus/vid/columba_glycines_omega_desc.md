@@ -8,7 +8,7 @@
 
 Presented By: [Cheryl Tong](https://github.com/Cheryltyt)
 
-Project Link: [Project Link](https://github.com/ababaian/VIRUSxDISCVRY/columba_glycines_omega.md)
+Project Link: [Project Link](https://github.com/ababaian/VIRUSxDISCVRY/blob/main/virus/columba_glycines_omega.md)
 
 #### A 526-nucleotide circle turns up in soybean, switchgrass and soda apple, speaks no protein, and carries 2 hammers. Who is hiding in the leaf?
 
@@ -18,12 +18,14 @@ Therefore, I named it *Columba glycines omega* and conclude it is a non-coding, 
 
 ### Chapters
 
-- 0:00 Cold open
-- [MM:SS] The Case File
-- [MM:SS] Hypotheses
-- [MM:SS] Methods
-- [MM:SS] The Crime Scenes
-- [MM:SS] The Silent Witness and the Two Hammers
-- [MM:SS] The Cousin
-- [MM:SS] The Suspects
-- [MM:SS] Verdict
+- [0:00](https://www.youtube.com/watch?v=IFPDi3HrihI) Cold open
+- [0:28](https://www.youtube.com/watch?v=IFPDi3HrihI&t=28s) What is a viroid-like RNA?
+- [0:54](https://www.youtube.com/watch?v=IFPDi3HrihI&t=54s) Wrong drawer
+- [1:19](https://www.youtube.com/watch?v=IFPDi3HrihI&t=79s) Two testable claims
+- [1:40](https://www.youtube.com/watch?v=IFPDi3HrihI&t=100s) How I tested it
+- [2:10](https://www.youtube.com/watch?v=IFPDi3HrihI&t=130s&pp=0gcJCWMAwfN6Pr3D) Twenty crime scenes
+- [2:44](https://www.youtube.com/watch?v=IFPDi3HrihI&t=164s) The silent witness
+- [3:02](https://www.youtube.com/watch?v=IFPDi3HrihI&t=182s) Two hammers
+- [3:35](https://www.youtube.com/watch?v=IFPDi3HrihI&t=215s) The cousin
+- [4:20](https://www.youtube.com/watch?v=IFPDi3HrihI&t=260s) The case board
+- [5:16](https://www.youtube.com/watch?v=IFPDi3HrihI&t=316s) Verdict
