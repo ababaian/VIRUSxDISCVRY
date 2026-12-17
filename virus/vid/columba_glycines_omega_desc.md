@@ -8,7 +8,7 @@
 
 Presented By: [Cheryl Tong](https://github.com/Cheryltyt)
 
-Project Link: [Project Link](https://github.com/ababaian/VIRUSxDISCVRY/columba_glycines_omega.md)
+Project Link: [Project Link](https://github.com/ababaian/VIRUSxDISCVRY/blob/main/virus/columba_glycines_omega.md)
 
 #### A 526-nucleotide circle turns up in soybean, switchgrass and soda apple, speaks no protein, and carries 2 hammers. Who is hiding in the leaf?
 
