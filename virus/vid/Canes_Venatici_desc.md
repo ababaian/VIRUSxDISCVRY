@@ -1,5 +1,4 @@
-# {Video Presentation Title / Report Title}
-Travel With Canes Venatici
+# Travel With Canes Venatici
 
 
 filename: Travel With Canes Venatici.mp4
