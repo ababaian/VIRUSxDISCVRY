@@ -11,7 +11,7 @@
 
 
 presented by: [Andrés López Avelar]
-project link: [project link](virus/Sculptor_occultus.md)
+project link: [project link](https://github.com/ababaian/VIRUSxDISCVRY/virus/Sculptor_occultus.md)
 
 
 
