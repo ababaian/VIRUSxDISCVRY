@@ -4,7 +4,7 @@
 ### Video Thumbnail
 
 
-![Video thumbnail](img/sculptor_occultus/thumbnail.png) 
+![Video thumbnail](img/Sculptor_occultus/thumbnail.png) 
 
 
 ### Video Description
