@@ -88,7 +88,7 @@ GC Content Calculator. Molecularlabtools.com https://www.molecularlabtools.com/g
 7.
 GitHub. RagnarGrootKoerkamp/sassy: Fast approximate string searching. GitHub https://github.com/RagnarGrootKoerkamp/sassy.
 8.
-AlphaFold Server https://alphafoldserver.com/fold/2d4ef2e27aa317d.
+Abramson, J. et al. Accurate structure prediction of biomolecular interactions with AlphaFold 3. Nature 630, 493–500 (2024).
 9.
 Correa, A. M. S. et al. Viral Outbreak in Corals Associated with an In Situ Bleaching Event: Atypical Herpes-Like Viruses and a New Megavirus Infecting Symbiodinium. Frontiers in Microbiology 7, (2016).
 10.
