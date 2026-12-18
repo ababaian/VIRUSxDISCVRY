@@ -1,7 +1,7 @@
 # {Q1A Paper Title}
 written by: [Yucen Liao](https://github.com/yourname *optional link*)
 
-[YouTube/Video Link to your presentation video](Youtube Link: https://youtu.be/EC1bp8Bw8_8)
+[Video presentation](https://youtu.be/EC1bp8Bw8_8)
 (filename: Travel With Canes Venatici.mp4)
 
 ### {Q1B Virus Name}
