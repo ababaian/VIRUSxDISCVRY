@@ -45,9 +45,15 @@ In comparison, my sequence is approximately half the length of RHV1 and does not
 ### Virus Genome
 
 {RNA_Secondary_Structure.png, hammerhead_failed.png, SRR14611041.cif}
-RNA_Secondary_Structure.png
-SRR14611041.cif
-hammerhead_failed.png
+(RNA_Secondary_Structure.png)
+> The branched RNA secondary structure for Canes Venatici, generate useing RNAFold webtool. This structure has two long branches and one short branch. 
+
+(SRR14611041.cif)
+> The 3D structure for Canes Venatici, predicted by AlphaFold webtool.
+
+(hammerhead_failed.png)
+> Attempts to match the conserved Hammerhead sequence with 3D structure for Canes Venatici, but failed. Only first few nucleotide can be matched but not the entire domain. 
+
 ### Poetry
 
 Viroid, viroid where are you from?

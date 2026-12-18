@@ -11,8 +11,8 @@ filename: Travel With Canes Venatici.mp4
 ### Video Description
 Video link https://youtu.be/EC1bp8Bw8_8
 
-presented by: [Yucen Liao](https://github.com/Sophie359 *optional link*)
-project link: [project link](https://github.com/ababaian/VIRUSxDISCVRY/<YourProject.md>)
+presented by: [Yucen Liao](https://github.com/Sophie359)
+project link: [project link](https://github.com/ababaian/VIRUSxDISCVRY/virus/Canes_Venatici.md>)
 
 A video investigating a new viroid sequence found in corals. 
 
