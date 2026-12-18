@@ -1,24 +1,18 @@
-# {Video Presentation Title / Report Title}
-{ --- Delete braced comments prior to submission --- }
-{ Include a copy of this file in VIRUSxDSCVRY repo
-as `/virus/vid/<virus_name>_desc.md`}
+# Sculptor occultus: Novel VLE species or Something More Complex?
 
 
 ### Video Thumbnail
-{Include a thumbnail for your video in your `img/<virusname>` folder.}
 
-[Video thumbnail](img/<virusname>/thumbnail.png) 
+
+![Video thumbnail](img/sculptor_occultus/thumbnail.png) 
 
 
 ### Video Description
-{Suggestion for image description (max 5000 characters)}
-
-presented by: [yourname](https://github.com/yourname *optional link*)
-project link: [project link](https://github.com/ababaian/VIRUSxDISCVRY/<YourProject.md>)
 
 
-{1 line captivating description}
+presented by: [Andrés López Avelar]
+project link: [project link](virus/Sculptor_occultus.md)
 
-{ ---- Text Fold ---- }
 
-{Q1C, Nature Summary Paragraph, may need to be shortened to mind charcter limit!}
+
+Oats have enormous economic importance and are one of the most consumed cereals in the world (Krattinger et al., 2024), which is why it is important to understand which viruses can affect them. Here, we analyzed a cluster of sequences with rod-like structure that could potentially belong to a new viroid-like element (VLE) species. We analyzed these sequences' metadata, genetic hits, potential Open reading frames (ORFs), potnetial protein sequences, predicted RNA secondary structure, and alignment with other SRA contigs. The analyzed cluster contains sequences that map to both RNA and DNA data, do not seem to code for any known protein or proteins with conserved domains and they seem to have substructure that assimilate to described microRNAs. There is no evidence to suggest they are part of VLEs families, and seem to be non-coding elements in oats. Their concrete role or function remains unclear, but this project highlights the need to improve our tools to identify novel VLE, and to further conduct genomic experiments in oats.
