@@ -6,7 +6,8 @@ written by: [Yucen Liao](https://github.com/Sophie359)
 
 ### *{Canes Venatici}*
 
-[Optional: Tutorial 2 Generative AI Cover-art](img/Canes_Venatici/00_cover_art.png)
+![Optional: Tutorial 2 Generative AI Cover-art](img/Canes_Venatici/00_cover_art.png)
+**Figure 1.** Cover art for the Canes Venatici report.
 
 ## Abstract
 
@@ -45,13 +46,13 @@ In comparison, my sequence is approximately half the length of RHV1 and does not
 ### Virus Genome
 
 {RNA_Secondary_Structure.png, hammerhead_failed.png, SRR14611041.cif}
-(RNA_Secondary_Structure.png)
+![RNA Secondary Structure](img/Canes_Venatici/RNA_Secondary_Structure.png)
 > The branched RNA secondary structure for Canes Venatici, generate useing RNAFold webtool. This structure has two long branches and one short branch. 
 
-(SRR14611041.cif)
+![3D structure](img/Canes_Venatici/SRR14611041.cif)
 > The 3D structure for Canes Venatici, predicted by AlphaFold webtool.
 
-(hammerhead_failed.png)
+![3D structure - hammerhead not found](img/Canes_Venatici/hammerhead_failed.png)
 > Attempts to match the conserved Hammerhead sequence with 3D structure for Canes Venatici, but failed. Only first few nucleotide can be matched but not the entire domain. 
 
 ### Poetry
