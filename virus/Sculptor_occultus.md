@@ -31,14 +31,16 @@ D) Cannot be classified as VLEs
 E) Contain sub-regions predicted to be closely related to microRNAs
 
 ![Figure 1: Logan Map](img/Sculptor_occultus/logan_map.jpg)
+Figure 1: Results from Logan Search yielded similar contigs all around the world.
 
 ### Sequence and Structural Features of Sculptor occultus
 
-![Figure 2: Structural features of Sculptor occultus. A) Whole contigs are predicted to have a long, rod-like folding structure. B) MFE values were calculated and given a z-score by comparing to negative controls. Specific areas across contigs show a significantly lower MFE, revealing regions with higher stability. The structures at these stable regions were predicted in windows of 300 nt, at positions 400-700 (C) and 1050-1350 (D). Infernal (version 1.1 Nawrocki et al, 2009) shows that these regions match multiple microRNAs (E)](img/Sculptor_occultus/FIGURE1_GENOME.jpg)
+![Figure 2: Structure](img/Sculptor_occultus/FIGURE1_GENOME.jpg)
+Figure 2: Structural features of Sculptor occultus. A) Whole contigs are predicted to have a long, rod-like folding structure. B) MFE values were calculated and given a z-score by comparing to negative controls. Specific areas across contigs show a significantly lower MFE, revealing regions with higher stability. The structures at these stable regions were predicted in windows of 300 nt, at positions 400-700 (C) and 1050-1350 (D). Infernal (version 1.1 Nawrocki et al, 2009) shows that these regions match multiple microRNAs (E)
 
 
-![Figure 3: Sequence of Sculptor occultus predicted seemingly insignifcant proteins. A) Representative shematic of predicted structure and open reading frames in one of the sequences that compose Sculptor occultus. Image adapted from Assinibone.io. Doing protein sequence alignment across contigs, we identified 4 clusters of potential proteins, including two completely conserved (B, C). Alphafold predicted low-confidence structures (D and E) that did not align to any exisiting proteins or domains in either sequence (BLASTp) nor structure (FoldSeek).](img/Sculptor_occultus/FIGURE2_GENOME.jpg)
-
+![Figure 3: Sequence](img/Sculptor_occultus/FIGURE2_GENOME.jpg)
+Figure 3: Sequence of Sculptor occultus predicted seemingly insignifcant proteins. A) Representative shematic of predicted structure and open reading frames in one of the sequences that compose Sculptor occultus. Image adapted from Assinibone.io. Doing protein sequence alignment across contigs, we identified 4 clusters of potential proteins, including two completely conserved (B, C). Alphafold predicted low-confidence structures (D and E) that did not align to any exisiting proteins or domains in either sequence (BLASTp) nor structure (FoldSeek).
 
 
 ## Discussion
