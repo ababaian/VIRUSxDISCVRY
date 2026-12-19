@@ -44,27 +44,16 @@ Using R, I extracted all 59 contigs belonging to cluster 25541 from the course d
 The contigs were distributed across 10 BioProjects.
 
 | BioProject | Number of contigs | Country |
-
 |---|---:|---|
-
 | PRJNA407499 | 21 | Unknown |
-
 | PRJEB62473 | 14 | United Kingdom |
-
 | PRJEB51894 | 5 | Spain |
-
 | PRJNA188481 | 5 | Unknown |
-
 | PRJNA354235 | 5 | USA |
-
 | PRJNA289586 | 3 | Luxembourg |
-
 | PRJNA890008 | 3 | Luxembourg |
-
 | PRJNA528960 | 1 | USA |
-
 | PRJNA812699 | 1 | USA |
-
 | PRJNA895487 | 1 | Unknown |
 
 Of the 59 contigs, 33 were associated with human gut metagenomes, 22 with Homo sapiens, three with unspecified metagenomes and one with a feces metagenome. Overall, 93.2% had explicitly human-associated organism labels.
