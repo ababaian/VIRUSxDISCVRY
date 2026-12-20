@@ -37,23 +37,35 @@ host association remain to be established.
 
 The ecological distribution of g02_sf4 was examined by grouping the 18
 contigs according to SRA run, BioProject, and annotated sample source.
-The contigs were detected in 17 SRA runs spanning six BioProjects.
-Milk-associated samples accounted for 13 contigs (72.2%), followed by
-bovine skin (three contigs), bovine-associated samples (one contig), and
-sediment (one contig). The highest reported k-mer coverage was observed
-for the milk-derived contig SRR23881956_63032 from SRR23881956
-(104.758).
 
-The associated projects included studies of Irish raw milk microbiota
-(PRJEB55911) [Yap et al. 2024], dairy-cow colostrum and milk (PRJNA945243) 
-[Patangia et al. 2023],
-bovine udder skin and dermatitis (PRJNA636289), and the bovine teat-apex
-metagenome (PRJNA984925) [Dean et al. 2024]. The 17 runs were paired-end Illumina
-metagenomic libraries. The repeated detection in milk and
-udder-associated datasets suggests a possible association with dairy
-environments. However, the sediment-derived contig and the use of
-metagenomic samples mean that these observations do not establish
-infection of bovine tissue or a specific host.
+The associated SRA metadata span 17 paired-end Illumina metagenomic runs
+across six BioProjects, including Irish raw milk microbiota
+(PRJEB55911; ERP140858) [Yap et al. 2024], additional milk metagenomes
+(PRJEB38099; ERP121482), dairy-cow colostrum and milk (PRJNA945243;
+SRP427708) [Patangia et al. 2023], bovine skin/dermatitis metagenomes
+(PRJNA636289; SRP265725), the bovine teat-apex metagenome (PRJNA984925;
+SRP444541) [Dean et al. 2024], and a single sediment metagenome
+(SRR25655902; BioSample SAMN36987742; PRJNA1005434; SRP455374, submitted
+by the Third Institute of Oceanography, MNR). 
+
+The predominance of milk and udder associated libraries supports an association 
+with dairy-related environments, consistent with sequence matches to bovine-associated
+papillomaviruses (such as BPV43, BPV8, and BPV25) rather than a known
+sediment-adapted papillomavirus clade. 
+
+The lone sediment contig (`SRR25655902_8446909`, 225 nt BLAST query vs.
+239 nt FASTA; `SRX21381931`, 151.8M spots / 45.5G bases) originates from
+a deep-sea seamount sediment virome (`SAMN36987742`, `MP4_S05_V`,
+`18.9745 N 162.2912 E`, collected 2017-08-07, `host: missing`) in
+`PRJNA1005434`, yet `blastn` matched only bovine papillomaviruses (top
+hit: BPV25 `MG252779.1`, 92.89% identity, 100% cover; plus BPV43 and
+BPV5/Epsilonpapillomavirus). 
+
+Given the open-ocean deep-sea provenance, direct manure or farm-runoff input 
+appears unlikely, and while an uncharacterized oceanic presence or transport 
+route cannot be strictly excluded from a single contig, this detection could 
+also potentially reflect trace carryover or index hopping (read-level *Bos taurus*
+screening of the raw library was not performed, taxonomy not recorded).
 
 ![Distribution of g02_sf4 contigs across sample types](img/Taurus_lacteus/ecology_distribution.png)
 
@@ -106,30 +118,54 @@ in amino acids; an asterisk indicates an ORF flagged as partial or
 incomplete. The annotations are similarity-based predictions and do not
 establish that the contig represents a complete papillomavirus genome.
 
-### Evolutionary relationship of the candidate E1 protein
+### Evolutionary relationship of the candidate E1/L2 protein
 
-The predicted E1/L2 amino-acid sequence from SRR23881956_63032 was aligned
-with reference E1 proteins from BPV1, BPV2, BPV8, BPV25, and BPV43 using
-MAFFT with the L-INS-i method [Katoh et al. 2013]. A phylogenetic tree was generated
-using the Jones-Taylor-Thornton (JTT) amino-acid substitution model
-[Jones et al. 1992]. The candidate E1 clustered most closely with BPV43 among the
-reference sequences examined. BPV1 and BPV2 formed a separate grouping,
-while BPV8 and BPV25 clustered together. This placement is consistent
-with the high BLASTP identity to BPV43 E1, but the limited reference set
-and single-protein analysis do not establish the taxonomic position of
-the full sequence cluster.
+Candidate E1 and L2 amino-acid sequences from contig SRR23881956_63032 were
+aligned separately with reference bovine papillomavirus sequences (BPV1,
+BPV2, BPV8, BPV25, and BPV43) using MAFFT via the DDBJ alignment server
+[Katoh et al. 2013]. Maximum-likelihood consensus phylogenies were inferred
+independently for each alignment in IQ-TREE v2.4.0 (Linux x86_64 build,
+executed under Ubuntu-26.04 in WSL on Windows) using automatic model
+selection -m MFP, 1,000 ultrafast bootstrap replicates -B 1000, and
+1,000 SH-aLRT replicates --alrt 1000 [Minh et al. 2020; Hoang et al. 2018].
+Trees were rendered in R using `treeio` (v1.32.0) and `ggtree` (v3.16.3)
+[Wang et al. 2020; Xu et al. 2021], displaying ultrafast bootstrap support
+values UFboot >= 95.
+
+In both consensus trees, the strongest supported clade is the BPV1-BPV2
+pair UFboot = 100. In the E1 phylogeny, a deeper node uniting
+BPV8_E1, BPV25_E1 with BPV1_E1, BPV2_E1 received UFboot = 96,
+while SRR23881956_63032_E1 and BPV43_E1 remain unresolved near the
+base at the >= 95 threshold. In the L2 phylogeny, only the BPV1-BPV2
+clade exceeds UFboot >= 95, leaving SRR23881956_63032_L2, BPV43_L2,
+and the BPV8/BPV25 placements unresolved at this cutoff. Because of the
+small reference panel and single-protein scope, these trees do not by
+themselves establish the taxonomic placement of the full `g02_sf4` cluster.
 
 ![Phylogenetic tree of candidate and reference papillomavirus E1 proteins](img/Taurus_lacteus/E1_phylogeny.png)
-![Phylogenetic tree of candidate and reference papillomavirus E1 proteins](img/Taurus_lacteus/L2_phylogeny.png)
+
+**Figure 3A. Maximum-likelihood consensus phylogeny of papillomavirus E1 proteins.**
+IQ-TREE v2.4.0 consensus tree (`-m MFP -B 1000 --alrt 1000`) for `SRR23881956_63032_E1`
+and reference BPV1, BPV2, BPV8, BPV25, and BPV43 E1 sequences aligned with MAFFT.
+Blue node labels show `UFboot >= 95` (`100` for BPV1-BPV2; `96` uniting the
+BPV8/BPV25 and BPV1/BPV2 clades); branch lengths are in substitutions per site.
+
+![Phylogenetic tree of candidate and reference papillomavirus L2 proteins](img/Taurus_lacteus/L2_phylogeny.png)
+
+**Figure 3B. Maximum-likelihood consensus phylogeny of papillomavirus L2 proteins.**
+IQ-TREE v2.4.0 consensus tree (`-m MFP -B 1000 --alrt 1000`) for `SRR23881956_63032_L2`
+and reference BPV1, BPV2, BPV8, BPV25, and BPV43 L2 sequences aligned with MAFFT.
+Blue node labels show `UFboot >= 95` (`100` for BPV1-BPV2); branch lengths are in
+substitutions per site.
 
 ### Additional exploratory analyses
 
 To explore compositional similarities among the 18 contigs, normalized
 frequencies of all 64 possible trinucleotides (3-mers), GC content, and
 log10-transformed k-mer coverage were standardized and combined for a
-two-dimensional UMAP embedding [McInnes et al. 2018]. The analysis used a Euclidean distance
-metric, a minimum distance of 0.15, six nearest neighbours, and a random
-seed of 42. Points were coloured by annotated organism and scaled by
+two-dimensional UMAP embedding [McInnes et al. 2018]. The analysis used a 
+Euclidean distance metric, a minimum distance of 0.15, six nearest neighbours, 
+and a random seed of 42. Points were coloured by annotated organism and scaled by
 contig length. This visualization provides an exploratory view of
 sequence composition and metadata; it is not, by itself, evidence of
 shared biological function or evolutionary relatedness.
@@ -203,8 +239,7 @@ biological identity and potential host association.
 ## References
 
 1.  Doorbar J, Egawa N, Griffin H, Kranjec C, Murakami I. Human
-    papillomavirus molecular biology and disease association. *Reviews
-    in Medical Virology*. 2015;25(Suppl 1):2-23.
+    papillomavirus molecular biology and disease association. *Reviews in Medical Virology*. 2015;25(Suppl 1):2-23.
     https://doi.org/10.1002/rmv.1822
 
 2.  Shen JYQ, Korobeynikov A, Chikhi R, Babaian A. Petabase-scale
@@ -233,38 +268,49 @@ biological identity and potential host association.
     https://doi.org/10.1016/S0378-1119(01)00819-8
 
 7.  Katoh K, Standley DM. MAFFT multiple sequence alignment software
-    version 7: improvements in performance and usability. *Molecular
-    Biology and Evolution*. 2013;30(4):772-780.
+    version 7: improvements in performance and usability. *Molecular Biology and Evolution*. 2013;30(4):772-780.
     https://doi.org/10.1093/molbev/mst010
 
-8.  Jones DT, Taylor WR, Thornton JM. The rapid generation of mutation
-    data matrices from protein sequences. *Bioinformatics*.
-    1992;8(3):275-282. https://doi.org/10.1093/bioinformatics/8.3.275
+8.  Minh BQ, Schmidt HA, Chernomor O, Schrempf D, Woodhams MD, von Haeseler A, Lanfear R. 
+    IQ-TREE 2: New Models and Efficient Methods for Phylogenetic Inference in the Genomic Era.
+    *Molecular Biology and Evolution*. 2020;37(5):1530-1534. https://doi.org/10.1093/molbev/msaa015
 
-9.  Altschul SF, Gish W, Miller W, Myers EW, Lipman DJ. Basic local
+9.  Hoang DT, Chernomor O, von Haeseler A, Minh BQ, Vinh LS. UFBoot2: Improving the Ultrafast 
+    Bootstrap Approximation. *Molecular Biology and Evolution*. 2018;35(2):518-522. 
+    https://doi.org/10.1093/molbev/msx281
+    
+10. Wang LG, Lam TTY, Xu S, Dai Z, et al. treeio: an R package for phylogenetic tree input 
+    and output with richly annotated and associated data. *Molecular Biology and Evolution*. 
+    2020;37(2):599-603. https://doi.org/10.1093/molbev/msz240
+
+11. Xu S, Dai Z, Guo P, Fu X, Liu S, Zhou L, et al. ggtreeExtra: Compact visualization of
+    richly annotated phylogenetic data. *Molecular Biology and Evolution*. 2021;38(9):4039-4042. 
+    https://doi.org/10.1093/molbev/msab166
+
+12. Altschul SF, Gish W, Miller W, Myers EW, Lipman DJ. Basic local
     alignment search tool. *Journal of Molecular Biology*.
     1990;215(3):403-410. https://doi.org/10.1016/S0022-2836(05)80360-2
 
-10. Abramson J, Adler J, Dunger J, et al. Accurate structure prediction
+13. Abramson J, Adler J, Dunger J, et al. Accurate structure prediction
     of biomolecular interactions with AlphaFold 3. *Nature*.
     2024;630:493-500. https://doi.org/10.1038/s41586-024-07487-w
 
-11. McInnes L, Healy J, Melville J. UMAP: Uniform Manifold Approximation
+14. McInnes L, Healy J, Melville J. UMAP: Uniform Manifold Approximation
     and Projection for Dimension Reduction. 2018. arXiv:1802.03426.
     https://arxiv.org/abs/1802.03426
     
-12. van Kempen M, Kim S, Tumescheit C, Mirdita M, Lee J, Gilchrist CLM, Söding J, 
+15. van Kempen M, Kim S, Tumescheit C, Mirdita M, Lee J, Gilchrist CLM, Söding J, 
     and Steinegger M. Fast and accurate protein structure search with Foldseek. 
-    Nature Biotechnology, 2023.   
+    *Nature Biotechnology*, 2023.   
 
-13. Enemark, E. J., Chen, G., Vaughn, D. E., Stenlund, A., & Joshua-Tor, L. (2000).
+16. Enemark, E. J., Chen, G., Vaughn, D. E., Stenlund, A., & Joshua-Tor, L. (2000).
     Crystal structure of the DNA binding domain of the replication initiation protein E1
-    from papillomavirus. Molecular Cell, 6(1), 149-158.
+    from papillomavirus. *Molecular Cell*, 6(1), 149-158.
 
-14. Enemark, E. J., & Joshua-Tor, L. (2006). Mechanism of DNA translocation in a
-    replicative hexameric helicase. Nature, 442(7100), 270-275.
+17. Enemark, E. J., & Joshua-Tor, L. (2006). Mechanism of DNA translocation in a
+    replicative hexameric helicase. *Nature*, 442(7100), 270-275.
     
-15. McLaughlin-Drubin ME, Münger K. The human papillomavirus E7 oncoprotein. Virology.
+18. McLaughlin-Drubin ME, Münger K. The human papillomavirus E7 oncoprotein. *Virology*.
     2009 Feb;384(2):335-44. doi:10.1016/j.virol.2008.10.006
 
 ## Viral Short Story
