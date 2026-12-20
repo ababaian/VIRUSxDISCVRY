@@ -55,9 +55,18 @@ I used `BLASTP` [Camacho et al. 2009] to compare the longest complete linear ORF
 
 Figure 1. Candidate reading frames in *Crater vitis* and predicted base pairs before and after shuffling. A. The upper 19 rows show the AUG-started candidates under the standard code. Forward candidates (F, teal) should be read from left to right, and reverse candidates (R, brown) should be read from right to left. Filled dots mark starts, ticks mark stops, and open circles mark the last base of the final whole codon in partial candidates. Labels give predicted peptide lengths, excluding the stop. The 10-aa scale bar spans 30 nt. The dashed row shows what happens if UGA encodes tryptophan (the candidate starting at nt 113 continues to the same stop as F11). None of these candidates is a confirmed CDS. B. Each dot marks a predicted base pair. Above the diagonal, the two teal bands each lead to a hairpin in *Crater vitis*. The earlier base is on the horizontal axis. I swapped the axes for the first dinucleotide shuffle (brown) so its 12 hairpins appear below the diagonal.
 
-I tested if the ORF lengths produced with code 4 and predicted folding energy were unusual compared with shuffles that preserved dinucleotide counts alongside the first and last bases. I generated these controls using a last-exit tree method [Jiang et al. 2008]. For each sequence, I scanned both strands for the longest complete linear ORF, from AUG to the first in-frame stop. For the code-4 ORF test, I also shuffled within consecutive 100-nt and 50-nt blocks, preserving dinucleotide counts and the first and last bases of each block.
+I scanned the contig and the same 9,999 whole-contig shuffles under the standard code and then with each stop codon treated as coding in turn. I generated the shuffles using a last-exit tree method [Jiang et al. 2008] that preserved dinucleotide counts and the first and last bases. For each sequence, I scanned both strands for the longest complete linear ORF, from AUG to the first in-frame stop. I tested this maximum, not the 163-aa increase in length of the ORF starting at nt 113. To calculate each one-sided *p*-value, I added one to the number of shuffles that matched or exceeded the observed maximum and divided by 10,000.
 
-Of 9,999 whole-contig shuffles, 8,007 had a complete standard-code ORF at least 36 aa long, whereas only 92 had a code-4 ORF at least 177 aa long (one-sided plus-one *p* = 0.8008 and 0.0093). For code 4, the *p*-values remained low when I shuffled within 100-nt or 50-nt blocks (*p* = 0.0146 and 0.0210). I chose to investigate this ORF after noticing its length, so I consider these comparisons exploratory. They do not establish that code 4 applies or that the RNA produces a protein.
+| Stop treated as coding | Observed maximum (aa) | Median of shuffled maxima (aa) | Shuffled maxima ≥ observed maximum | *p* |
+|---|---:|---:|---:|---:|
+| None (code 1) | 36 | 49 | 8,007 | 0.8008 |
+| UGA (code 4) | 177 | 77 | 92 | 0.0093 |
+| UAA | 73 | 74 | 5,144 | 0.5145 |
+| UAG | 36 | 57 | 8,977 | 0.8978 |
+
+All three changes raised the median in the shuffles. The increase was nearly as large for UAA as for UGA. Only the 177-aa ORF under code 4 was unusually long compared with shuffles scanned under the same rule.
+
+For code 4, the *p*-values remained low when I shuffled within consecutive 100-nt or 50-nt blocks (*p* = 0.0146 and 0.0210, respectively). Each of the 4,999 shuffles per block size preserved dinucleotide counts and the first and last bases of each block. I chose to investigate this ORF after noticing its length, so I consider these comparisons exploratory. They do not establish that code 4 applies or that the RNA produces a protein.
 
 ### An Unbranched Fold in *Crater vitis*
 
