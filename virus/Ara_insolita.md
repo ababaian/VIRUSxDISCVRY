@@ -8,7 +8,7 @@ https://drive.google.com/drive/folders/18806iXQdNeQw2C4onYieBkOc8OnFe56d?usp=sha
 
 **Ara** refers to a constellation, while *insolita* is a feminine Latin adjective meaning unusual or strange. The name reflects the unusual and still poorly characterized nature of this candidate genetic element.
 
-![Cover art for Ara insolita](images/cover_art.png)
+![Cover art for Ara insolita](img/Ara_insolita/cover_art.png)
 
 *Cover artwork generated with AI assistance (Gemini).*
 
@@ -171,7 +171,7 @@ The following interpretations were considered but are not supported by the avail
 
 To further characterize the assigned element, its predicted open reading frames and RNA secondary structure were examined using computational tools. The following figures summarize the predicted genomic organization and RNA structural features of the 525-nt sequence.
 
-![**Figure 3A. Predicted open reading frames and restriction sites across Cluster 240857**](images/figure3A_ORF_map.png)
+![**Figure 3A. Predicted open reading frames and restriction sites across Cluster 240857**](img/Ara_insolita/figure3A_ORF_map.png)
 
 Linear computational map of the 525-nt assigned sequence, `SRR18360455_212297` (55.62% GC), showing the 15 candidate open reading frames (ORFs) predicted using NCBI ORFfinder (Genetic Code 11, with ATG and alternative start codons; Rombel et al., 2002). Green bars indicate predictions on the positive (+) strand, while blue bars indicate predictions on the negative (−) strand. Single restriction sites for StuI (211–216 nt), KpnI (388–393 nt), and AvrII (494–499 nt) are also indicated. ORF4, ORF7, and ORF8 extend beyond the submitted sequence boundaries and are classified as boundary-incomplete predictions. These computational predictions do not establish in vivo protein expression or biological function.
 
@@ -199,22 +199,22 @@ Summary of the 15 candidate ORFs identified in Cluster 240857 index contig `SRR1
 | ORF1 | + | 1 | 4..36 | 33 | 10 | Complete within contig |
 | ORF13 | − | 3 | complement(365..397) | 33 | 10 | Complete within contig |
 
-![**Figure 3B. Predicted RNA secondary structure of Cluster 240857**](images/figure3B_RNAfold_structure.png)
+![**Figure 3B.** Predicted RNA secondary structure](img/Ara_insolita/figure3B_RNAfold_structure.png)
 
 The 525-nt sequence was analysed using RNAfold (ViennaRNA; Lorenz et al., 2011). The predicted minimum free energy (MFE) was −252.70 kcal/mol, with an ensemble free energy of −259.85 kcal/mol and ensemble diversity of 44.32. The predicted structure displays an elongated, rod-like arrangement of paired and unpaired regions. This is an in silico thermodynamic prediction and does not confirm the RNA's structure in vivo or establish its biological function.
 
-![**Figure 3C. Predicted RNA base-pairing probabilities for Cluster 240857**](images/figure3C_RNAfold_dotplot.png)
+![**Figure 3C.** RNAfold dot plot](img/Ara_insolita/figure3C_RNAfold_dotplot.png)
 
 The RNAfold dot plot displays predicted base-pairing interactions across nucleotide positions 1–525, representing alternative pairing possibilities within the predicted RNA structural ensemble. The plot complements the minimum-free-energy structure by illustrating variation in predicted base-pairing probabilities (Lorenz et al., 2011; Hofacker, 1994). These interactions are computational predictions and have not been experimentally validated.
 
 #### Additional Protein Structure Predictions (AlphaFold)
 *AI visualization disclosure: Protein structure predictions and associated confidence metrics for ORF4 and ORF8 were generated using the AlphaFold Server (AlphaFold 3; Abramson et al., 2024). Google Gemini was subsequently used to create the visual presentation of these results using the AlphaFold outputs and my own design instructions and image title.*
 
-![**Figure 3D. AlphaFold-predicted structure and confidence assessment of ORF4**](images/figure3D_ORF4_AlphaFold.png)
+![**Figure 3D.** AlphaFold prediction for ORF4](img/Ara_insolita/figure3D_ORF4_AlphaFold.png)
 
 AlphaFold Server prediction for ORF4 (161 amino acids), showing the predicted three-dimensional protein structure coloured by per-residue predicted Local Distance Difference Test (pLDDT) confidence (left) and the corresponding Predicted Aligned Error (PAE) plot (right; Abramson et al., 2024). The reported pTM score was 0.15, indicating low confidence in the overall predicted fold. The PAE plot shows substantial uncertainty in the relative positioning of residues across the protein. ORF4 is also boundary-incomplete in the original sequence. This computational prediction is inconclusive and does not establish in vivo protein folding or biological function.
 
-![**Figure 3E. AlphaFold-predicted structure and confidence assessment of ORF8**](images/figure3E_ORF8_AlphaFold.png)
+![**Figure 3E.** AlphaFold prediction for ORF8](img/Ara_insolita/figure3E_ORF8_AlphaFold.png)
 
 AlphaFold Server prediction for ORF8 (174 amino acids), showing the predicted three-dimensional protein structure coloured by per-residue pLDDT confidence (left) and the corresponding PAE plot (right; Abramson et al., 2024). The reported pTM score was 0.24, indicating low confidence in the overall predicted fold. Although some regions show higher local confidence, substantial uncertainty remains in the relative positioning of residues across the protein. ORF8 is also boundary-incomplete in the original sequence. This computational prediction is inconclusive and does not establish in vivo protein folding or biological function.
 
