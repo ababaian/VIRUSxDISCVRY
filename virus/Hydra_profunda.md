@@ -280,7 +280,7 @@ associated with *Bathymodiolus japonicus*, predicted in AlphaFold3
 
 ![Hammerhead type III ribozymes of the novel Kolmiovirus element *Hydra profunda* associated with *Gigantidas platifrons*](img/Hydra_profunda/ribozymes_Gigantidas.png)
 **Figure 10**: Structure of hammerhead type III ribozymes of the delta-like virus 
-(Kolmioviridae, KoV) *Hydra profunda* associated with *Bathymodiolus japonicus*.
+(Kolmioviridae, KoV) *Hydra profunda* associated with *Gigantidas platifrons*.
 The position of the depicted ribozymes in the genome in shown in Figure 1. The 
 position in the genome and the initial structure in the dot-bracket format was 
 predicted by the INFERNAL Ribozyme search, using the pre-build calibrated covariance
@@ -424,6 +424,9 @@ Sun, Y., Wang, M., Zhong, Z., Chen, H., Wang, H., Zhou, L., Cao, L., Fu, L., Zha
 Tame, A., Maruyama, T., Ikuta, T., Chikaraishi, Y., Ogawa, N. O., Tsuchiya, M., Takishita, K., Tsuda, M., Hirai, M., Takaki, Y., Ohkouchi, N., Fujikura, K., & Yoshida, T. (2023). mTORC1 regulates phagosome digestion of symbiotic bacteria for intracellular nutritional symbiosis in a deep-sea mussel. Science Advances, 9(34), eadg8364. https://doi.org/10.1126/sciadv.adg8364
 
 Ward, M. E., Shields, J. D., & Van Dover, C. L. (2004). Parasitism in species of Bathymodiolus (Bivalvia: Mytilidae) mussels from deep-sea seep and hydrothermal vents. Diseases of Aquatic Organisms, 62(1–2), 1–16. https://doi.org/10.3354/dao062001
+
+Yang, Y., Delcourte, L., Van Belleghem, C., Fonte, S., Gerard, K., Baconnais, S., Callon, M., Le Cam, E., Fogeron, M., Levrero, M., Faivre-Moskalenko, C., Böckmann, A., & Lecoq, L. (2025). Structure and nucleic acid interactions of the SΔ60 domain of the hepatitis delta virus small antigen. Proceedings of the National Academy of Sciences of the United States of America, 122(19), e2411890122.
+https://doi.org/10.1073/pnas.2411890122
 
 Yao, L., Jia, Y., Xia, J., Xu, R., Bai, C., Xu, T., & Zhang, Q. (2026). Covert mortality nodavirus identified as a new causative agent in bivalves. Aquaculture, 613, 743405. https://doi.org/10.1016/j.aquaculture.2025.743405
 
