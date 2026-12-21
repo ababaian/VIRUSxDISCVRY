@@ -1,7 +1,7 @@
 # Mussel Memory: A Novel Kolmiovirus *Hydra profunda* Flexes Its Viral Mussels in Deep-sea Bivalves
 written by: [nseneklova](https://github.com/nseneklova)
 
-[YouTube/Video Link to the presentation video](https://videolink.goes.here)
+[YouTube/Video Link to the presentation video]
 
 ### Hydra profunda
 *The genus name, Hydra, derives from the Greek hýdra (ὕδρα), meaning “water serpent,” and alludes to the aquatic hosts and the multi-headed serpent of Greek mythology, whose breath, blood and scent were deadly. This references the killing potential of delta viruses. The species epithet, profunda, is the feminine form of the Latin profundus, meaning “deep,” in reference to the deep-sea mussels in which the element occurs. Together, the name means “deep water serpent,” reflecting the element’s habitat and potentially harmful association with its hosts.*
