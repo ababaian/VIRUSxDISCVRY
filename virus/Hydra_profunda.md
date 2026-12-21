@@ -168,7 +168,7 @@ Because ORF 2 in SRR15274834_2691 lacked an in-frame stop codon at the 3′ cont
 boundary and kolmioviruses possess circular RNA genomes [Magnius et al., 2018; Kuhn et al., 2024],
 I hypothesized that the $\delta$Ag coding sequence spanned the arbitrary linearization break point
 of both contigs. To test this, I concatenated each contig end-to-end (doubled FASTA sequences)
-and repeated ORF prediction (code documented in Final_project_Seneklova.Rmd). This recovered
+and repeated ORF prediction. This recovered
 the complete, uninterrupted 194-aa $\delta$Ag coding sequence in both contigs, confirming
 with high confidence that both assemblies represent complete circular genomes.
 
