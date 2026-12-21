@@ -2,13 +2,13 @@
 
 ### Video Thumbnail
 
-[Video thumbnail](/img/Hydra_profunda/thumbnail.png) 
+[Video thumbnail](../img/Hydra_profunda/thumbnail.png) 
 
 
 ### Video Description
 
 presented by: [Nikola Seneklova](https://github.com/nseneklova)
-project link: [project link](https://github.com/ababaian/VIRUSxDISCVRY/virus/Hydra_profunda.md)
+project link: [project link](https://github.com/ababaian/VIRUSxDISCVRY/blob/main/virus/Hydra_profunda.md)
 
 
 Mussel Memory: Discovering Hydra profunda, the First Deep-Sea Mussel Kolmiovirus
@@ -43,6 +43,6 @@ For decades, Hepatitis Delta Virus (HDV) was thought to be a human-exclusive pat
 • Zuccola et al. (1998) Structure & Itskanov et al. (2026) PNAS – Structural basis of δAg oligomerization and RNP assembly
 • Miyata et al. (2026) bioRxiv – Novel kolmioviruses in diverse invertebrates
 
-🔗 Project Repository: https://github.com/ababaian/VIRUSxDISCVRY/Hydra_profunda.md
+🔗 Project Repository: https://github.com/ababaian/VIRUSxDISCVRY/blob/main/virus/Hydra_profunda.md
 
 #VirusDiscovery #Virology #Bioinformatics #DeepSea #Kolmioviridae #Ribozyviria #Metatranscriptomics #AlphaFold3 #ScienceCommunication
