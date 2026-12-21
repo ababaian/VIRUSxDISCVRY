@@ -69,19 +69,30 @@ screening of the raw library was not performed, taxonomy not recorded).
 
 ![Distribution of g02_sf4 contigs across sample types](img/Taurus_lacteus/ecology_distribution.png)
 
-**Figure 1A.** Distribution of the 18 g02_sf4 contigs across annotated
-sample types. Milk-associated samples accounted for 13 contigs, followed
+**Figure 1A. Distribution of the 18 g02_sf4 contigs across annotated sample types.** 
+Milk-associated samples accounted for 13 contigs, followed
 by skin (three), bovine-associated samples (one), and sediment (one).
 Counts represent contigs rather than independent biological samples.
 
 ![Contig length versus k-mer coverage](img/Taurus_lacteus/contig_length_coverage.png)
 
-**Figure 1B.** Relationship between contig length and k-mer coverage
-across the g02_sf4 cluster. Each point represents one contig and is
+**Figure 1B. Relationship between contig length and k-mer coverage across the g02_sf4 cluster.** 
+Each point represents one contig and is
 coloured by annotated sample type. Contig length showed a strong
 positive Spearman correlation with k-mer coverage (ρ = 0.903, p = 2.898*
 10e-7; n = 18). This association describes the dataset and does not
 independently establish assembly completeness or sequence validity.
+
+![World Map and Timeline](img/Taurus_lacteus/worldmap_timeline.png)
+
+**Figure 1C. Geographic provenance and SRA release timeline of g02_sf4 runs.**
+(A) World map showing sequencing center locations for the 16 dairy- and bovine-associated 
+runs (Teagasc, Ireland, n = 13; SVA, Sweden, n = 2; University of Minnesota, USA, n = 1) 
+and the BioSample sampling coordinates for the single deep-sea sediment virome (SRR25655902; 
+MNR, China/NW Pacific, n = 1), as BioSample country fields were blank for most runs. 
+Point color denotes annotated sample source and point size scales with the number of SRA runs. 
+(B) SRA release dates (2020-2023) ordered by BioProject and shaped by sequencing instrument. 
+Slight vertical jitter is applied to separate runs released on the same date.
 
 ### Papillomavirus-like sequence annotation
 
