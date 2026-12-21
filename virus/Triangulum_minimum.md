@@ -1,7 +1,6 @@
 # The Triangulum inequality: Deltavirus ribozymes without a delta antigen in an *Aedes albopictus* metatranscriptome
 written by: [Melody Mo](https://github.com/mxiimy)
 
-
 ### *Triangulum minimum*
 *Genus* Triangulum, *the triangle, because the family this element appears to belong
 to is* **Kolmioviridae**, *from the Finnish* kolmio, *triangle, itself a translation
@@ -139,7 +138,7 @@ bits), so the insect members of the realm are also its most divergent. An
 insect-associated element that is hard to detect with HDV-trained models is the
 expected shape of the problem, not an anomaly.
 
-![](img/Triangulum_minimum/f1_genome_lengths.png)
+![Figure 1. Ribozyvirus genome lengths in RefSeq](img/Triangulum_minimum/f1_genome_lengths.png)
 
 **Figure 1. Every ribozyvirus genome in RefSeq, ordered by length.** The known realm
 occupies a narrow band from 1,547 nt (*Chusan Island toad virus 1*) to 1,735 nt. My
@@ -147,7 +146,7 @@ element at 1,438 nt falls below all 22, by 109 nt.
 
 ### Why a ribozyme on each strand is the realm's defining feature
 
-![](img/Triangulum_minimum/f7_biology_schematic.png)
+![Figure 2. Rolling-circle replication and ribozyme self-cleavage](img/Triangulum_minimum/f7_biology_schematic.png)
 
 **Figure 2.** Rolling-circle replication produces a head-to-tail multimer of both
 strands, so each strand needs its own self-cleaving ribozyme to release unit-length
@@ -181,7 +180,7 @@ fold and the one minimal constructs truncate, so this is not disqualifying — b
 the one measurement on which my element sits outside the range of every recognised
 member.
 
-![](img/Triangulum_minimum/f5_site_significance.png)
+![Figure 3. Ribozyme site scores against structure-matched controls](img/Triangulum_minimum/f5_site_significance.png)
 
 **Figure 3. Both ribozyme sites beat every structure-matched control.** A rod
 resembles its own reverse complement, so a minus-strand "hit" can be an artefact of
@@ -192,7 +191,7 @@ give p = 0.005 and 0.015.
 
 ### The protein is not a recognisable delta antigen
 
-![](img/Triangulum_minimum/f4_phmmer_loo.png)
+![Figure 4. Leave-one-out phmmer protein evidence](img/Triangulum_minimum/f4_phmmer_loo.png)
 
 **Figure 4. The protein evidence, with a working positive control.** Leave-one-out
 `phmmer` [Eddy 2011]: each of the 24 known delta antigens queried against the other
@@ -210,7 +209,7 @@ own family at 143-907 — three independent methods agree: ORF7 is not a recogni
 delta antigen. That is the central tension of this element, ribozyme evidence as
 strong as a recognised ribozyvirus and protein evidence weaker than any of them.
 
-![](img/Triangulum_minimum/f3_negative_controls.png)
+![Figure 5. Interpretability of the negative results](img/Triangulum_minimum/f3_negative_controls.png)
 
 **Figure 5. Which of my negative results are interpretable.** Every method that
 returned nothing, set beside what the same method did on a sequence it should have
@@ -248,7 +247,7 @@ Obelisk, and that had to be excluded rather than assumed away.
 
 ### Virus Genome
 
-![](img/Triangulum_minimum/f8_genome_map.png)
+![Figure 6. Genome organisation of Triangulum minimum](img/Triangulum_minimum/f8_genome_map.png)
 
 **Figure 6. Genome organisation of *Triangulum minimum*.** The 1,438 nt circular
 genome is shown linearised from the deposited start. *Bottom:* each arc joins one of
@@ -271,7 +270,7 @@ scale for ORFs is the upper axis, at one third of the nucleotide scale. ORF7 is 
 truncated: both have an internal ATG start and an in-frame stop, so both are
 CDS-complete on this circular sequence.
 
-![](img/Triangulum_minimum/f9_circular_rod.png)
+![Figure 7. The rod structure drawn on the circle](img/Triangulum_minimum/f9_circular_rod.png)
 
 **Figure 7. The same structure drawn on the circle.** Every chord is one predicted
 base pair. In a branched RNA, chords form separate nested clusters; here they run
@@ -279,15 +278,14 @@ almost parallel straight across the circle, which is what an unbranched rod look
 like in this projection. The two ribozyme sites (red) sit close together on the
 circle but on opposite strands, and ORF7 (blue) spans the opposite face. This
 reproduces, from the dot-bracket string, the view the Assiniboine Sunburst explorer
-gives for this contig; the explorer's own rendering is kept alongside this report as
-`img/Triangulum_minimum/sunburst_contig_SRR15614197_347725.pdf`.
+gives for this contig.
 
-![](img/Triangulum_minimum/rod.gif)
+![Figure 8. RNAfold layout of the circular genome](img/Triangulum_minimum/rod.gif)
 
 **Figure 8. The rod as folded.** `RNAfold` layout of the circular genome, showing the
-single long helical rod with no branching and two terminal loops. Interactive version
-and full thermodynamic output:
-<https://rna.tbi.univie.ac.at//cgi-bin/RNAWebSuite/RNAfold.cgi?PAGE=3&ID=WGBw1W6C07>
+single long helical rod with no branching and two terminal loops. The sequence,
+dot-bracket structure and minimum free energy are in
+[`rnafold_circular.fold`](img/Triangulum_minimum/rnafold_circular.fold).
 
 ### Sequences
 
@@ -325,7 +323,7 @@ KEERRAKRREREEMEAEVEQS
 
 ### The ORF7 structure model, and what it is worth
 
-![](img/Triangulum_minimum/f2_alphafold_plddt.png)
+![Figure 9. AlphaFold3 confidence across ORF7](img/Triangulum_minimum/f2_alphafold_plddt.png)
 
 **Figure 9. AlphaFold3 confidence across ORF7.** All five returned models agree:
 pTM 0.27-0.28, and 67-75% of the chain called disordered. Mean pLDDT is 70.2, but the
@@ -337,16 +335,16 @@ from CA(i+4), which gives four helices (grey bands) at 33-68, 71-85, 89-95 and
 pLDDT 44.4 and bottom out at 33.0 at residue 14, while the helical core from 33
 onward never drops below 48.
 
-![](img/Triangulum_minimum/f10_orf7_structure.png)
+![Figure 10. The ORF7 model in three panels](img/Triangulum_minimum/f10_orf7_structure.png)
 
 **Figure 10. The ORF7 model, drawn three ways.** Same orientation in every panel.
 **A**, AlphaFold3 confidence on the standard palette. **B**, the four measured
 helices, with loops in grey. **C**, every lysine and arginine in blue, every
 aspartate and glutamate in red. PyMOL has no build for this machine's architecture,
 so the cartoon is not a screenshot: it is generated from the CA coordinates of
-`fold_orf_3_1_copy_model_0.cif` by `scripts/figs_struct.py`, which builds ribbon
+`fold_orf_3_1_copy_model_0.cif` by [`figs_struct.py`](img/Triangulum_minimum/scripts/figs_struct.py), which builds ribbon
 geometry after [Carson and Bugg 1986] and rasterises it with a z-buffer, Phong
-shading and screen-space ambient occlusion (`scripts/cartoon.py`). The helix
+shading and screen-space ambient occlusion ([`cartoon.py`](img/Triangulum_minimum/scripts/cartoon.py)). The helix
 boundaries drawn in **B** are measured by that script from the CA spacing,
 independently of the R code that drew Figure 9, and the two agree exactly. Every
 other figure in this report was drawn with `ggplot2` [Wickham 2016].
@@ -384,7 +382,7 @@ produces for any charged, low-complexity, helix-prone sequence given a shallow M
 which is what ORF7 has, since nothing homologous exists to align it to. Fold-level
 resemblance at this confidence cannot carry a classification.
 
-![](img/Triangulum_minimum/f11_tmalign.png)
+![Figure 11. TM-align structural comparison of ORF7](img/Triangulum_minimum/f11_tmalign.png)
 
 **Figure 11. The structural comparison has no resolving power here.** TM-score
 normalised by the longer chain, every pair run through the same code. The convention
@@ -418,7 +416,7 @@ Kempen et al. 2024] is blinder still: given HDAg's own crystal structure (1A92) 
 query against pdb100, which *contains* it, Foldseek returns 0 hits.
 
 *Method note:* the reference TM-align binary [Zhang and Skolnick 2005] could not be
-compiled in this environment, so `scripts/tmalign.py` is a numpy re-implementation of
+compiled in this environment, so [`tmalign.py`](img/Triangulum_minimum/scripts/tmalign.py) is a numpy re-implementation of
 the published heuristic. It has not been checked against the reference binary.
 Running it directly executes its self-consistency tests: a structure against itself
 scores 1.000, the score is invariant to rigid motion, it falls off smoothly as
@@ -482,7 +480,7 @@ domains as isolated monomers, the three antigens score 0.78-0.90 against each ot
 and ORF7 scores 0.50-0.58 against them: at the 0.5 fold threshold rather than above
 it.
 
-![](img/Triangulum_minimum/f12_af3_dimer.png)
+![Figure 12. AlphaFold3 homodimer predictions](img/Triangulum_minimum/f12_af3_dimer.png)
 
 **Figure 12. AlphaFold3 can only confirm a delta antigen dimer when it is handed
 one.** **A**, what the model had to work with. **B**, interface residues, defined as
@@ -559,7 +557,7 @@ result, DVRz1, is 89 columns and 22 base pairs like `RF00094`, but its effective
 sequence count is 2.99 against `RF00094`'s 1.63, i.e. roughly twice the real
 diversity.
 
-![](img/Triangulum_minimum/f6_pipeline_flowchart.png)
+![Figure 13. The DVRz1 build pipeline](img/Triangulum_minimum/f6_pipeline_flowchart.png)
 
 **Figure 13. The DVRz1 build pipeline.** Four Infernal commands, all inputs public.
 The held-out genomes (red) never enter the seed, so their scores afterwards are a
@@ -609,7 +607,7 @@ members do, not the way the control rods do. Its pair exceeds *Termite HDV-like
 virus*, *Cat Tien Odontotermes delta-like virus* and *Chusan Island toad virus 1*
 outright, and sits just under *Fish HDV-like virus*.
 
-![](img/Triangulum_minimum/cm_benchmark_scatter.png)
+![Figure 14. RF00094 versus DVRz1 bit scores](img/Triangulum_minimum/cm_benchmark_scatter.png)
 
 **Figure 14.** Best bit score per sequence under `RF00094` (x) and DVRz1 (y). Dashed
 line is parity; dotted lines mark Rfam's 50-bit gathering threshold. Green points
@@ -617,7 +615,7 @@ line is parity; dotted lines mark Rfam's 50-bit gathering threshold. Green point
 the new seed makes. Red points are the four genomes held out of the seed. Grey are
 650 non-DVR control rods. My element is black.
 
-![](img/Triangulum_minimum/cm_benchmark_strands.png)
+![Figure 15. RF00094 versus DVRz1 bit scores by strand](img/Triangulum_minimum/cm_benchmark_strands.png)
 
 **Figure 15.** The same sequences plotted by strand. On best hit alone my element
 (38.7) is only 1.1 bits above the best control rod (37.6), so a single score barely
@@ -699,7 +697,7 @@ far is a bacterium. Mosquito pupae carry a microbiome. A 1,438 nt circular rod
 encoding a 161 aa protein homologous to nothing is a plausible Obelisk on its face,
 and no amount of arithmetic separates them. Two independent tests do.
 
-![](img/Triangulum_minimum/f13_obelisk.png)
+![Figure 16. The two Obelisk exclusion tests](img/Triangulum_minimum/f13_obelisk.png)
 
 **Figure 16. The two tests that exclude an Obelisk, each with its own positive
 control.** **A**, `phmmer` of ORF7 against 38,742 Oblin-1 proteins. **B**, the
@@ -873,7 +871,7 @@ and that the three experiments which would change that are all cheap.
 
 18. Zhang Y, Skolnick J (2005). TM-align: a protein structure alignment
     algorithm based on the TM-score. *Nucleic Acids Research* 33(7): 2302-2309.
-    [the heuristic re-implemented in scripts/tmalign.py]
+    [the heuristic re-implemented in img/Triangulum_minimum/scripts/tmalign.py]
 
 19. Xu J, Zhang Y (2010). How significant is a protein structure similarity with
     TM-score = 0.5? *Bioinformatics* 26(7): 889-895. [the 0.3 and 0.5
@@ -884,7 +882,7 @@ and that the three experiments which would change that are all cheap.
 
 21. Carson M, Bugg CE (1986). Algorithm for ribbon models of proteins. *Journal
     of Molecular Graphics* 4(2): 121-122. [the ribbon geometry re-implemented in
-    scripts/cartoon.py]
+    img/Triangulum_minimum/scripts/cartoon.py]
 
 22. US Environmental Protection Agency (2023). EPA Registers Novel Pesticide
     Technology for Potato Crops. Registration of ledprona (product Calantha),

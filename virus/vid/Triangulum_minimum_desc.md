@@ -2,7 +2,7 @@
 
 ### Video Thumbnail
 
-[Video thumbnail](img/Triangulum_minimum/thumbnail.png)
+![Video thumbnail](../img/Triangulum_minimum/thumbnail.png)
 
 
 ### Video Description
