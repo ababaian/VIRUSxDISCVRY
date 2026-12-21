@@ -16,7 +16,7 @@ as `/virus/vid/<virus_name>_desc.md`}
 
 Flying closer to the Volans diptera, by looking into viroid-like elements found in Oriental Fruit flies.
 
-This video discusses the investigation into an unknown new element, also using tools including BLAST, ORFs, genome mapping, and AlphaFold3 to investigate Volans diptera, a SRR77008952 viroid-like contig found with Oriental Fruit flies in a heat-hardening study. 
+This video discusses the investigation into an unknown new element, also using tools including BLAST, ORFs, genome mapping, and AlphaFold3 to investigate Volans diptera, a SRR7700895_11366 viroid-like contig sequence found with Oriental Fruit flies in a heat-hardening study. 
 
 
 presented by: [Sarah Murray](https://github.com/murra341)
