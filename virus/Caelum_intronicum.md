@@ -90,7 +90,7 @@ I wondered whether the single T-to-C difference in my assembled sequence was pec
 | Original study (`PRJNA691980`) | 2 | 5 | 7 |
 | All other projects | 36 | 198 | 234 |
 
-After leaving the original study out, 198 of 234 near-reference contigs (84.6%) carried C. Those 198 came from 189 BioSamples across 30 BioProjects. That makes an error confined to the original assembly a less convincing explanation. This percentage describes selected assemblies. The data do not identify independent animals, measure a population allele frequency or establish whether the C originated in genomic DNA. [Summary by study group](img/Caelum_intronicum/data/intron_site_summary.csv) · [Near-reference sequences and accession IDs](img/Caelum_intronicum/data/near_reference_contigs.csv.gz)
+After leaving the original study out, 198 of 234 near-reference contigs (84.6%) carried C. Those 198 came from 189 BioSamples across 30 BioProjects. That makes an error confined to the original assembly a less convincing explanation. This percentage describes selected assemblies. The data do not identify independent animals, measure a population allele frequency or establish whether the C originated in genomic DNA. [Summary by study group](img/Caelum_intronicum/data/intron_site_summary.csv) · [Near-reference sequences and accession IDs](img/Caelum_intronicum/data/near_reference_contigs.csv)
 
 <details>
 <summary>Repeat the site count in R</summary>
@@ -99,7 +99,7 @@ Run in the same asset directory used for the FASTA comparison above. Each row re
 
 ```r
 library(Biostrings)
-near <- read.csv("data/near_reference_contigs.csv.gz")
+near <- read.csv("data/near_reference_contigs.csv")
 ref <- as.character(readDNAStringSet("data/host_NISCH_intron.fa")[[1]])
 strand_seq <- near$sequence
 reverse <- near$strand == "-"
