@@ -45,7 +45,7 @@ Specifically, 6 contigs are 666 nucleotides long, including my specific sequenci
 
 
 
-![Genome visualization](genome.png)
+![Genome visualization](img/Volans_diptera/genome.png)
 Figure 1: Image of predicted 'genome' organization of the Volans diptera, the 666-nculeotide long sequence associated with Bactrocera dorsalis
 
 
@@ -56,7 +56,7 @@ Figure 1: Image of predicted 'genome' organization of the Volans diptera, the 66
 
 
 
-![ORF visualization](ORFviewer.png)
+![ORF visualization](img/Volans_diptera/ORFviewer.png)
 Figure 2: Image of predictied open reading frames for the Volans diptera, the 666-nculeotide long sequence associated with Bactrocera dorsalis; 3 different open reading frames, ORF1, ORF2, and ORF3, were determined
 
 
@@ -80,7 +80,7 @@ The 10 observations made of SRR7700895_11366 sequence are 1) the representative 
 ### Other (bonus) sections
 
 
-![BLAST visualization](blast.png)
+![BLAST visualization](img/Volans_diptera/blast.png)
 Figure 3: Results of BLAST Sequencing Search for Volans diptera, the 666-nculeotide long sequence associated with Bactrocera dorsalis
 
 
@@ -91,7 +91,7 @@ NCBI nucleotide BLAST is a dataset that can be used to look for a previously ide
 
 
 
-![AlphaFold3 visualization](af3.png)
+![AlphaFold3 visualization](img/Volans_diptera/af3.png)
 Figure 4: Results of the AlphaFold3 DNA structure prediction of the Volans diptera, the 666-nculeotide long sequence associated with Bactrocera dorsalis
 
 
