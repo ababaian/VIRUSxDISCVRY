@@ -1,7 +1,6 @@
 # The Triangulum inequality: Deltavirus ribozymes without a delta antigen in an *Aedes albopictus* metatranscriptome
 written by: [Melody Mo](https://github.com/mxiimy)
 
-[YouTube/Video Link to your presentation video](https://videolink.goes.here)
 
 ### *Triangulum minimum*
 *Genus* Triangulum, *the triangle, because the family this element appears to belong
