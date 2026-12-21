@@ -1,11 +1,11 @@
 # Slipping Through the Net: Uncovering a conserved Ambivirus protein with a Polymerase-Palm-like Fold
 
 [Jean Jung](https://github.com/jevanretias)
-ChatGPT was used to help generate the illustrations, analyse the data, and debugging.
+ChatGPT was used to help generate the illustrations, analyse the data, and debugging the code.
 
-![Cover illustration showing oyster mushrooms beneath the stars of Reticulum.](img/Reticulum_mycelii/report_cover.png)
+![Cover illustration showing oyster mushrooms beneath the stars of Reticulum.](img/Reticulum_mycelii/report_cover.jpg)
 
-[Watch the symposium talk](https://gitlab.ccbr.utoronto.ca/jungjea1/final-project/-/blob/dd2c0d513c9283e752f3f03f92c449e70b9e4592/video/Screen%20%26%20Camera%20Recording%20-%20Dec%2011%2C%202026.mp4) or [read the video abstract](vid/Reticulum_mycelii_desc.md).
+[Watch the symposium talk on YouTube](https://youtu.be/x9mBDYFSZcg) or [read the video abstract](vid/Reticulum_mycelii_desc.md).
 
 *Reticulum mycelii* is the name I gave CK1. *Reticulum*, the constellation named for a net, recalls both fungal mycelial networks and a gene that slipped through the net of a database annotation.
 
@@ -113,8 +113,10 @@ A reader relying on the SBX coding annotation alone could easily overlook this s
 ### The Paper from 2126
 
 *Genre: Time-travel science fiction with academic satire*
-
-Three months after a drop of Sample 31337 landed on Artem’s sneaker, the laboratory printer, which had been broken for two weeks, suddenly came to life.
+```text
+Three months after a drop of Sample 31337 landed on Artem’s sneaker, the
+laboratory printer, which had been broken for two weeks, suddenly came to
+life.
 
 Jean picked up the manuscript.
 
@@ -132,35 +134,41 @@ She immediately called Artem.
 
 Ten minutes later, Artem was standing beside her.
 
-**CK1 was discovered in RNA sequencing data from a study of oyster mushroom cap colour.**
+CK1 was discovered in RNA sequencing data from a study of oyster mushroom
+cap colour.
 
 “Well,” Artem said, “at least nobody scooped us.”
 
 Jean continued reading.
 
-**The CK1 sequence was 4838 nucleotides long.**
+The CK1 sequence was 4838 nucleotides long.
 
-**Its two large open reading frames, ORF A and ORF B, lay on opposite strands.**
+Its two large open reading frames, ORF A and ORF B, lay on opposite strands.
 
-The acknowledgements occupied seven pages, thanking the University of Mars, the Lunar Genome Institute, and several generations of graduate students.
+The acknowledgements occupied seven pages, thanking the University of Mars,
+the Lunar Genome Institute, and several generations of graduate students.
 
 “Looks like we got funding,” Artem said.
 
 Jean turned to the results.
 
-**The original publication describing PoAV3-SBX reported both genes, but its GenBank record annotated only the polymerase.**
+The original publication describing PoAV3-SBX reported both genes, but its
+GenBank record annotated only the polymerase.
 
-**The ORF B proteins of CK1 and PoAV3-SBX shared identical amino acids at 589 of 651 aligned positions.**
+The ORF B proteins of CK1 and PoAV3-SBX shared identical amino acids at 589
+of 651 aligned positions.
 
 Jean skipped to the conclusion.
 
-A century of scientific progress. Humanity had colonized Mars, commercialized nuclear fusion, and resurrected the woolly mammoth.
+A century of scientific progress. Humanity had colonized Mars,
+commercialized nuclear fusion, and resurrected the woolly mammoth.
 
 Yet the conclusion read:
 
-*The molecular function of ORF B remains unknown.*
+The molecular function of ORF B remains unknown.
 
-In the supplementary materials, Jean discovered that 47 PhD students had worked on ORF B over the past century.
+In the supplementary materials, Jean discovered that 47 PhD students had
+worked on ORF B over the past century.
 
 “What happened to them?”
 
@@ -171,5 +179,6 @@ Artem checked the list.
 “There's an ORF C?”
 
 “No. That's the next grant.”
+```
 
-![Illustrated poster for The Paper from 2126](img/Reticulum_mycelii/short_story_2126.png)
+![Illustrated poster for The Paper from 2126](img/Reticulum_mycelii/short_story_2126.jpg)
