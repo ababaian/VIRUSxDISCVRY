@@ -2,7 +2,7 @@
 
 ### Video Thumbnail
 
-[Video thumbnail](../img/Hydra_profunda/thumbnail.png) 
+[Video thumbnail](/img/Hydra_profunda/thumbnail.png) 
 
 
 ### Video Description
