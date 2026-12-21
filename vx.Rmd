@@ -230,7 +230,7 @@ Guiding questions:
 - How can you measure and quantify your observations. More importantly, how do 
   you translate this into a hypothesis?
 - What is exciting or unique about the biology of these samples?
------------
+
 ```
 # Example Answer
 **Identification of a T. gondii-associated viral sequence**
@@ -341,7 +341,7 @@ AWEQLRFADKLALINQRTEYISVGSAVQAVMRPYIFRDILFPEMSAKHGICPFRTKAYANLHWKRRFERF
 YSAVEGFLSKSEEAREQINSVSESEMDSLHERILSIMEDPSRPDIHREVVFLPRKVVFTETLCTLQLPGI
 Y
 ```
----------------
+
 **A.** TODO (250 words max, figures unrestricted, data unrestricted)
 
 ## Question 3 : Interrogate the Element `(20 points)` --------------------------
@@ -367,7 +367,7 @@ List or write short sentences describing those features here. Examples are:
 - ...
 ```
 
-**A.** 
+**A.** TODO
 
 **Q.** `(10 points)`  Create a figure(s) visualizing your element "genome" (see 
 papers for examples/inspiration). The figure should capture the *key genomic*
