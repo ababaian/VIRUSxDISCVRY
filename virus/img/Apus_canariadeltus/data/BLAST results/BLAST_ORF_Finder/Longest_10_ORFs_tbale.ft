@@ -1,0 +1,31 @@
+>Sequence
+431	3	CDS
+			protein_id	lcl|ORF26
+			product	unnamed protein
+59	418	CDS
+			protein_id	lcl|ORF5
+			product	unnamed protein
+390	169	CDS
+			protein_id	lcl|ORF22
+			product	unnamed protein
+610	350	CDS
+			protein_id	lcl|ORF18
+			product	unnamed protein
+434	598	CDS
+			protein_id	lcl|ORF6
+			product	unnamed protein
+475	684	CDS
+			protein_id	lcl|ORF1
+			product	unnamed protein
+830	1060	CDS
+			protein_id	lcl|ORF7
+			product	unnamed protein
+1595	915	CDS
+			protein_id	lcl|ORF24
+			product	unnamed protein
+1251	1667	CDS
+			protein_id	lcl|ORF14
+			product	unnamed protein
+1306	1602	CDS
+			protein_id	lcl|ORF4
+			product	unnamed protein
