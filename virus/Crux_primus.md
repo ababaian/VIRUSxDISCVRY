@@ -14,49 +14,48 @@ Obelisks are recently characterized circular, viroid-like RNA elements that enco
 
 ## Results
 
-### Ecology
+### Ecological characterization of the *Crux* family of Obelisks
 
-
-| SRA run | BioSample | BioProject | Source | Publication | Sample Description |
-| :---- | :---- | :---- | :---- | :---- | :---- |
-| SRR5892184 | SAMN07440164 | PRJNA396840 | Metatranscriptomic | Belstrøm et al. 2017 | Saliva of patients with periodontitis and dental caries |
-| SRR12205450 | SAMN15515264 | PRJNA645724 | Transcriptomic | No associated publication | Blood |
-| SRR17551591 | SAMN24839556 | PRJNA796293 | Transcriptomic | Zhang et al. 2024, Zhang et al. 2022 | Gastric cancer tissues |
-| SRR23500229 | SAMN33328301 | PRJNA935801 | Metatranscriptomic | No associated publication | Nasopharyngeal metagenome of patients with SARS-CoV-2 |
+| *Crux* species | SRA run | BioSample | BioProject | Source | Publication | Sample Description |
+| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| *Crux primus* | SRR5892184 | SAMN07440164 | PRJNA396840 | Metatranscriptomic | Belstrøm et al. 2017 | Saliva from a healthy control |
+| *Crux secundus* | SRR23500229 | SAMN33328301 | PRJNA935801 | Metatranscriptomic | Chan et al. 2023 | Nasal swab from a SARS-CoV-2-positive patient  |
+| *Crux tertius* | SRR12205450 | SAMN15515264 | PRJNA645724 | Transcriptomic | No associated publication found | Blood from a 60-year-old male volunteer |
+| *Crux quartus* | SRR17551591 | SAMN24839556 | PRJNA796293 | Transcriptomic | Zhang et al. 2024, Zhang et al. 2022 | Gastric tumour tissue from a 75-year-old patient |
 
 **Table 1\.** Summary of SRA runs and associated BioProjects for contigs assigned to cluster 480353\. 
 
-#### Cluster 480353 is enriched in human-derived samples
+#### The *Crux* family is enriched in human-derived samples
 
-My assigned element is cluster 480353, represented by the centroid contig SRR5892184\_2888.
+My assigned element is cluster 480353. Its centroid contig, originally named `SRR5892184_2888`, is referred to here as *Crux primus*. Each of the four SRA runs in the cluster is likewise referred to by a species name, as listed below.
 
-The cluster contains four contigs originating from four different NCBI SRA runs, each associated with a distinct BioProject. All four SRA runs were generated from human-derived samples.
+The cluster contains four contigs from four different NCBI SRA runs, each from a different BioProject. All four runs come from human-derived samples.
 
-Three of the four datasets were collected from individuals with a disease or infection. SRR17551591 contains samples from patients with gastric cancer, SRR23500229 contains nasal swabs from patients with SARS-CoV-2, and SRR5892184 contains saliva samples from patients with periodontitis and dental caries. The remaining dataset, SRR12205450, was obtained from the blood of a 60-year-old male who was not identified as having a particular disease.
+Only two of the four come from people with a disease or infection. *Crux quartus* is a gastric tumour from a 75-year-old patient (stage T2N1M0), one of three tumour and adjacent-normal tissue pairs sequenced in that study. *Crux secundus* is a nasal swab from a patient who tested positive for SARS-CoV-2 in the USA in 2020, with a viral Ct value of 23.99.
 
-The fact that three of the four datasets are associated with diseased individuals raises the possibility that this element could be associated with certain human diseases. However, its presence in these datasets alone does not establish a causal or even a direct association with disease.
+The other two are not from diseased individuals. *Crux primus* is saliva from an orally healthy control collected in Copenhagen in 2015. It comes from a study of 30 people, 10 with periodontitis, 10 with dental caries and 10 healthy controls, but this particular sample is from one of the healthy ones. *Crux tertius* is blood from a 60-year-old male volunteer labelled "Normal-2". He was not identified as having a particular disease and is probably a control, though the project has no publication to confirm this. Its metadata also lists the isolate as a "cell line", which contradicts the blood annotation and is likely a submitter template default.
 
-SRR5892184, the SRA run from which the representative contig was identified, is associated with a publication investigating disease-associated microbiota in patients with periodontitis and dental caries \[Belstrøm et al., 2017\].
+Since two of the four datasets come from healthy or control donors, the metadata does not clearly support a disease association for this element. Its presence in these datasets alone does not establish a causal or even a direct association with disease.
 
-SRR17551591 is associated with two publications. One investigates the role of CircGLIS3 in gastric cancer progression through the miR-1343-3p/PGK1 pathway \[Zhang et al., 2024\], while the other identifies metabolism-related genes as potential therapeutic targets for gastric cancer \[Zhang et al., 2022\]. Neither SRR12205450 nor SRR23500229 appears to be associated with a publication.
+*Crux primus* is associated with a publication investigating disease-associated microbiota in patients with periodontitis and dental caries [Belstrøm et al., 2017]. *Crux secundus* is associated with a publication on a CRISPR-enhanced metagenomic sequencing test for pandemic preparedness [Chan et al., 2023]. That study sequenced nasopharyngeal swabs with and without CRISPR-based rRNA depletion, and this run is the depleted library. *Crux quartus* is associated with two publications. One investigates the role of CircGLIS3 in gastric cancer progression through the miR-1343-3p/PGK1 pathway [Zhang et al., 2024], while the other identifies metabolism-related genes as potential therapeutic targets for gastric cancer [Zhang et al., 2022]. *Crux tertius* does not appear to be associated with a publication.
 
-There is also some inconsistency in the sequencing-type metadata. Three of the four SRA runs are labelled as RNA-seq datasets. However, SRR5892184 is designated as WGS, despite its source being listed as metatranscriptomic. Examination of the associated publication revealed that both metagenomic and metatranscriptomic libraries were prepared. The WGS designation may therefore reflect a metadata misclassification.
+There is also an inconsistency in the sequencing metadata for Crux primus. The SRA record designates the sequencing strategy as WGS, despite listing the library source as metatranscriptomic. The associated publication reports that both metagenomic and metatranscriptomic libraries were prepared from each saliva sample, suggesting that the WGS designation may reflect a metadata misclassification. This interpretation is further supported by the detection of sequences assigned to an RNA virus in the SRA taxonomic analysis.
 
-Based on the available metadata and the associated publications, SRR12205450 and SRR17551591 are transcriptomic datasets, whereas SRR23500229 and SRR5892184 are metatranscriptomic datasets.
+Based on the metadata and publications, *Crux tertius* and *Crux quartus* are transcriptomic datasets: human RNA from blood and gastric tissue. The *Crux quartus* library is a circular RNA preparation, in which linear RNA is digested away. *Crux secundus* and *Crux primus* are metatranscriptomic datasets from a nasal swab and saliva, containing a mix of human and microbial RNA.
 
-#### Cluster 480353 shows signatures of an Obelisk
+#### Initial characterization identifies the *Crux* family as a candidate Obelisk family
 
 Initial BLASTn and BLASTp searches using default parameters against standard databases did not return any significant hits.
 
 I began considering the possibility that this element was an Obelisk based on its sequence characteristics and sample origins. Obelisks are small, circular, viroid-like RNA elements characterized by highly structured, rod-like RNA molecules and the presence of an encoded protein. The sequences in my cluster are approximately 1,200 nt long, have a GC content of approximately 36%, and are reported as circular. These characteristics are consistent with those described for Obelisks. Furthermore, the human-associated sample metadata made an Obelisk a plausible candidate.
 
-The absence of significant hits in the initial BLAST searches was also consistent with this possibility. Obelisks are a recently characterized group of RNA elements, and their encoded proteins can be highly divergent from proteins represented in conventional sequence databases. For example, the Logan study tested 117,838 Oblin-1 proteins against the NCBI non-redundant protein database (`nr`) and reported no significant hits \[Chikhi et al., 2025\].
+The absence of significant hits in the initial BLAST searches was also consistent with this possibility. Obelisks are a recently characterized group of RNA elements, and their encoded proteins can be highly divergent from proteins represented in conventional sequence databases. For example, the Logan study tested 117,838 Oblin-1 proteins against the NCBI non-redundant protein database (`nr`) and reported no significant hits [Chikhi et al., 2025].
 
-To investigate this possibility further, I performed BLASTn searches using the nucleotide sequences of cluster 480353 against the Obelisk nucleotide database (`s3://logan-pub/paper/Obelisk/Obelisk_DB_v1.1b_clean_nt.fasta`), using an E-value cutoff of `1e-5`. None of the cluster sequences returned significant hits. This suggests that the nucleotide sequences may be substantially divergent from those of currently catalogued Obelisks, although the absence of significant hits does not by itself establish the extent of their evolutionary divergence.
+To investigate this possibility further, I performed BLASTn searches using the nucleotide sequences of the *Crux* family against the Obelisk nucleotide database (`s3://logan-pub/paper/Obelisk/Obelisk_DB_v1.1b_clean_nt.fasta`), using an E-value cutoff of `1e-5`. No members of the family returned significant hits. This suggests that the nucleotide sequences may be substantially divergent from those of currently catalogued Obelisks, although the absence of significant hits does not by itself establish the extent of their evolutionary divergence.
 
-I then performed BLASTp searches using the primary ORFs of the cluster members against the Oblin-1 protein database (`s3://logan-pub/paper/Obelisk/12_Obelisk_Logan_Run2/Obelisk_DB_v1.1_Logan_Run_2_Oblin1.fa`), using an E-value cutoff of `1e-3`. For each cluster member, BLAST returned multiple high-scoring hits with E-values below `1e-20`. These alignments covered almost the entire length of the query protein.
+I then performed BLASTp searches using the primary ORFs of the family members against the Oblin-1 protein database (`s3://logan-pub/paper/Obelisk/12_Obelisk_Logan_Run2/Obelisk_DB_v1.1_Logan_Run_2_Oblin1.fa`), using an E-value cutoff of `1e-3`. For each cluster member, BLAST returned multiple high-scoring hits with E-values below `1e-20`. These alignments covered almost the entire length of the query protein.
 
-The strong protein-level similarity, despite the absence of detectable nucleotide-level similarity, suggests that the primary ORF encodes an Oblin-1-like protein. Together, these results provide strong evidence that cluster 480353 represents a previously uncharacterized Obelisk lineage.
+The strong protein-level similarity, despite the absence of detectable nucleotide-level similarity, suggests that the primary ORF encodes an Oblin-1-like protein. Together, these results provide strong evidence that the *Crux* family represents a previously uncharacterized Obelisk lineage.
 
 #### Related Obelisk sequences have been identified in diverse animal and environmental samples
 
@@ -68,7 +67,7 @@ Interestingly, all Obelisk hits associated with an identifiable animal host orig
 
 #### Hypothesis
 
-I hypothesize that cluster 480353 represents a relatively divergent Obelisk lineage associated with the human microbiome. Its detection in multiple human-derived datasets, together with the strong similarity of its primary ORFs to Oblin-1 proteins, supports its classification as a candidate Obelisk.
+I hypothesize that the *Crux* family represents a relatively divergent Obelisk lineage associated with the human microbiome. Its detection in multiple human-derived datasets, together with the strong similarity of its primary ORFs to Oblin-1 proteins, supports its classification as a candidate Obelisk.
 
 Furthermore, given the similarity of its encoded protein to those of other Obelisks identified in animal gut metagenomes, I hypothesize that related members of this Obelisk lineage may also occur in the gut microbiomes of other animals. 
 
@@ -86,19 +85,17 @@ Furthermore, given the similarity of its encoded protein to those of other Obeli
 
 Open reading frames (ORFs) were identified using Assiniboine Sunburst Explorer.
 
-ORF1 of SRR5892184\_2888 belongs to a separate 7-member cluster (246215), which includes all members of the original cluster (480353), including SRR15242183\_25088, SRR26268142\_26544, and SRR14354345\_13065. The new cluster is represented by the centroid ORF SRR23500229\_23015\_orf3.
+ORF1 of *Crux primus* belongs to a separate 7-member cluster (246215), which includes all members of the original cluster (480353), including SRR15242183\_25088, SRR26268142\_26544, and SRR14354345\_13065. The new cluster is represented by the centroid ORF *Crux secundus*\_orf3.
 
 I hypothesized that the ORFs in this cluster encode Oblin-2. To investigate this, BLASTp searches were performed using ORFs from all members of the original cluster against an Oblin-2 database (`s3://logan-pub/paper/Obelisk/01diamond_hmm/Round1_Oblin2_sig.fasta`). 
 
-SRR5892184\_2888\_orf1 and SRR12205450\_110630\_orf5 returned numerous weak-scoring hits (`E-value < 1 × 10⁻²`), with alignments covering less than half of the query sequence. SRR17551591\_43045\_orf2 also returned multiple very weak-scoring hits (`E-value < 1`), with alignments covering less than half of the query sequence. Similarly, SRR23500229\_23015\_orf3 returned numerous extremely weak-scoring hits (`E-value < 5`), with alignments covering only 19 aa of the query sequence. Overall, these results provide only weak evidence that the ORFs in this cluster encode Oblin-2, and this assignment remains uncertain.
+*Crux primus*\_orf1 and *Crux tertius*\_orf5 returned numerous weak-scoring hits (`E-value < 1 × 10⁻²`), with alignments covering less than half of the query sequence. *Crux quartus*\_orf2 also returned multiple very weak-scoring hits (`E-value < 1`), with alignments covering less than half of the query sequence. Similarly, *Crux secundus*\_orf3 returned numerous extremely weak-scoring hits (`E-value < 5`), with alignments covering only 19 aa of the query sequence. Overall, these results provide only weak evidence that the ORFs in this cluster encode Oblin-2, and this assignment remains uncertain.
 
-ORF7 of SRR5892184\_2888, designated ORF5 in Sunburst Explorer, formed a separate 2-member cluster (1337053) with SRR23500229\_23015. SRR5892184\_2888\_orf5 was designated as the centroid ORF.
+ORF7 of *Crux primus*, designated ORF5 in Sunburst Explorer, formed a separate 2-member cluster (1337053) with *Crux secundus*. *Crux primus*\_orf5 was designated as the centroid ORF.
 
-BLASTp searches of both ORFs against the Oblin-2 database revealed that SRR5892184\_2888\_orf5 returned no significant hits, whereas SRR23500229\_23015\_orf5 returned several low-scoring hits (`E-value < 0.01`). This provides weak evidence that the latter may encode an antisense Oblin-2-like protein, although this assignment remains uncertain. Since the two ORFs cluster together, SRR5892184\_2888\_orf5 may also encode a related protein despite the absence of significant BLASTp hits.
+BLASTp searches of both ORFs against the Oblin-2 database revealed that *Crux primus*\_orf5 returned no significant hits, whereas *Crux secundus*\_orf5 returned several low-scoring hits (`E-value < 0.01`). This provides weak evidence that the latter may encode an antisense Oblin-2-like protein, although this assignment remains uncertain. Since the two ORFs cluster together, *Crux primus*\_orf5 may also encode a related protein despite the absence of significant BLASTp hits.
 
 Shine-Dalgarno sequences were identified and annotated using Prodigal in metagenomic mode, as the sequences were shorter than 20,000 nt \[Hyatt et al. 2010\]. The contigs were doubled before input to identify ribosome-binding site (RBS) motifs associated with ORFs that cross the circular junction.
-
-The centroid contig, SRR5892184\_2888, was designated as *Crux primus*. SRR23500229\_23015 has a more similar genome organization to *Crux primus*, particularly in that their antisense ORFs belong to the same cluster. It was therefore designated as *Crux secundus*. SRR12205450\_110630 and SRR17551591\_43045 were designated as *Crux tertius* and *Crux quartus*, respectively.
 
 Genomic maps were annotated in SnapGene (**Figure 1**).
 
@@ -113,7 +110,7 @@ First, a circular-aware multiple sequence alignment (MSA) of the cluster's nucle
 RNAlifold was then run on the alignment using default parameters to generate a consensus secondary structure (**Figure 2**). Overall, the secondary structure was well conserved. The consensus secondary structure did not contain any branched structures, likely because *Crux tertius* lacks a branched structure. 
 
 ![Consensus RNA secondary structure of the four Crux sequences](img/Crux_primus/rod_fold.png)  
-**Figure 2**. Consensus RNA secondary structure of *Crux primus*, *Crux secondus*, *Crux tertius*, and *Crux quartus*. Hue encodes the number of distinct canonical base-pair types (1–6, red to violet; greater covariation toward violet), and saturation encodes compatibility across aligned sequences (full saturation \= 0 incompatible sequences; paler \= 1–2; uncolored \= \>2).
+**Figure 2**. Consensus RNA secondary structure of *Crux primus*, *Crux secundus*, *Crux tertius*, and *Crux quartus*. Hue encodes the number of distinct canonical base-pair types (1–6, red to violet; greater covariation toward violet), and saturation encodes compatibility across aligned sequences (full saturation \= 0 incompatible sequences; paler \= 1–2; uncolored \= \>2).
 
 #### No identifiable RNA motifs
 
@@ -163,8 +160,7 @@ Foldseek searches with default parameters did not return any significant hits fo
 
 ## Discussion
 
-Characterizing cluster 480353 suggests that the *Crux* genus represents a potentially novel Obelisk class. Despite sharing hallmark Obelisk features, including circular RNA genomes, stable rod-like structures, and an Oblin-1-like protein, it is highly divergent at the nucleotide level from previously catalogued Obelisks. Particularly interesting is that its Oblin-1 proteins lack the conserved domain-A and associated GYxDxG motif. The genome also contains putative Oblin-2 and antisense ORFs, suggesting potentially uncharacterized coding capacity. All four identified sequences originated from human-derived samples, three of which were collected from individuals with disease or infection. Although this raises interesting questions about a possible association with human disease, causality remains unestablished. Related Oblin-1 sequences in diverse animal gut microbiomes also raise the possibility of a broader host distribution.
-
+Characterizing the *Crux* family suggests that this family represents a potentially novel Obelisk class. Despite sharing hallmark Obelisk features, including circular RNA genomes, stable rod-like structures, and an Oblin-1-like protein, it is highly divergent at the nucleotide level from previously catalogued Obelisks. Particularly interesting is that its Oblin-1 proteins lack the conserved domain-A and associated GYxDxG motif. The genome also contains putative Oblin-2 and antisense ORFs, suggesting potentially uncharacterized coding capacity. All four identified sequences originated from human-derived samples, two of which were collected from individuals with disease or infection. Although this raises interesting questions about a possible association with human disease, causality remains unestablished. Related Oblin-1 sequences in diverse animal gut microbiomes also raise the possibility of a broader host distribution.
 
 ## References
 
@@ -173,6 +169,8 @@ Belstrøm D et al. 2017\. Metagenomic and metatranscriptomic analysis of saliva 
 Blum M, Hobbs E, Florentino L, Bateman A. 2026\. InterProScan 6: a modern large-scale protein function annotation pipeline. Bioinformatics Advances. 6(1):vbag141. [https\://doi.org/10.1093/bioadv/vbag141](https://doi.org/10.1093/bioadv/vbag141)
 
 de Castro E et al. 2006\. ScanProsite: detection of PROSITE signature matches and ProRule-associated functional and structural residues in proteins. Nucleic Acids Res. 34(Web Server issue):W362-365. [https\://doi.org/10.1093/nar/gkl124](https://doi.org/10.1093/nar/gkl124)
+
+Chan AP et al. 2023\. A CRISPR-enhanced metagenomic NGS test to improve pandemic preparedness. Cell Reports Methods. 3(5) [accessed 2026 Dec 22]. [https://www.cell.com/cell-reports-methods/abstract/S2667-2375(23)00082-6](https://doi.org/10.1016/j.crmeth.2023.100463)
 
 Chikhi R et al. 2025\. Logan: Planetary-Scale Genome Assembly Surveys Life’s Diversity. bioRxiv. 2024.07.30.605881. [https\://doi.org/10.1101/2024.07.30.605881](https://doi.org/10.1101/2024.07.30.605881)
 
