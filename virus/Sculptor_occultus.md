@@ -3,7 +3,7 @@ written by: [Andrés López Avelar]
 
 [YouTube/Video Link to your presentation video](https://youtu.be/ozaoI0sBm6Y)
 
-### {Sculptor occultus}
+### Sculptor occultus
 *Hidden sculptor´s tools*
 
 
