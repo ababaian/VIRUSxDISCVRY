@@ -4,14 +4,14 @@
 ### Video Thumbnail
 
 
-![Video thumbnail](img/Sculptor_occultus/thumbnail.png) 
+[Video thumbnail](img/Sculptor_occultus/thumbnail.png) 
 
 
 ### Video Description
 
 
 presented by: [Andrés López Avelar]
-project link: [project link](../Sculptor_occultus.md)
+project report: (https://github.com/ababaian/VIRUSxDISCVRY/blob/main/virus/Sculptor_occultus.md)
 
 
 
