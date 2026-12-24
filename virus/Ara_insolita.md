@@ -1,0 +1,334 @@
+# Fifteen ORFs and an Identity Crisis: Meet *Ara insolita*
+written by:"Alisha Brahmbhatt" (https://github.com/yourname *optional link*)
+
+Video Link to your presentation video; I would also like this video to be posted on the channel and github.
+https://drive.google.com/drive/folders/18806iXQdNeQw2C4onYieBkOc8OnFe56d?usp=sharing
+
+### *Ara insolita*
+
+**Ara** refers to a constellation, while *insolita* is a feminine Latin adjective meaning unusual or strange. The name reflects the unusual and still poorly characterized nature of this candidate genetic element.
+
+![Cover art for Ara insolita](img/Ara_insolita/cover_art.png)
+
+*Cover artwork generated with AI assistance (Gemini).*
+
+## Abstract (q1c)
+Circular RNAs and other small genetic elements are increasingly detected in microbial and environmental sequencing datasets, although many remain poorly characterized and have no confirmed biological function (Zheludev et al., 2024). Here, we characterize Cluster 240857, represented by the 525-nucleotide (55.62% GC) index contig SRR18360455_212297, which was detected across seven sequencing runs from four BioProjects associated with anaerobic digestion and wastewater-treatment environments. K-mer coverage varied across runs, reaching 162.198x in SRR18360455 and ranging from 10.734x to 40.547x in the other six runs; however, these unnormalized values cannot establish relative abundance or biological activity. Computational analysis identified 15 predicted open reading frames under genetic code 11, including three boundary-incomplete predictions (ORF8, ORF4, and ORF7), alongside an RNAfold-predicted rod-like secondary structure with a minimum free energy of −252.70 kcal/mol. Despite these features, BLASTn, BLASTp, Rfam, and RNAcentral searches yielded no convincing matches to known sequences or RNA families, while AlphaFold predictions for ORF4 and ORF8 produced low-confidence structural models. Thus, these findings describe the sequence, predicted coding potential, and secondary structure of *Ara insolita* (Cluster 240857), while its biological identity, host, and function remain unresolved.
+
+## Results
+
+### Digital Ecology (Q2)
+
+#### 1. K-mer Coverage Distribution and BioProject Mapping
+To investigate the ecological distribution of Cluster 240857, we retrieved associated sequence records from 26seq_clusters by filtering for Protein_Cluster30_id = 240857 and joined them to 26seq_sraRunInfo using SRA run accessions to gather sample and sequencing metadata. This identified seven unique SRA runs distributed across four BioProjects: PRJNA816630, PRJEB20771, PRJEB28737, and PRJNA365428. All seven sequences range from 525 to 531 nucleotides in length and come from RNA-Seq metatranscriptomic datasets (MGY441 course-provided cluster dataset, 2026).
+
+Across the seven runs, k-mer coverage spans from 10.734x to 162.198x, with a mean of approximately 45.14x and a median of 36.111x. The distribution is heavily skewed toward the index run SRR18360455 (162.198x), which is roughly four times higher than the next-highest run, ERR1960625 (40.547x), and about fifteen times higher than the lowest-coverage run, ERR2809083 (10.734x). The three Hong Kong runs sit in an intermediate band (ERR1960625 at 40.547x, ERR1960624 at 39.131x, and ERR1960626 at 36.111x), the United States run SRR5466728 has a lower value of 16.440x, and the two Swiss runs ERR2809126 and ERR2809083 have the lowest values at 10.818x and 10.734x, respectively.
+
+Because k-mer coverage depends on both biological representation and technical factors such as sequencing depth, library preparation, and bioinformatic processing, these values represent relative coverage observations rather than direct measurements of organismal abundance, RNA expression, or viral load. Confidence is high for the seven identified SRA runs, four BioProjects, sequence lengths, and recorded k-mer coverage values, whereas the biological reason for the coverage differences remains inconclusive without normalization for sequencing depth and methodological differences.
+
+#### 2. Index Case and Ecological Distribution Across Datasets
+
+##### Index Case: China, PRJNA816630
+
+The index sequence SRR18360455_212297 comes from an RNA-Seq metatranscriptomic dataset under BioProject PRJNA816630 (BioSample SAMN26686465, SRA run SRR18360455, sequenced as paired-end reads on an MGISEQ-2000RS platform) and has the highest k-mer coverage at 162.198x. The sample was collected in Guangdong, China, on September 1, 2020, and annotated as an anaerobic digester metagenome. The associated study by Zhao et al. (2023) examined microbial interactions and methane production with conductive carbon cloth in a thermophilic anaerobic digester, describing microbial groups including *Clostridium*, Thermotogaceae, *Syntrophomonas*, and Rhodocyclaceae (Zhao et al., 2023). While this study provides the anaerobic digester context for the index sample, it did not specifically examine Cluster 240857 and does not establish the host organism or biological function of the RNA element. Confidence is moderate for the broad anaerobic digester ecological context and low or inconclusive for host identity and biological function.
+
+##### Hong Kong, PRJEB20771
+
+Three additional matching records, ERR1960624 (39.131x), ERR1960625 (40.547x), and ERR1960626 (36.111x), were identified in BioProject PRJEB20771, associated with Xia et al. (2018) in Hong Kong. The study investigated microbial communities during anaerobic sludge digestion using metagenomic and metatranscriptomic approaches (Xia et al., 2018). Although the sequencing records list *Clostridium beijerinckii* NCIMB 8052 in their organism metadata, this annotation does not establish it as the host of Cluster 240857. Because the dataset metadata does not provide evidence physically linking the element to this bacterium, and the study investigated microbial communities rather than establishing a host relationship for this particular sequence, its host remains unresolved. These findings nevertheless demonstrate the detection of related sequences in another anaerobic sludge-digestion dataset.
+
+##### Switzerland, PRJEB28737
+
+Two additional detections, ERR2809083 (10.734x) and ERR2809126 (10.818x), belong to BioProject PRJEB28737, associated with Ju et al. (2019). This study investigated microbial communities across 12 wastewater treatment plants in Switzerland, sampling different stages of treatment, including influent, denitrifying and nitrifying bioreactors, and secondary effluent. The study combined metagenomic, metatranscriptomic, and 16S rRNA-based analyses to characterize microbial communities [Ju et al. 2019]. Although these detections connect Cluster 240857 to municipal wastewater treatment environments, the exact treatment plant and sampling compartment associated with each sequence have not yet been confirmed from the available metadata.
+
+##### United States, PRJNA365428
+
+The remaining record, SRR5466728 (BioSample SAMN06265056, 16.440x), comes from BioProject PRJNA365428 from a sample collected in Illinois, United States, on May 1, 2015, annotated as an activated sludge microbial community from a municipal wastewater-treating anaerobic digester and sequenced as paired-end RNA-Seq metatranscriptomic data on an Illumina HiSeq 2500 platform. This adds a North American wastewater-associated anaerobic digestion detection, though a confirmed linked publication and detailed reactor parameters remain to be verified. Confidence is moderate for the wastewater-associated anaerobic digestion context and low or inconclusive for detailed operational conditions.
+
+
+#### 3. Shared Ecological Patterns, Next Steps, and Falsifiable Hypothesis
+
+Across Asia, Europe, and North America, Cluster 240857 repeatedly appears in microbially dense, organic-rich, and redox-structured environments linked to wastewater treatment, sludge processing, and anaerobic digestion rather than being confined to a single sample. At the same time, coverage is much higher in the Chinese anaerobic digester run SRR18360455 (162.198x) than in the other six runs (10.734x to 40.547x), which could reflect strong enrichment in that system or differences in sequencing depth, library preparation, and bioinformatic processing.
+
+To test these possibilities, we would normalize k-mer coverage by total library read depth, compare normalized coverage across habitat categories, and map SAMEA4935596 and SAMEA4935639 to their specific Swiss wastewater compartments (INF, DNF, NFC, or EFF) using Dataset S1 [Ju et al. 2019]. Our falsifiable hypothesis is that Cluster 240857 may be associated with microbial communities in organic-rich wastewater-treatment and anaerobic-digestion environments. If its distribution reflects an ecological preference for anaerobic or anoxic conditions rather than differences in sequencing depth or technical methods, its normalized sequence representation should be higher in anaerobic or anoxic samples than in appropriate oxic controls. This prediction could be tested by normalizing sequence coverage against total library read depth and comparing samples across environmental and treatment categories.
+
+### Genome Characterization (Q3)
+**Assigned element**: SRR18360455_212297
+**Cluster**: 240857
+**Sequence length**: 525 nt
+
+The following scratchpad records the biological and computational features investigated in the assigned sequence, along with observations from sequence analysis, database searches, and computational predictions. Confidence refers to confidence in the reported observation, not certainty about the biological function of the element.
+
+#### Part A: Features and Observations
+
+#### Feature 1: Sequence Identity and Length
+1. The assigned sequence is identified as SRR18360455_212297 (high confidence).
+2. The sequence belongs to Cluster 240857 (high confidence).
+3. The assigned sequence is 525 nucleotides long (high confidence).
+4. The assigned sequence represents the index/centroid sequence for its cluster (high confidence, based on the supplied cluster dataset).
+5. The cluster contains seven related sequence records (high confidence).
+
+*Source for observations 1–5: MGY441 course-provided cluster dataset (2026).*
+
+#### Feature 2: Nucleotide Composition and GC Content
+
+6. The sequence contains 116 adenines (A), representing 22.10% of its nucleotides (high confidence).
+7. The sequence contains 117 thymines (T), representing 22.29% of its nucleotides (high confidence).
+8. The sequence contains 141 guanines (G), representing 26.86% of its nucleotides (high confidence).
+9. The sequence contains 151 cytosines (C), representing 28.76% of its nucleotides (high confidence).
+10. The overall GC content is 55.62% (high confidence).
+
+*Source for observations 6–10: nucleotide composition calculated directly from the assigned sequence.*
+
+#### Feature 3: Repeats and Motifs
+
+11. A short overlapping motif, `TCCTCCTCCT`, occurs beginning at nucleotide positions 87 and 90 (moderate confidence).
+12. A five-nucleotide adenine run (`AAAAA`) occurs at positions 45-49 (moderate confidence).
+13. A six-nucleotide guanine run (`GGGGGG`) occurs at positions 375-380 (moderate confidence).
+14. Short inverted-repeat examples were identified, including `AAAATCACA` at positions 46-54 and its reverse complement at positions 350-358 (moderate confidence).
+15. The sequence scan did not identify exact direct repeats of 12 nt or longer or exact inverted repeats of 10 nt or longer under the tested criteria (moderate confidence).
+
+*Source for observations 11-15: sequence inspection and repeat/motif analysis performed on the assigned sequence.*
+
+#### Feature 4: Open Reading Frames and Coding Potential
+
+16. NCBI ORFfinder predicted 15 candidate ORFs in the original sequence using genetic code 11 and ATG plus alternative initiation codons (high confidence for the computational result; Rombel et al., 2002).
+17. Seven predicted ORFs occur on the positive strand (high confidence; Rombel et al., 2002).
+18. Eight predicted ORFs occur on the negative strand (high confidence; Rombel et al., 2002).
+19. ORF4 is the longest positive-strand candidate, with a predicted length of 486 nt and 161 amino acids (high confidence for the ORFfinder output; Rombel et al., 2002).
+20. ORF8 is a 525-nt negative-strand prediction corresponding to 174 amino acids (high confidence for the ORFfinder output; Rombel et al., 2002).
+
+#### Feature 5: ORF Boundaries and Circular Sequence Organization
+
+21. ORF4 extends beyond the boundary of the submitted linear sequence (high confidence for the ORFfinder output; Rombel et al., 2002).
+22. ORF8 also extends beyond the boundary of the submitted linear sequence (high confidence for the ORFfinder output; Rombel et al., 2002).
+23. ORF7 is another boundary-incomplete prediction, with a reported length of 81 nt and 26 amino acids (high confidence for the ORFfinder output; Rombel et al., 2002).
+24. Repeating the sequence in tandem generated additional long ORFfinder predictions that included translations extending through repeated copies (high confidence for the computational observation).
+25. The tandem-repeat analysis did not independently establish a functional circular-junction ORF or confirm protein translation (high confidence in this limitation).
+
+#### Feature 6: Nucleotide Sequence Similarity and RNA Family Classification
+
+26. BLASTn against the NCBI nucleotide collection (`nt`) returned no significant similarity under the selected search settings (high confidence for the search result; Altschul et al., 1990).
+27. Rfam classification did not identify a matching RNA family (high confidence for the reported result; Kalvari et al., 2021).
+28. The RNAcentral/nhmmer local alignment search returned an error and therefore did not provide an interpretable result (high confidence; Sweeney et al., 2021; Eddy, 2011).
+29. RNAcentral secondary-structure visualization did not identify a matching template (high confidence for the reported result; Sweeney et al., 2021).
+30. The absence of a BLASTn or Rfam match does not establish that the sequence is novel or biologically inactive (high confidence in this limitation).
+
+#### Feature 7: Protein Similarity and Functional Annotation
+
+31. ORF4 was translated and submitted to NCBI BLASTp against Swiss-Prot (high confidence; Altschul et al., 1990).
+32. ORF4 did not produce a convincing or statistically significant protein match that would support a reliable protein identity or functional assignment (moderate confidence; Altschul et al., 1990).
+33. ORF8 was also submitted to NCBI BLASTp against Swiss-Prot (high confidence; Altschul et al., 1990).
+34. ORF8 did not produce a convincing protein match that would support a reliable functional annotation (moderate confidence; Altschul et al., 1990).
+35. The biological functions of ORF4 and ORF8 remain unknown based on the available BLASTp results (moderate confidence).
+
+#### Feature 8: Conserved Protein Domains
+
+36. ORF4 was submitted independently to NCBI Conserved Domain Search (CD-Search) (high confidence; Marchler-Bauer & Bryant, 2004; Wang et al., 2023).
+37. CD-Search returned no reported conserved domain hits for ORF4 (high confidence for the search result; Marchler-Bauer & Bryant, 2004; Wang et al., 2023).
+38. ORF8 was also submitted independently to NCBI CD-Search (high confidence; Marchler-Bauer & Bryant, 2004; Wang et al., 2023).
+39. CD-Search returned no reported conserved domain hits for ORF8 (high confidence for the search result; Marchler-Bauer & Bryant, 2004; Wang et al., 2023).
+40. Neither candidate received a recognizable conserved-domain annotation from the searches performed (high confidence for the database results, but inconclusive for biological function).
+
+#### Feature 9: RNA Secondary Structure
+
+41. RNAfold predicted an elongated, rod-like secondary structure for the submitted sequence (moderate confidence; computational prediction; Lorenz et al., 2011).
+42. The predicted minimum free energy (MFE) was −252.70 kcal/mol (high confidence for the reported computational output; Lorenz et al., 2011).
+43. The predicted ensemble free energy was −259.85 kcal/mol (high confidence for the reported computational output; Lorenz et al., 2011).
+44. The predicted ensemble diversity was 44.32 (high confidence for the reported computational output; Lorenz et al., 2011).
+45. The base-pair probability plot and dot plot show regions with different predicted pairing probabilities and alternative possible pairing interactions (moderate confidence; computational prediction; Lorenz et al., 2011; Hofacker, 1994).
+
+#### Feature 10: Cluster Distribution and Sequencing Coverage
+
+46. The seven cluster members are represented across four BioProjects (high confidence based on the supplied cluster records).
+47. Five cluster sequences are 525 nt long, while two are 531 nt long (high confidence).
+48. The index run `SRR18360455` has a reported k-mer coverage of 162.198x (high confidence for the supplied dataset value).
+49. The three runs annotated as *Clostridium beijerinckii* NCIMB 8052 have reported k-mer coverage values between 36.111x and 40.547x (high confidence for the supplied dataset values).
+50. The cluster also includes a record annotated as an activated-sludge metagenome (`SRR5466728`), with a reported k-mer coverage of 16.440x (high confidence).
+
+*Source for observations 46–50: MGY441 course-provided cluster dataset (2026). Organism annotations describe the source records and do not independently establish the biological host of the element.*
+
+
+#### Ruled-Out or Unsupported Hypotheses
+
+The following interpretations were considered but are not supported by the available evidence:
+
+- The presence of long exact direct repeats of at least 12 nt or inverted repeats of at least 10 nt establishes a single rigid hairpin in the sequence.
+- Restriction recognition sites establish that the element is a plasmid.
+- The 15 computationally predicted ORFs prove that all predicted proteins are expressed.
+- Long ORFs generated by tandemly duplicating the sequence prove that a functional circular-junction protein exists.
+- The proposed 40-aa circular-junction candidate is a confirmed ORF.
+- No BLASTn similarity proves that the sequence is novel.
+- No Rfam match proves that the sequence has no RNA function.
+- No BLASTp or CD-Search matches prove that ORF4 and ORF8 are non-functional.
+- A negative RNAfold MFE proves that the predicted RNA structure exists in vivo.
+- A rod-like RNAfold prediction proves that the element is a viroid or replicates through rolling-circle replication.
+
+**Overall interpretation:** The assigned element is a 525-nt, moderately GC-rich sequence with 15 computationally predicted ORFs and a predicted rod-like RNA secondary structure. Searches against nucleotide, RNA-family, protein-similarity, and conserved-domain databases did not identify convincing matches that establish its identity or biological function. These findings leave its coding potential and biological role unresolved.
+
+
+
+#### Part B: Visualization of Genomic Features
+
+To further characterize the assigned element, its predicted open reading frames and RNA secondary structure were examined using computational tools. The following figures summarize the predicted genomic organization and RNA structural features of the 525-nt sequence.
+
+![**Figure 3A. Predicted open reading frames and restriction sites across Cluster 240857**](img/Ara_insolita/figure3A_ORF_map.png)
+
+Linear computational map of the 525-nt assigned sequence, `SRR18360455_212297` (55.62% GC), showing the 15 candidate open reading frames (ORFs) predicted using NCBI ORFfinder (Genetic Code 11, with ATG and alternative start codons; Rombel et al., 2002). Green bars indicate predictions on the positive (+) strand, while blue bars indicate predictions on the negative (−) strand. Single restriction sites for StuI (211–216 nt), KpnI (388–393 nt), and AvrII (494–499 nt) are also indicated. ORF4, ORF7, and ORF8 extend beyond the submitted sequence boundaries and are classified as boundary-incomplete predictions. These computational predictions do not establish in vivo protein expression or biological function.
+
+*Visualization disclosure: The initial design was created using Scigraphy and subsequently adapted into the displayed visualization using Google Gemini (AI-assisted).*
+
+**Table 3A. Summary of all 15 ORFs predicted by NCBI ORFfinder.**
+
+Summary of the 15 candidate ORFs identified in Cluster 240857 index contig `SRR18360455_212297` (525 nt, 55.62% GC), using Genetic Code 11 (Rombel et al., 2002). The table reports strand orientation (+ or −), reading frame, nucleotide coordinates, predicted nucleotide and amino-acid lengths, and sequence-boundary status. Coordinates on the negative strand are indicated using complement notation. Boundary markers (< or >) indicate predictions extending beyond the submitted sequence boundaries. These are computational predictions and do not confirm in vivo translation or biological function.
+
+| ORF | Strand | Frame | Coordinates (525-nt contig) | Length (nt) | Length (aa) | Boundary status |
+|---|---|---|---|---:|---:|---|
+| ORF8 | − | 1 | <525..>1 (complement) | 525 | 174 | Boundary-incomplete |
+| ORF4 | + | 2 | 38..>523 | 486 | 161 | Boundary-incomplete |
+| ORF5 | + | 3 | 135..293 | 159 | 52 | Complete within contig |
+| ORF11 | − | 2 | complement(75..182) | 108 | 35 | Complete within contig |
+| ORF6 | + | 3 | 342..440 | 99 | 32 | Complete within contig |
+| ORF15 | − | 3 | complement(170..265) | 96 | 31 | Complete within contig |
+| ORF2 | + | 1 | 106..195 | 90 | 29 | Complete within contig |
+| ORF7 | + | 3 | 444..>524 | 81 | 26 | Boundary-incomplete |
+| ORF14 | − | 3 | complement(275..355) | 81 | 26 | Complete within contig |
+| ORF10 | − | 2 | complement(207..278) | 72 | 23 | Complete within contig |
+| ORF12 | − | 3 | complement(437..502) | 66 | 21 | Complete within contig |
+| ORF9 | − | 2 | complement(360..404) | 45 | 14 | Complete within contig |
+| ORF3 | + | 1 | 418..453 | 36 | 11 | Complete within contig |
+| ORF1 | + | 1 | 4..36 | 33 | 10 | Complete within contig |
+| ORF13 | − | 3 | complement(365..397) | 33 | 10 | Complete within contig |
+
+![**Figure 3B.** Predicted RNA secondary structure](img/Ara_insolita/figure3B_RNAfold_structure.png)
+
+The 525-nt sequence was analysed using RNAfold (ViennaRNA; Lorenz et al., 2011). The predicted minimum free energy (MFE) was −252.70 kcal/mol, with an ensemble free energy of −259.85 kcal/mol and ensemble diversity of 44.32. The predicted structure displays an elongated, rod-like arrangement of paired and unpaired regions. This is an in silico thermodynamic prediction and does not confirm the RNA's structure in vivo or establish its biological function.
+
+![**Figure 3C.** RNAfold dot plot](img/Ara_insolita/figure3C_RNAfold_dotplot.png)
+
+The RNAfold dot plot displays predicted base-pairing interactions across nucleotide positions 1–525, representing alternative pairing possibilities within the predicted RNA structural ensemble. The plot complements the minimum-free-energy structure by illustrating variation in predicted base-pairing probabilities (Lorenz et al., 2011; Hofacker, 1994). These interactions are computational predictions and have not been experimentally validated.
+
+#### Additional Protein Structure Predictions (AlphaFold)
+*AI visualization disclosure: Protein structure predictions and associated confidence metrics for ORF4 and ORF8 were generated using the AlphaFold Server (AlphaFold 3; Abramson et al., 2024). Google Gemini was subsequently used to create the visual presentation of these results using the AlphaFold outputs and my own design instructions and image title.*
+
+![**Figure 3D.** AlphaFold prediction for ORF4](img/Ara_insolita/figure3D_ORF4_AlphaFold.png)
+
+AlphaFold Server prediction for ORF4 (161 amino acids), showing the predicted three-dimensional protein structure coloured by per-residue predicted Local Distance Difference Test (pLDDT) confidence (left) and the corresponding Predicted Aligned Error (PAE) plot (right; Abramson et al., 2024). The reported pTM score was 0.15, indicating low confidence in the overall predicted fold. The PAE plot shows substantial uncertainty in the relative positioning of residues across the protein. ORF4 is also boundary-incomplete in the original sequence. This computational prediction is inconclusive and does not establish in vivo protein folding or biological function.
+
+![**Figure 3E.** AlphaFold prediction for ORF8](img/Ara_insolita/figure3E_ORF8_AlphaFold.png)
+
+AlphaFold Server prediction for ORF8 (174 amino acids), showing the predicted three-dimensional protein structure coloured by per-residue pLDDT confidence (left) and the corresponding PAE plot (right; Abramson et al., 2024). The reported pTM score was 0.24, indicating low confidence in the overall predicted fold. Although some regions show higher local confidence, substantial uncertainty remains in the relative positioning of residues across the protein. ORF8 is also boundary-incomplete in the original sequence. This computational prediction is inconclusive and does not establish in vivo protein folding or biological function.
+
+### Other (bonus) sections
+
+{Q4: Create sub-sections for any bonus or other cool findings you've made
+related to your virus}
+
+
+## Discussion
+
+Cluster 240857 is a 525-nucleotide candidate genetic element identified across seven sequencing runs from four BioProjects associated with anaerobic digestion and wastewater-treatment environments. Reported k-mer coverage was highest in SRR18360455 (162.198x), followed by ERR1960625 (40.547x), ERR1960624 (39.131x), ERR1960626 (36.111x), SRR5466728 (16.440x), ERR2809126 (10.818x), and ERR2809083 (10.734x). However, these values are not normalized and cannot establish relative abundance or biological activity. RNAfold predicted an elongated, rod-like secondary structure (MFE −252.70 kcal/mol; ensemble free energy −259.85 kcal/mol; ensemble diversity 44.32), while ORFfinder identified 15 candidate ORFs, including three extending beyond the submitted sequence boundaries (ORF8, ORF4, and ORF7). BLASTn, BLASTp, Rfam, and RNAcentral searches did not identify convincing matches. AlphaFold predictions for ORF4 and ORF8 also had low reported pTM scores (0.15 and 0.24, respectively). Overall, the sequence displays interesting structural and coding features, but its biological identity, host, and function remain unresolved.
+
+## References
+
+Abramson, J., Adler, J., Dunger, J., Evans, R., Green, T., Pritzel, A., Ronneberger, O., Willmore, L., Ballard, A. J., Bambrick, J., Bodenstein, S. W., Evans, D. A., Hung, C.-C., O'Neill, M., Reiman, D., Tunyasuvunakool, K., Wu, Z., Žemgulytė, A., Arvaniti, E., ... Jumper, J. M. (2024). Accurate structure prediction of biomolecular interactions with AlphaFold 3. *Nature, 630*(8016), 493–500. https://doi.org/10.1038/s41586-024-07487-w
+
+Altschul, S. F., Gish, W., Miller, W., Myers, E. W., & Lipman, D. J. (1990). Basic local alignment search tool. *Journal of Molecular Biology, 215*(3), 403–410. https://doi.org/10.1016/S0022-2836(05)80360-2
+
+Camacho, C., Coulouris, G., Avagyan, V., Ma, N., Papadopoulos, J., Bealer, K., & Madden, T. L. (2009). BLAST+: Architecture and applications. *BMC Bioinformatics, 10*, 421. https://doi.org/10.1186/1471-2105-10-421
+
+Eddy, S. R. (2011). Accelerated profile HMM searches. *PLoS Computational Biology, 7*(10), e1002195. https://doi.org/10.1371/journal.pcbi.1002195
+
+Google. (2026). *Gemini* [Generative AI tool]. https://gemini.google.com/
+
+Hofacker, I. L., Fontana, W., Stadler, P. F., Bonhoeffer, L. S., Tacker, M., & Schuster, P. (1994). Fast folding and comparison of RNA secondary structures. *Monatshefte für Chemie, 125*, 167–188. https://doi.org/10.1007/BF00818163
+
+Ju, F., Beck, K., Yin, X., Maccagnan, A., McArdell, C. S., Singer, H. P., Johnson, D. R., Zhang, T., & Bürgmann, H. (2019). Wastewater treatment plant resistomes are shaped by bacterial composition, genetic exchange, and upregulated expression in the effluent microbiomes. *The ISME Journal, 13*, 346–360. https://doi.org/10.1038/s41396-018-0277-8
+
+Kalvari, I., Nawrocki, E. P., Ontiveros-Palacios, N., Argasinska, J., Lamkiewicz, K., Marz, M., Griffiths-Jones, S., Toffano-Nioche, C., Gautheret, D., Weinberg, Z., Rivas, E., Eddy, S. R., Finn, R. D., Bateman, A., & Petrov, A. I. (2021). Rfam 14: Expanded coverage of metagenomic, viral and microRNA families. *Nucleic Acids Research, 49*(D1), D192–D200. https://doi.org/10.1093/nar/gkaa1047
+
+Leinonen, R., Sugawara, H., & Shumway, M. (2011). The Sequence Read Archive. *Nucleic Acids Research, 39*(Database issue), D19–D21. https://doi.org/10.1093/nar/gkq1019
+
+Lorenz, R., Bernhart, S. H., Höner zu Siederdissen, C., Tafer, H., Flamm, C., Stadler, P. F., & Hofacker, I. L. (2011). ViennaRNA Package 2.0. *Algorithms for Molecular Biology, 6*, 26. https://doi.org/10.1186/1748-7188-6-26
+
+Marchler-Bauer, A., & Bryant, S. H. (2004). CD-Search: Protein domain annotations on the fly. *Nucleic Acids Research, 32*(Web Server issue), W327–W331. https://doi.org/10.1093/nar/gkh454
+
+National Center for Biotechnology Information. (n.d.). *ORFfinder: Open Reading Frame Finder*. https://www.ncbi.nlm.nih.gov/orffinder/
+
+The RNAcentral Consortium. (2021). RNAcentral 2021: Secondary structure integration, improved sequence search and new member databases. *Nucleic Acids Research, 49*(D1), D212–D220. https://doi.org/10.1093/nar/gkaa921
+
+University of Toronto, MGY441. (2026). *Course-provided sequencing and cluster datasets: 26seq_assignments.csv, 26seq_clusters.csv, 26seq_sraRunInfo.csv, and Name Registration.csv* [Course materials].
+
+Wang, J., Chitsaz, F., Derbyshire, M. K., Gonzales, N. R., Gwadz, M., Lu, S., Marchler, G. H., Song, J. S., Thanki, N., Yamashita, R. A., Yang, M., Zhang, D., Zheng, C., Lanczycki, C. J., & Marchler-Bauer, A. (2023). The Conserved Domain Database in 2023. *Nucleic Acids Research, 51*(D1), D384–D388. https://doi.org/10.1093/nar/gkac1096
+
+Xia, Y., Yang, C., & Zhang, T. (2018). Microbial effects of part-stream low-frequency ultrasonic pretreatment on sludge anaerobic digestion as revealed by high-throughput sequencing-based metagenomics and metatranscriptomics. *Biotechnology for Biofuels, 11*, 47. https://doi.org/10.1186/s13068-018-1042-y
+
+Zhao, B., Chen, L., Zhang, M., Nie, C., Yang, Q., Yu, K., & Xia, Y. (2023). Electric-inducive microbial interactions in a thermophilic anaerobic digester revealed by high-throughput sequencing of micron-scale single flocs. *Environmental Science & Technology, 57*(10), 4367–4378. https://doi.org/10.1021/acs.est.2c08833
+
+Zheludev, I. N., Edgar, R. C., Lopez-Galiano, M. J., de la Peña, M., Babaian, A., Bhatt, A. S., & Fire, A. Z. (2024). Viroid-like colonists of human microbiomes. *Cell, 187*(23), 6521–6536.e18. https://doi.org/10.1016/j.cell.2024.09.033
+
+# Viral Short Story
+
+```
+### 240,857: A Dostoevskian Psychological Drama
+
+The researcher sits alone in a café, laptop open. An old project folder fills the screen. Their phone lights up.
+
+**MESSAGE:** Hope you're doing well. Can I call you quickly?
+
+The researcher types *Of course!* They pause, delete the exclamation mark, and send:
+
+**Of course.**
+
+**COLLEAGUE:** Hey! How are you doing?
+
+**RESEARCHER:** I'm okay. It's been a bit of an adjustment, but… yeah. Thanks for checking in. I appreciate it.
+
+**COLLEAGUE:** Of course. Everyone misses you at the lab.
+
+**RESEARCHER:** Mm. How's everyone doing?
+
+**COLLEAGUE:** Good, good. We've actually been going back through the project recently.
+
+**RESEARCHER:** Right.
+
+**COLLEAGUE:** Yeah. That's actually why I'm also calling.(*Pause, waiting for response*) Since you worked on it for so long, we thought you might have some information that could help us...
+
+**RESEARCHER:** All the stuff is shared with you guys.
+
+**COLLEAGUE:** I know. I just thought you have something we missed.
+
+The researcher turns back to the laptop.
+
+**RESEARCHER:** The sample came from an *anaerobic digester in Guangdong, China.* The study was looking at *thermophilic anaerobic digestion* and the effects of *carbon cloth on microbial interactions, including direct interspecies electron transfer (DIET).* We had *metatranscriptomic RNA sequencing* data. The contig was *525 nucleotides long.*
+
+**COLLEAGUE:** Did you ever figure out what it was?
+
+**RESEARCHER:** Not conclusively. We were still investigating.
+
+**COLLEAGUE:** Oh. I see. We were hoping there might be a little more to go on by now. It's not particularly useful to us at the moment.
+
+A pause.
+
+**RESEARCHER:** Particularly useful.
+
+**COLLEAGUE:** Yeah, I mean, I didn't mean it like that. I just… I just thought maybe you had something else. I'm sorry.
+
+**RESEARCHER:** No, it's okay.
+
+**COLLEAGUE:** Well, unless you have any other information…
+
+**RESEARCHER:** No. That's all I have.
+
+**COLLEAGUE:** Okay. Well, then I guess take care of yourself. I've gotta get back to the lab.
+
+**RESEARCHER:** Yeah. You too.
+
+The call ends.
+
+The researcher sits quietly. They look at the empty tea bag inside their cup, then back at the cup. They pick up the cup and throw it away.
+
+They return to the table.
+
+The laptop is still open.
+
+```
