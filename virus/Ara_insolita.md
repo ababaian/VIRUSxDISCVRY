@@ -12,7 +12,7 @@ https://drive.google.com/drive/folders/18806iXQdNeQw2C4onYieBkOc8OnFe56d?usp=sha
 
 *Cover artwork generated with AI assistance (Gemini).*
 
-## Abstract (q1c)
+## Abstract (Q1c)
 Circular RNAs and other small genetic elements are increasingly detected in microbial and environmental sequencing datasets, although many remain poorly characterized and have no confirmed biological function (Zheludev et al., 2024). Here, we characterize Cluster 240857, represented by the 525-nucleotide (55.62% GC) index contig SRR18360455_212297, which was detected across seven sequencing runs from four BioProjects associated with anaerobic digestion and wastewater-treatment environments. K-mer coverage varied across runs, reaching 162.198x in SRR18360455 and ranging from 10.734x to 40.547x in the other six runs; however, these unnormalized values cannot establish relative abundance or biological activity. Computational analysis identified 15 predicted open reading frames under genetic code 11, including three boundary-incomplete predictions (ORF8, ORF4, and ORF7), alongside an RNAfold-predicted rod-like secondary structure with a minimum free energy of −252.70 kcal/mol. Despite these features, BLASTn, BLASTp, Rfam, and RNAcentral searches yielded no convincing matches to known sequences or RNA families, while AlphaFold predictions for ORF4 and ORF8 produced low-confidence structural models. Thus, these findings describe the sequence, predicted coding potential, and secondary structure of *Ara insolita* (Cluster 240857), while its biological identity, host, and function remain unresolved.
 
 ## Results
@@ -56,131 +56,139 @@ To test these possibilities, we would normalize k-mer coverage by total library 
 **Cluster**: 240857
 **Sequence length**: 525 nt
 
-The following scratchpad records the biological and computational features investigated in the assigned sequence, along with observations from sequence analysis, database searches, and computational predictions. Confidence refers to confidence in the reported observation, not certainty about the biological function of the element.
+The assigned sequence was characterized using nucleotide composition analysis, open reading frame (ORF) prediction, sequence similarity searches, protein-domain searches, and computational RNA secondary-structure prediction. The findings are summarized below. All computational predictions are interpreted cautiously and do not independently establish biological function.
 
-#### Part A: Features and Observations
+#### Part A: Sequence Characterization and Computational Analysis
 
-#### Feature 1: Sequence Identity and Length
-1. The assigned sequence is identified as SRR18360455_212297 (high confidence).
-2. The sequence belongs to Cluster 240857 (high confidence).
-3. The assigned sequence is 525 nucleotides long (high confidence).
-4. The assigned sequence represents the index/centroid sequence for its cluster (high confidence, based on the supplied cluster dataset).
-5. The cluster contains seven related sequence records (high confidence).
+##### Sequence Identity and Nucleotide Composition
+The assigned element, SRR18360455_212297, is the 525-nucleotide index sequence associated with Cluster 240857 in the MGY441 course-provided cluster dataset (2026). The cluster contains seven related sequence records. Nucleotide composition analysis identified a GC content of 55.62%, with guanine and cytosine together accounting for slightly more than half of the sequence.
 
-*Source for observations 1–5: MGY441 course-provided cluster dataset (2026).*
+**Table 1. Sequence identity and nucleotide composition of the assigned element.**
+| Characteristic | Result |
+|---|---|
+| Sequence ID | `SRR18360455_212297` |
+| Cluster ID | 240857 |
+| Sequence length | 525 nt |
+| Cluster records | 7 |
+| Adenine (A) | 116 (22.10%) |
+| Thymine (T) | 117 (22.29%) |
+| Guanine (G) | 141 (26.86%) |
+| Cytosine (C) | 151 (28.76%) |
+| GC content | 55.62% |
 
-#### Feature 2: Nucleotide Composition and GC Content
+*Source: MGY441 course-provided cluster dataset (2026); nucleotide composition calculated directly from the assigned sequence.*
 
-6. The sequence contains 116 adenines (A), representing 22.10% of its nucleotides (high confidence).
-7. The sequence contains 117 thymines (T), representing 22.29% of its nucleotides (high confidence).
-8. The sequence contains 141 guanines (G), representing 26.86% of its nucleotides (high confidence).
-9. The sequence contains 151 cytosines (C), representing 28.76% of its nucleotides (high confidence).
-10. The overall GC content is 55.62% (high confidence).
+##### Repetitive Features and Sequence Motifs
+Sequence inspection identified several short repetitive features, including an overlapping TCCTCCTCCT motif beginning at positions 87 and 90, a five-nucleotide adenine run, and a six-nucleotide guanine run. Short inverted-repeat examples were also identified. However, no exact direct repeats of 12 nucleotides or longer, or exact inverted repeats of 10 nucleotides or longer, were detected under the criteria tested.
 
-*Source for observations 6–10: nucleotide composition calculated directly from the assigned sequence.*
+**Table 2. Repetitive sequence features identified in the assigned element.**
+| Feature | Sequence or position |
+|---|---|
+| Overlapping motif | `TCCTCCTCCT` (starts at 87 and 90) |
+| Poly-A run | `AAAAA` (positions 45–49) |
+| Poly-G run | `GGGGGG` (positions 375–380) |
+| Inverted-repeat example | `AAAATCACA` (positions 46–54) and its reverse complement (positions 350–358) |
+| Longer exact repeats | No direct repeats ≥12 nt or inverted repeats ≥10 nt detected under tested criteria |
 
-#### Feature 3: Repeats and Motifs
+*Source: sequence inspection and repeat/motif analysis performed on the assigned sequence.*
 
-11. A short overlapping motif, `TCCTCCTCCT`, occurs beginning at nucleotide positions 87 and 90 (moderate confidence).
-12. A five-nucleotide adenine run (`AAAAA`) occurs at positions 45-49 (moderate confidence).
-13. A six-nucleotide guanine run (`GGGGGG`) occurs at positions 375-380 (moderate confidence).
-14. Short inverted-repeat examples were identified, including `AAAATCACA` at positions 46-54 and its reverse complement at positions 350-358 (moderate confidence).
-15. The sequence scan did not identify exact direct repeats of 12 nt or longer or exact inverted repeats of 10 nt or longer under the tested criteria (moderate confidence).
+##### Open Reading Frames and Coding Potential
+NCBI ORFfinder predicted 15 candidate open reading frames (ORFs) in the original sequence using genetic code 11 and ATG and alternative initiation codons (Rombel et al., 2002). Seven predicted ORFs occur on the positive strand, while eight occur on the negative strand. ORF4 was the longest positive-strand candidate, with a predicted length of 486 nucleotides (161 amino acids). ORF8 was a negative-strand prediction spanning 525 nucleotides and corresponding to 174 amino acids. The distribution of predicted ORFs across the 525-nt sequence is illustrated in Figure 3A.
 
-*Source for observations 11-15: sequence inspection and repeat/motif analysis performed on the assigned sequence.*
+**Table 3. Summary of predicted open reading frames in the assigned element.**
+| Characteristic | Result |
+|---|---|
+| Total predicted ORFs | 15 |
+| Positive-strand ORFs | 7 |
+| Negative-strand ORFs | 8 |
+| Longest positive-strand candidate | ORF4 (486 nt; 161 aa) |
+| Negative-strand candidate | ORF8 (525 nt; 174 aa) |
 
-#### Feature 4: Open Reading Frames and Coding Potential
-
-16. NCBI ORFfinder predicted 15 candidate ORFs in the original sequence using genetic code 11 and ATG plus alternative initiation codons (high confidence for the computational result; Rombel et al., 2002).
-17. Seven predicted ORFs occur on the positive strand (high confidence; Rombel et al., 2002).
-18. Eight predicted ORFs occur on the negative strand (high confidence; Rombel et al., 2002).
-19. ORF4 is the longest positive-strand candidate, with a predicted length of 486 nt and 161 amino acids (high confidence for the ORFfinder output; Rombel et al., 2002).
-20. ORF8 is a 525-nt negative-strand prediction corresponding to 174 amino acids (high confidence for the ORFfinder output; Rombel et al., 2002).
-
-#### Feature 5: ORF Boundaries and Circular Sequence Organization
-
-21. ORF4 extends beyond the boundary of the submitted linear sequence (high confidence for the ORFfinder output; Rombel et al., 2002).
-22. ORF8 also extends beyond the boundary of the submitted linear sequence (high confidence for the ORFfinder output; Rombel et al., 2002).
-23. ORF7 is another boundary-incomplete prediction, with a reported length of 81 nt and 26 amino acids (high confidence for the ORFfinder output; Rombel et al., 2002).
-24. Repeating the sequence in tandem generated additional long ORFfinder predictions that included translations extending through repeated copies (high confidence for the computational observation).
-25. The tandem-repeat analysis did not independently establish a functional circular-junction ORF or confirm protein translation (high confidence in this limitation).
-
-#### Feature 6: Nucleotide Sequence Similarity and RNA Family Classification
-
-26. BLASTn against the NCBI nucleotide collection (`nt`) returned no significant similarity under the selected search settings (high confidence for the search result; Altschul et al., 1990).
-27. Rfam classification did not identify a matching RNA family (high confidence for the reported result; Kalvari et al., 2021).
-28. The RNAcentral/nhmmer local alignment search returned an error and therefore did not provide an interpretable result (high confidence; Sweeney et al., 2021; Eddy, 2011).
-29. RNAcentral secondary-structure visualization did not identify a matching template (high confidence for the reported result; Sweeney et al., 2021).
-30. The absence of a BLASTn or Rfam match does not establish that the sequence is novel or biologically inactive (high confidence in this limitation).
-
-#### Feature 7: Protein Similarity and Functional Annotation
-
-31. ORF4 was translated and submitted to NCBI BLASTp against Swiss-Prot (high confidence; Altschul et al., 1990).
-32. ORF4 did not produce a convincing or statistically significant protein match that would support a reliable protein identity or functional assignment (moderate confidence; Altschul et al., 1990).
-33. ORF8 was also submitted to NCBI BLASTp against Swiss-Prot (high confidence; Altschul et al., 1990).
-34. ORF8 did not produce a convincing protein match that would support a reliable functional annotation (moderate confidence; Altschul et al., 1990).
-35. The biological functions of ORF4 and ORF8 remain unknown based on the available BLASTp results (moderate confidence).
-
-#### Feature 8: Conserved Protein Domains
-
-36. ORF4 was submitted independently to NCBI Conserved Domain Search (CD-Search) (high confidence; Marchler-Bauer & Bryant, 2004; Wang et al., 2023).
-37. CD-Search returned no reported conserved domain hits for ORF4 (high confidence for the search result; Marchler-Bauer & Bryant, 2004; Wang et al., 2023).
-38. ORF8 was also submitted independently to NCBI CD-Search (high confidence; Marchler-Bauer & Bryant, 2004; Wang et al., 2023).
-39. CD-Search returned no reported conserved domain hits for ORF8 (high confidence for the search result; Marchler-Bauer & Bryant, 2004; Wang et al., 2023).
-40. Neither candidate received a recognizable conserved-domain annotation from the searches performed (high confidence for the database results, but inconclusive for biological function).
-
-#### Feature 9: RNA Secondary Structure
-
-41. RNAfold predicted an elongated, rod-like secondary structure for the submitted sequence (moderate confidence; computational prediction; Lorenz et al., 2011).
-42. The predicted minimum free energy (MFE) was −252.70 kcal/mol (high confidence for the reported computational output; Lorenz et al., 2011).
-43. The predicted ensemble free energy was −259.85 kcal/mol (high confidence for the reported computational output; Lorenz et al., 2011).
-44. The predicted ensemble diversity was 44.32 (high confidence for the reported computational output; Lorenz et al., 2011).
-45. The base-pair probability plot and dot plot show regions with different predicted pairing probabilities and alternative possible pairing interactions (moderate confidence; computational prediction; Lorenz et al., 2011; Hofacker, 1994).
-
-#### Feature 10: Cluster Distribution and Sequencing Coverage
-
-46. The seven cluster members are represented across four BioProjects (high confidence based on the supplied cluster records).
-47. Five cluster sequences are 525 nt long, while two are 531 nt long (high confidence).
-48. The index run `SRR18360455` has a reported k-mer coverage of 162.198x (high confidence for the supplied dataset value).
-49. The three runs annotated as *Clostridium beijerinckii* NCIMB 8052 have reported k-mer coverage values between 36.111x and 40.547x (high confidence for the supplied dataset values).
-50. The cluster also includes a record annotated as an activated-sludge metagenome (`SRR5466728`), with a reported k-mer coverage of 16.440x (high confidence).
-
-*Source for observations 46–50: MGY441 course-provided cluster dataset (2026). Organism annotations describe the source records and do not independently establish the biological host of the element.*
+*Source: NCBI ORFfinder analysis using genetic code 11 (Rombel et al., 2002). These values represent computational predictions and do not establish protein expression or function.*
 
 
-#### Ruled-Out or Unsupported Hypotheses
+##### ORF Boundaries and Sequence Organization
+ORFfinder identified several candidate ORFs that extended beyond the boundaries of the submitted linear sequence. ORF4 and ORF8 were both boundary-incomplete predictions, while ORF7 was another boundary-incomplete candidate, with a reported length of 81 nucleotides (26 amino acids) (Rombel et al., 2002). To investigate whether sequence circularization could affect ORF prediction, the assigned sequence was repeated in tandem before being resubmitted for analysis. This generated additional long ORFfinder predictions, including translations extending across repeated sequence copies. However, this computational approach does not independently establish the existence of a functional circular-junction ORF or demonstrate protein translation.
 
-The following interpretations were considered but are not supported by the available evidence:
+##### Nucleotide Sequence Similarity and RNA Family Classification
+Sequence similarity searches were performed to investigate whether the assigned element had previously characterized nucleotide sequences or belonged to a known RNA family. BLASTn searches against the NCBI nucleotide collection (nt) returned no significant similarity under the selected search settings (Altschul et al., 1990). Similarly, Rfam classification did not identify a matching RNA family (Kalvari et al., 2021). An RNAcentral/nhmmer local alignment attempt returned an error and therefore produced no interpretable result (Sweeney et al., 2021; Eddy, 2011). RNAcentral secondary-structure visualization also did not identify a matching template. Importantly, the absence of database matches does not establish that the sequence is novel or biologically inactive.
 
-- The presence of long exact direct repeats of at least 12 nt or inverted repeats of at least 10 nt establishes a single rigid hairpin in the sequence.
-- Restriction recognition sites establish that the element is a plasmid.
-- The 15 computationally predicted ORFs prove that all predicted proteins are expressed.
-- Long ORFs generated by tandemly duplicating the sequence prove that a functional circular-junction protein exists.
-- The proposed 40-aa circular-junction candidate is a confirmed ORF.
-- No BLASTn similarity proves that the sequence is novel.
-- No Rfam match proves that the sequence has no RNA function.
-- No BLASTp or CD-Search matches prove that ORF4 and ORF8 are non-functional.
-- A negative RNAfold MFE proves that the predicted RNA structure exists in vivo.
-- A rod-like RNAfold prediction proves that the element is a viroid or replicates through rolling-circle replication.
+**Table 4. Summary of nucleotide similarity and RNA family searches.**
+| Database or tool | Result |
+|---|---|
+| NCBI BLASTn (`nt`) | No significant similarity detected |
+| Rfam | No matching RNA family identified |
+| RNAcentral/nhmmer | Search returned an error; no interpretable result |
+| RNAcentral secondary-structure visualization | No matching template identified |
 
-**Overall interpretation:** The assigned element is a 525-nt, moderately GC-rich sequence with 15 computationally predicted ORFs and a predicted rod-like RNA secondary structure. Searches against nucleotide, RNA-family, protein-similarity, and conserved-domain databases did not identify convincing matches that establish its identity or biological function. These findings leave its coding potential and biological role unresolved.
+*Sources: Altschul et al. (1990); Kalvari et al. (2021); Sweeney et al. (2021); Eddy (2011). Negative search results do not establish sequence novelty or absence of biological function.*
+
+##### Protein Similarity and Conserved Domain Analysis
+To investigate the potential functions of the predicted proteins, ORF4 and ORF8 were translated and independently submitted to NCBI BLASTp searches against the Swiss-Prot database (Altschul et al., 1990). Neither candidate produced a convincing protein match that supported a reliable identity or functional assignment. Both predicted proteins were also independently analyzed using NCBI Conserved Domain Search (CD-Search), which returned no reported conserved domain hits (Marchler-Bauer & Bryant, 2004; Wang et al., 2023). Together, these results indicate that neither candidate could be assigned a recognizable protein identity or conserved-domain annotation using the searches performed. However, the absence of database matches does not establish that either predicted protein is non-functional. The AlphaFold structural predictions for ORF4 and ORF8 are presented in Figures 3D and 3E, respectively.
+
+**Table 5. Summary of protein similarity and conserved domain searches for ORF4 and ORF8.**
+| Analysis | ORF4 | ORF8 |
+|---|---|---|
+| BLASTp against Swiss-Prot | No convincing or statistically significant match | No convincing protein match |
+| NCBI CD-Search | No reported conserved domain hits | No reported conserved domain hits |
+| Functional annotation | No reliable identity or function assigned | No reliable identity or function assigned |
+
+*Sources: Altschul et al. (1990); Marchler-Bauer & Bryant (2004); Wang et al. (2023). The absence of database matches does not establish that either predicted protein is non-functional.*
+
+##### Predicted RNA Secondary Structure
+RNAfold was used to predict the secondary structure of the assigned nucleotide sequence. The resulting prediction showed an elongated, rod-like structure. The minimum free energy (MFE) was −252.70 kcal/mol, while the predicted ensemble free energy was −259.85 kcal/mol, with an ensemble diversity of 44.32 (Lorenz et al., 2011). The predicted minimum-free-energy RNA secondary structure is shown in Figure 3B. The base-pair probability plot and dot plot illustrate regions with differing predicted pairing probabilities and alternative possible pairing interactions (Lorenz et al., 2011; Hofacker, 1994). The predicted base-pairing probabilities across the RNA structural ensemble are illustrated in Figure 3C. These results represent computational predictions and do not demonstrate that the predicted structure exists in vivo or establish a particular replication mechanism.
+
+**Table 6. RNAfold-predicted secondary structure measurements for the assigned element.**
+| Measurement | Result |
+|---|---|
+| Predicted secondary structure | Elongated, rod-like |
+| Minimum free energy (MFE) | −252.70 kcal/mol |
+| Ensemble free energy | −259.85 kcal/mol |
+| Ensemble diversity | 44.32 |
+
+*Sources: Lorenz et al. (2011); Hofacker (1994). All values represent computational predictions and have not been experimentally validated.*
+
+    
+##### Cluster Distribution and Sequencing Coverage
+The seven sequence records assigned to Cluster 240857 were distributed across four BioProjects, providing evidence of their occurrence in multiple sequencing datasets. Five cluster members were 525 nucleotides long, while two were 531 nucleotides long. The index run, SRR18360455, had the highest reported k-mer coverage at 162.198×. Three additional runs annotated as Clostridium beijerinckii NCIMB 8052 had coverage values ranging from 36.111× to 40.547×. Another cluster member, SRR5466728, was annotated as an activated-sludge metagenome and had a reported coverage of 16.440×. These annotations describe the source datasets and do not independently establish the biological host of the element. Furthermore, k-mer coverage values are not direct measurements of organism abundance or gene expression.
+
+**Table 7. Summary of cluster distribution and k-mer coverage.**
+| Characteristic | Result |
+|---|---|
+| Total cluster members | 7 |
+| Number of BioProjects | 4 |
+| Sequences of 525 nt | 5 |
+| Sequences of 531 nt | 2 |
+| Index run | `SRR18360455` |
+| Index run k-mer coverage | 162.198× |
+| *Clostridium beijerinckii* NCIMB 8052 runs | 3 |
+| Coverage of these three runs | 36.111×–40.547× |
+| Activated-sludge metagenome run | `SRR5466728` |
+| Activated-sludge run coverage | 16.440× |
+
+*Source: MGY441 course-provided cluster dataset (2026). Organism annotations describe the source records and do not independently establish the biological host of the element.*
 
 
+##### Ruled-Out or Unsupported Hypotheses
+Several interpretations remain unsupported by the available computational evidence. The absence of significant database matches does not establish that the sequence is novel or that it lacks biological function. Similarly, predicted open reading frames do not demonstrate that the corresponding proteins are expressed or functional. The long ORFs produced through tandem duplication of the sequence do not confirm the existence of a functional circular-junction protein, and the proposed 40-amino-acid circular-junction candidate remains unverified.
+
+The predicted RNA secondary structure also requires cautious interpretation. A negative minimum free energy and rod-like predicted structure do not demonstrate that the structure exists in vivo, establish that the element is a viroid, or confirm rolling-circle replication. Likewise, restriction enzyme recognition sites alone cannot establish that the sequence is a plasmid. Finally, the absence of long exact direct or inverted repeats under the tested criteria does not support assigning a specific stable hairpin structure based on repeat analysis alone.
+
+Thus, these limitations mean that the sequence's biological identity, coding potential, and mechanism of replication cannot be confidently established from the analyses performed.
+
+**Overall interpretation:** The assigned element is a 525-nt, moderately GC-rich sequence in which 15 open reading frames (ORFs) were computationally predicted. RNAfold analysis also predicted a rod-like RNA secondary structure. However, searches against nucleotide, RNA-family, protein-similarity, and conserved-domain databases did not identify convincing matches that establish the sequence's identity or biological function. The predicted ORFs and RNA structure therefore remain computational observations rather than confirmation of biological activity. Its coding potential, biological role, and replication mechanism remain unresolved.
 
 #### Part B: Visualization of Genomic Features
-
 To further characterize the assigned element, its predicted open reading frames and RNA secondary structure were examined using computational tools. The following figures summarize the predicted genomic organization and RNA structural features of the 525-nt sequence.
 
-![**Figure 3A. Predicted open reading frames and restriction sites across Cluster 240857**](img/Ara_insolita/figure3A_ORF_map.png)
+![**Figure 3A. Predicted open reading frames and restriction sites across Cluster 240857.**](img/Ara_insolita/figure3A_ORF_map.png)
 
 Linear computational map of the 525-nt assigned sequence, `SRR18360455_212297` (55.62% GC), showing the 15 candidate open reading frames (ORFs) predicted using NCBI ORFfinder (Genetic Code 11, with ATG and alternative start codons; Rombel et al., 2002). Green bars indicate predictions on the positive (+) strand, while blue bars indicate predictions on the negative (−) strand. Single restriction sites for StuI (211–216 nt), KpnI (388–393 nt), and AvrII (494–499 nt) are also indicated. ORF4, ORF7, and ORF8 extend beyond the submitted sequence boundaries and are classified as boundary-incomplete predictions. These computational predictions do not establish in vivo protein expression or biological function.
 
 *Visualization disclosure: The initial design was created using Scigraphy and subsequently adapted into the displayed visualization using Google Gemini (AI-assisted).*
 
-**Table 3A. Summary of all 15 ORFs predicted by NCBI ORFfinder.**
-
-Summary of the 15 candidate ORFs identified in Cluster 240857 index contig `SRR18360455_212297` (525 nt, 55.62% GC), using Genetic Code 11 (Rombel et al., 2002). The table reports strand orientation (+ or −), reading frame, nucleotide coordinates, predicted nucleotide and amino-acid lengths, and sequence-boundary status. Coordinates on the negative strand are indicated using complement notation. Boundary markers (< or >) indicate predictions extending beyond the submitted sequence boundaries. These are computational predictions and do not confirm in vivo translation or biological function.
-
+**Table 8. Summary of all 15 ORFs predicted by NCBI ORFfinder.**
+Summary of the 15 candidate ORFs identified in Cluster 240857 index contig SRR18360455_212297 (525 nt, 55.62% GC), using Genetic Code 11 (Rombel et al., 2002). The table reports strand orientation (+ or −), reading frame, nucleotide coordinates, predicted nucleotide and amino-acid lengths, and sequence-boundary status. Coordinates on the negative strand are indicated using complement notation. Boundary markers (< or >) indicate predictions extending beyond the submitted sequence boundaries. These are computational predictions and do not confirm in vivo translation or biological function.
 | ORF | Strand | Frame | Coordinates (525-nt contig) | Length (nt) | Length (aa) | Boundary status |
 |---|---|---|---|---:|---:|---|
 | ORF8 | − | 1 | <525..>1 (complement) | 525 | 174 | Boundary-incomplete |
@@ -199,33 +207,28 @@ Summary of the 15 candidate ORFs identified in Cluster 240857 index contig `SRR1
 | ORF1 | + | 1 | 4..36 | 33 | 10 | Complete within contig |
 | ORF13 | − | 3 | complement(365..397) | 33 | 10 | Complete within contig |
 
-![**Figure 3B.** Predicted RNA secondary structure](img/Ara_insolita/figure3B_RNAfold_structure.png)
+##### Predicted RNA Secondary Structure
+
+![**Figure 3B. Predicted RNA secondary structure of Cluster 240857.**](img/Ara_insolita/figure3B_RNAfold_structure.png)
 
 The 525-nt sequence was analysed using RNAfold (ViennaRNA; Lorenz et al., 2011). The predicted minimum free energy (MFE) was −252.70 kcal/mol, with an ensemble free energy of −259.85 kcal/mol and ensemble diversity of 44.32. The predicted structure displays an elongated, rod-like arrangement of paired and unpaired regions. This is an in silico thermodynamic prediction and does not confirm the RNA's structure in vivo or establish its biological function.
 
-![**Figure 3C.** RNAfold dot plot](img/Ara_insolita/figure3C_RNAfold_dotplot.png)
+![**Figure 3C. RNAfold base-pairing probability dot plot for Cluster 240857.**](img/Ara_insolita/figure3C_RNAfold_dotplot.png)
 
 The RNAfold dot plot displays predicted base-pairing interactions across nucleotide positions 1–525, representing alternative pairing possibilities within the predicted RNA structural ensemble. The plot complements the minimum-free-energy structure by illustrating variation in predicted base-pairing probabilities (Lorenz et al., 2011; Hofacker, 1994). These interactions are computational predictions and have not been experimentally validated.
 
-#### Additional Protein Structure Predictions (AlphaFold)
+##### Additional Protein Structure Predictions (AlphaFold)
 *AI visualization disclosure: Protein structure predictions and associated confidence metrics for ORF4 and ORF8 were generated using the AlphaFold Server (AlphaFold 3; Abramson et al., 2024). Google Gemini was subsequently used to create the visual presentation of these results using the AlphaFold outputs and my own design instructions and image title.*
 
-![**Figure 3D.** AlphaFold prediction for ORF4](img/Ara_insolita/figure3D_ORF4_AlphaFold.png)
+![**Figure 3D. AlphaFold-predicted protein structure of ORF4.**](img/Ara_insolita/figure3D_ORF4_AlphaFold.png)
 
 AlphaFold Server prediction for ORF4 (161 amino acids), showing the predicted three-dimensional protein structure coloured by per-residue predicted Local Distance Difference Test (pLDDT) confidence (left) and the corresponding Predicted Aligned Error (PAE) plot (right; Abramson et al., 2024). The reported pTM score was 0.15, indicating low confidence in the overall predicted fold. The PAE plot shows substantial uncertainty in the relative positioning of residues across the protein. ORF4 is also boundary-incomplete in the original sequence. This computational prediction is inconclusive and does not establish in vivo protein folding or biological function.
 
-![**Figure 3E.** AlphaFold prediction for ORF8](img/Ara_insolita/figure3E_ORF8_AlphaFold.png)
+![**Figure 3E. AlphaFold-predicted protein structure of ORF8.**](img/Ara_insolita/figure3E_ORF8_AlphaFold.png)
 
 AlphaFold Server prediction for ORF8 (174 amino acids), showing the predicted three-dimensional protein structure coloured by per-residue pLDDT confidence (left) and the corresponding PAE plot (right; Abramson et al., 2024). The reported pTM score was 0.24, indicating low confidence in the overall predicted fold. Although some regions show higher local confidence, substantial uncertainty remains in the relative positioning of residues across the protein. ORF8 is also boundary-incomplete in the original sequence. This computational prediction is inconclusive and does not establish in vivo protein folding or biological function.
 
-### Other (bonus) sections
-
-{Q4: Create sub-sections for any bonus or other cool findings you've made
-related to your virus}
-
-
 ## Discussion
-
 Cluster 240857 is a 525-nucleotide candidate genetic element identified across seven sequencing runs from four BioProjects associated with anaerobic digestion and wastewater-treatment environments. Reported k-mer coverage was highest in SRR18360455 (162.198x), followed by ERR1960625 (40.547x), ERR1960624 (39.131x), ERR1960626 (36.111x), SRR5466728 (16.440x), ERR2809126 (10.818x), and ERR2809083 (10.734x). However, these values are not normalized and cannot establish relative abundance or biological activity. RNAfold predicted an elongated, rod-like secondary structure (MFE −252.70 kcal/mol; ensemble free energy −259.85 kcal/mol; ensemble diversity 44.32), while ORFfinder identified 15 candidate ORFs, including three extending beyond the submitted sequence boundaries (ORF8, ORF4, and ORF7). BLASTn, BLASTp, Rfam, and RNAcentral searches did not identify convincing matches. AlphaFold predictions for ORF4 and ORF8 also had low reported pTM scores (0.15 and 0.24, respectively). Overall, the sequence displays interesting structural and coding features, but its biological identity, host, and function remain unresolved.
 
 ## References
