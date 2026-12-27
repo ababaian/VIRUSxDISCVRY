@@ -1,0 +1,5 @@
+"Reference","Region","Reference_length","Candidate_length","Aligned_residues","RMSD","TM_score_reference","TM_score_candidate","Sequence_identity"
+"HsOblin-Oi","Full",213,219,118,4.56,0.36959,0.36196,6.8
+"HsOblin-Oi","Core",150,140,110,4.1,0.47234,0.49581,8.2
+"Oblin-1","Full",202,219,128,4.16,0.45221,0.4241,9.4
+"Oblin-1","Core",150,140,122,3.71,0.56303,0.59276,9
