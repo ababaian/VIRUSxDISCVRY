@@ -353,47 +353,9 @@ However, low amino acid sequence identities and inconclusive phylogenetic relati
 
 Repeated detection of nearly identical sequences in separate samples from the same individual suggests possible short-term persistence. Nevertheless, the cellular host, molecular nature and biological function remain unknown.
 
-### Confidence in the main findings
-
-**High confidence**
-
-- Two distinct predicted protein-length variants occur within the analyzed cluster.
-
-- The exact GYRDKG motif is conserved across all 59 predicted proteins.
-
-- The element was detected across 10 BioProjects.
-
-**Moderate confidence**
-
-- The sequence is predicted to form an extensively base-paired, rod-like RNA structure.
-
-- Sequence organization is consistent with a potentially circular genetic element.
-
-- Repeated detection suggests possible short-term persistence within an individual.
-
-**Low confidence**
-
-- The predicted protein may have RNA-binding activity.
-
-- The N-terminal extension may result from an indel-associated change in coding capacity.
-
-- The predicted protein may represent a divergent Oblin-like protein.
-
 ### Future directions
 
-Future investigations should:
-
-1. Experimentally confirm physical circularity and molecular nature.
-
-2. Determine whether the predicted proteins are expressed.
-
-3. Identify the cellular host.
-
-4. Investigate the effects of the indel and nucleotide substitutions on coding capacity.
-
-5. Compare the predicted protein structure with additional Oblin proteins and unrelated structural controls.
-
-6. Complete searches against assembled cellular DNA genomes.
+Future studies should confirm whether Circinus occultus is physically circular and determine whether its predicted proteins are produced. Researchers should also identify the cellular host and investigate how the observed insertions, deletions and nucleotide substitutions affect the predicted proteins. Further comparisons with other Oblin proteins and unrelated structural controls could help clarify whether the predicted protein is related to Oblins. Finally, searching assembled cellular DNA genomes could help determine whether the sequence is associated with a host genome.
 
 Overall, this study demonstrates how combining ecological metadata, sequence analysis and structural predictions can reveal unexpected biological features in previously uncharacterized genetic elements, even when conventional sequence similarity searches are inconclusive.
 
