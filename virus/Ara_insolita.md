@@ -1,5 +1,5 @@
 # Fifteen ORFs and an Identity Crisis: Meet *Ara insolita*
-written by:"Alisha Brahmbhatt" (https://github.com/yourname *optional link*)
+written by:"Alisha Brahmbhatt" (https://github.com/alishab441). Generative AI disclosure: ChatGPT was used for writing assistance, editing, and organization of the report. Google Gemini was used to assist with formatting the AlphaFold figure images and generating the cover art. The author reviewed the final content and is responsible for the scientific analyses and interpretations.
 
 Video Link to your presentation video; I would also like this video to be posted on the channel and github.
 https://drive.google.com/drive/folders/18806iXQdNeQw2C4onYieBkOc8OnFe56d?usp=sharing
