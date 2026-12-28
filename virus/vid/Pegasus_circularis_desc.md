@@ -11,7 +11,6 @@ An unknown RNA sequence becomes the subject of a treasure hunt. Through four env
 
 **Project report:** [Pegasus circularis](../Pegasus_circularis.md)
 
-# The Hunt for Omega: Pegasus circularis
 
 ### Video Thumbnail
 
