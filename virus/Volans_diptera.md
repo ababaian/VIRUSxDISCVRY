@@ -3,7 +3,7 @@ written by: [Sarah Murray]
 
 [YouTube/Video Link to your presentation video] https://drive.google.com/file/d/17bS6BGqIl2hYHSTBH0gciZgML0zG37Go/view?usp=sharing
 
-### {Q1B Virus Name}
+### Virus Name and Nomenclature
 
 For the provided potential viroid-like SRR7700895_11366 sequence in the 222434 cluster, this provided circular element has been named Volans diptera α, meaning flying fish, insects.  
 
@@ -15,19 +15,17 @@ The BLAST search only found a few matches with very limited portions of the quer
 
 ## Results
 
-### Ecology subsection A...
-
-Background and History
+### Ecology and Host Association; Background and History
 
 The SRR7700895 sequencing run was found by an article on Heat Hardening for Bactrocera dorsalis and Bactrocera correcta, where the contig and sequencing data of the unknown 222434 cluster came from RNA-seq of BioSamples. Cluster 222434 contains 8 contigs from 8 runs; 
 the SRR7700895 run was chosen as the representative, meaning it was acting as the reference example for the whole group of clusters. The libraries were sequenced using Illumina HiSeq 2000, and the Bactrocera dorsalis being studied were sourced from a range in the Guangdong province of China. 
 
-References of Sequence 
+### Ecology and Host Association; References of Sequence 
 
 The libraries found the SRR7700895 sequences from the replicate 1 Bactrocera dorsalis sample resting at 35 degrees celsius. Specifically, the element provided was SRR7700895_11366, a specific sequence of the SRR7700895 run, was assembled from RNA found from the Bactrocera dorsalis oriental fruit fly, which is native to Central and South Africa, as well as parts of South and East Asia; 
 thus, the oriental fruit fly and my chosen element thrives in tropical and subtropical environments. My specific SRR7700895_11366 sequence is a 666-nt long sequence found in these Oriental fruit flies; it has a recorded GC content of 44.3%, with a size of 3.2GB. 
 
-Relevance and Family 
+### Ecology and Host Association; Relevance and Family 
 
 The SRR7700895_11366 is 1 of 8 SRR7700895 contigs found in my 222434 cluster, with each contig being very similar lengths, 665 - 666 nucleotides long. 
 Specifically, 6 contigs are 666 nucleotides long, including my specific sequencing run, and the other 2 are 665 nucleotides long, coming from multiple BioProjects. For the Bactrocera dorsalis species, only about 46.47% of the sequence has been identified. 
@@ -36,10 +34,7 @@ Specifically, 6 contigs are 666 nucleotides long, including my specific sequenci
 5'-AGAGGACCCTCTTTCAAAAGAGGTATAGGCTAGAGAATCTCTCTCCTGCGCTGCGCATCGTTTCTGACTGGCTAGAGAACAAGGAAGAGAGGATACAATTCCTAGAGAAATCAAAAGGAATGAAATGGAGGTGACCGGGGGTCGGAGCAGCCCAGCGTTCGAAGGACTCACCAAGTGCCAACAAGCTCCCTGATGAGGCCCCGTGGCTGGGGCCGAAACCCCTACACTAGGTGAGTCGAATGAATTTAAATTTTGAAATTTAAAGTTTTTTTAAAAATATAAATTTAAAAGTTAAAAATTAAAATTGACTTACCTAGCCGGGCTTTCGGCCTCCACCAAGAGGCCCTCTTCAGGACGCTTTAGGGCGAGGATGAGGCCTCGATACCCAGGGTTGCGCCTAGCCCGGCCGCACCCTGTCATCCGGATGATTTAATTTAGGTATTCCTCCCTCCGAAGTCCCTCCAGCAGTGTAAAACATCGCTGCCCGCTTGGGGAAATCTCTCCTTGGACCCATTGATCGACTGGCCCTCTTCCAGACCTGTGGAAGTTACTTCCGCGGCTGTCCTCTGATACTTACCCATTTTATAATTTATATCTTTTAGATAATTATGTATGGTAAGTAGTATCATCGAAACAGCGCTTCGGTTTCACGCCCGGTGGTGGGAG-3'
 
 
-### Virus Genome {Q3}
-
-
-
+### Genome Organization and Sequence Characteristics
 
 
 
@@ -77,7 +72,7 @@ The 10 observations made of SRR7700895_11366 sequence are 1) the representative 
 
 
 
-### Other (bonus) sections
+### Additional Sequence Analysis
 
 
 ![BLAST visualization](img/Volans_diptera/blast.png)
