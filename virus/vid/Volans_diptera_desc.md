@@ -1,9 +1,4 @@
-# {Video Presentation Title / Report Title}
-
-Volans diptera; Looking into the Buzz Around New Elements Found with Oriental Fruit Flies
-
-{ Include a copy of this file in VIRUSxDSCVRY repo
-as `/virus/vid/<virus_name>_desc.md`}
+# Volans diptera; Looking into the Buzz Around New Elements Found with Oriental Fruit Flies
 
 
 ### Video Thumbnail
@@ -22,7 +17,6 @@ This video discusses the investigation into an unknown new element, also using t
 presented by: [Sarah Murray](https://github.com/murra341)
 
 project link: [project link](https://github.com/ababaian/VIRUSxDISCVRY/<Volans_diptera.md>)
-    *The presentation video link is found in the VOlans_diptera.md written report. 
 
 
 
